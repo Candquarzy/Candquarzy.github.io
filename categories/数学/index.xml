@@ -7,7 +7,425 @@
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
         <copyright>By Candy</copyright>
-        <lastBuildDate>Fri, 07 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://blog.candquarzy.top/categories/%E6%95%B0%E5%AD%A6/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 08 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://blog.candquarzy.top/categories/%E6%95%B0%E5%AD%A6/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>概率论</title>
+        <link>https://blog.candquarzy.top/p/%E6%A6%82%E7%8E%87%E8%AE%BA/</link>
+        <pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://blog.candquarzy.top/p/%E6%A6%82%E7%8E%87%E8%AE%BA/</guid>
+        <description>&lt;img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/131403970_p0.webp" alt="Featured image of post 概率论" /&gt;&lt;h1 id=&#34;概率学&#34;&gt;概率学
+&lt;/h1&gt;&lt;h2 id=&#34;排列与组合&#34;&gt;排列与组合
+&lt;/h2&gt;&lt;h3 id=&#34;加法原理&#34;&gt;加法原理
+&lt;/h3&gt;&lt;p&gt;做一件事,完成它可以有 $n$ 类方法, 在第一类方法中有 $m_1$ 种不同方法. 在第二类方法中有 $m_2$ 种不同方法&amp;hellip;在第 $n$ 类方法中有 $m_n$ 种不同方法. 那么完成这件事共有 $\sum_{n=1}^n m_n$ 种方法&lt;/p&gt;
+&lt;h3 id=&#34;乘法原理&#34;&gt;乘法原理
+&lt;/h3&gt;&lt;p&gt;做一件事,完成它需要分成 $n$ 个步骤, 做第一步有 $m_1$ 种不同方法. 做第二步有 $m_2$ 种不同方法&amp;hellip;做第 $n$ 步有 $m_n$ 种不同方法. 那么完成这件事共有 $m_1 \times m_2 \times &amp;hellip; \times m_n$ 种方法&lt;/p&gt;
+&lt;h3 id=&#34;不可重复排列&#34;&gt;不可重复排列
+&lt;/h3&gt;&lt;p&gt;从 $n$ 个不同元素中任取 $m$ 个 $(1 \le m \le n)$ 不同的元素, 按顺序排成一列: 记作 $P_n^m$ 或者 $A_n^m$&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;选排列:&lt;/strong&gt; $m&amp;lt;n$ 则 $P_n^m$ 或 $A_n^m = n(n-1)(n-2)&amp;hellip;(n-m+1)$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;全排列:&lt;/strong&gt; $m=n$ 则 $P_n^n$ 或 $A_n^n = n(n-1)(n-2)&amp;hellip;2 \times 1$ , 即 $n!$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;例:&lt;/strong&gt;
+&lt;/p&gt;
+$$
+ P_5^3 = 5 \times 4 \times 3
+ $$$$
+ P_3^3 = 3 \times 2 \times 1
+ $$&lt;/blockquote&gt;
+&lt;h3 id=&#34;可重复排列&#34;&gt;可重复排列
+&lt;/h3&gt;&lt;p&gt;从 $n$ 个不同的元素中有放回地取 $m$ 个元素, 按顺序排列: $n^m$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;例:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从 $1,2,3$ 中任取3个数, 观察后放回, 重复三次. 共有 $3^3$ 种可能&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;选出的一组元素若需要讲顺序即为排列. 不讲顺序即为组合&lt;/li&gt;
+&lt;/ul&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;组合&#34;&gt;组合
+&lt;/h3&gt;&lt;p&gt;从 $n$ 个不同元素中取出 $m$ 个不同元素, 不管顺序构成一组, 记作 $C_n^m = \frac{P_n^m}{m!} = \frac{n(n-1)(n-2)&amp;hellip;(n-m+1)}{m!}$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;例:&lt;/strong&gt;
+&lt;/p&gt;
+$$
+ C_5^2 = \frac{5 \times 4}{2!}
+ $$$$
+ C_5^3= \frac{5 \times 4 \times 3}{3!}
+ $$&lt;ul&gt;
+&lt;li&gt;规定 $0!=1$&lt;/li&gt;
+&lt;/ul&gt;&lt;/blockquote&gt;
+&lt;h2 id=&#34;随机试验与随机事件&#34;&gt;随机试验与随机事件
+&lt;/h2&gt;&lt;h3 id=&#34;随机实验&#34;&gt;随机实验
+&lt;/h3&gt;&lt;p&gt;诸如扔硬币, 投骰子这类事件满足:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;可重复性:&lt;/strong&gt; 试验可以在相同的事件下重复进行;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;多结果性:&lt;/strong&gt; 每次试验都有多个可能的结果(不唯一), 并在试验之前能够明确所有可能的结果;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;不确定性:&lt;/strong&gt; 在每次试验之前不能确定哪一个结果会出现&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;上述3个特点的试验称为随机试验(简称试验), 用 $E$ 来表示&lt;/p&gt;
+&lt;p&gt;将试验 $E$ 的所有可能结果组成的集合称为 $E$ 的样本空间. 记作 $\Omega$ (或者 $S$). 样本空间的元素(即 $E$ 的每一个可能的结果)称为样本点. 记作 $\omega$&lt;/p&gt;
+&lt;h3 id=&#34;随机事件&#34;&gt;随机事件
+&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;事件 $A$ 发生:&lt;/strong&gt; 属于 $A$ 的任一样本点出现&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;基本事件:&lt;/strong&gt; 一个样本点组成的集合(单点集)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;必然事件:&lt;/strong&gt; 每次实验必须发生, 即样本空间 $\omega$&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;不可能事件:&lt;/strong&gt; 每次试验都不会发生, 记作 $\varnothing$ (空集)&lt;/p&gt;
+&lt;h3 id=&#34;事件与集合&#34;&gt;事件与集合
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;包含 $A\subset B$ :&lt;/strong&gt;  $A$ 发生必然导致 $B$  发生
+要证明 $A\Leftrightarrow B$, 可以先证明 $A\subset B \cup B\subset A$&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;并(和) $A\cup B (A+B)$ :&lt;/strong&gt;  $A$ 或 $B$ 至少有一个发生: (有 &amp;lt;1&amp;gt; $A \cup B \supset A$; &amp;lt;2&amp;gt; $A+A=A$; &amp;lt;3&amp;gt; $A+\Omega = \Omega$)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;交(积) $A \cap B$ (AB) :&lt;/strong&gt; $A$ 和 $B$ 同时发生: (有 &amp;lt;1&amp;gt; $AB \subset A$; &amp;lt;2&amp;gt; $AA=A$; &amp;lt;3&amp;gt; $A\varnothing = \varnothing$; &amp;lt;4&amp;gt; $A \cap B \subset A \subset A \cup B \subset \Omega$)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;**差 $A-B \Leftrightarrow A-AB$ : ** $A$ 发生而 $B$ 不发生&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;互斥(互不相容) $AB= \varnothing$&lt;/strong&gt; : $AB$ 不能同时发生: (有 $A_1A_2&amp;hellip;A_n$ 两两互不相容, 则 $A_iA_j=\varnothing$)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;对立事件:&lt;/strong&gt; $A \cup B = \Omega$ , 且 $A \cap B = \varnothing$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;$A$ 的对立事件 $\bar{A}$ :&lt;/strong&gt;
+&lt;/p&gt;
+$$
+    \bar{A} = \Omega - A
+    $$$$
+    A \bar{A} = \varnothing
+    $$$$
+    \bar{\bar{A}} = A
+    $$&lt;/blockquote&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;互不相容与对立&#34;&gt;互不相容与对立
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;$AB$ 对立 $\Rightarrow $ $AB$ 互不相容, 反之无法推出&lt;/li&gt;
+&lt;li&gt;对立适用于2个事件, 而互不相容适用多个事件&lt;/li&gt;
+&lt;li&gt;若 $AB$ 互斥无法推出 $\bar{A}$ 与 $\bar{B}$ 相容(或是不相容); 但若 $AB$ 对立则有 $\bar{A}(B)$ 与 $\bar{B}(A)$ 对立&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;事件的运算律&#34;&gt;事件的运算律
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;交换律:&lt;/strong&gt; $A \cup B = B \cup A ; \ A \cap B = B \cap A$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;结合律:&lt;/strong&gt; $(A \cup B) \cup C = A \cup (B \cup C); \ (A \cap B) \cap C = A \cap (B \cap C)$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;分配律:&lt;/strong&gt; $(A \cup B) \cap C = (A \cap C) \cup (B \cap C); \ (A \cap B) \cup C = (A \cup C) \cap (B \cup C)$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;对偶律(德摩根律):&lt;/strong&gt; $\overline{{A \cup B}} = \bar A \cap \bar B$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;对偶律可以使用 &lt;strong&gt;长线变短线, 符号要变换&lt;/strong&gt; 来记忆&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;频率与概率&#34;&gt;频率与概率
+&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;频率:&lt;/strong&gt; 事件发生的次数 除以 试验次数 即为事件的频率&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;频率的稳定性:&lt;/strong&gt; 试验次数越多越接近某一常数&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;概率的定义:&lt;/strong&gt; 假设 $E$ 为一个随机试验, $\Omega$ 是其样本空间, 此时对于他的任意事件 $A$ 都对应了一个实数, 纪做 $P(A)$. 叫做这个事件 $A$ 的概率&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;集合函数 $P()$ 满足一下条件:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;非负性 $P(A) \ge 0$&lt;/li&gt;
+&lt;li&gt;规范性 $\Omega, P(A) = 1$&lt;/li&gt;
+&lt;li&gt;可列可加性 设 $A_1 A_2 &amp;hellip; A_n$ 两两互不相容. 则 $P(\sum_{i=1}^\infty A_i) = \sum_{i=1}^\infty P(A_i)$&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;概率的性质&#34;&gt;概率的性质
+&lt;/h4&gt;&lt;ol&gt;
+&lt;li&gt;$P(\varnothing) = 0$, 不可能事件的概率为0, 反之不成立 $P(A)=0$ 无法推出 $A=\varnothing$. 概率为0的事件也有可能发生&lt;/li&gt;
+&lt;li&gt;有限可加性 设 $A_1 A_2 &amp;hellip; A_n$ 互不相容. 则 $P(\sum_{i=1}^\infty A_i) = \sum_{i=1}^\infty P(A_i)$ 也就是说 $AB$ 互不相容可以推出 $P(A+B) = P(A) + P(B)$. 反之不成立&lt;/li&gt;
+&lt;li&gt;$P(A + B) = P(A \cup B) = P(A) + P(B) - P(AB)$
+推广: $P(A+B+C) = P(A)+P(B)+P(C) - P(AB) - P(AC) - P(BC) + P(ABC)$&lt;/li&gt;
+&lt;li&gt;$P(\bar{A}) = 1 - P(A)$  $P(A) + P(\bar{A}) = 1$&lt;/li&gt;
+&lt;li&gt;减法公式: 若 $A \supset B$, 则 $P(A-B) = P(A) - P(B)$, 且 $P(A) \ge P(B)$
+推广: 对于任意的 $AB$ 都有 $P(A-B) = P(A) - P(AB)$&lt;/li&gt;
+&lt;li&gt;$P(A \cup B) = P(A) + P(B) - P(AB)$&lt;/li&gt;
+&lt;li&gt;如果 $AB$ 互斥 $\Rightarrow P(AB) = P(\varnothing) = 0$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;古典概型等可能模型&#34;&gt;古典概型(等可能模型)
+&lt;/h2&gt;&lt;p&gt;若一个试验满足:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;试验结果的个数是有限的(有限个样本点)&lt;/li&gt;
+&lt;li&gt;每个样本点出现的可能性相同(等可能性)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;则称该试验模型为古典概型&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;古典概型的概率如下:
+&lt;/p&gt;
+$$
+ P(A) = \frac mn
+ $$&lt;p&gt;
+其中 $m$ 为 $A$ 中样本点的个数 $n$ 为 $\Omega$ 样本点的个数&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;条件概率&#34;&gt;条件概率
+&lt;/h3&gt;&lt;p&gt;设实验 $E$ 的d样本空间为 $\Omega$, $AB$ 是两个事件, 且 $P(A) &amp;gt; 0$, 在 $A$ 已经发生的条件下 $B$ 发生的概率. 称为 $B$ 对 $A$ 的条件概率. 记作 $P(B|A)$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;推导: $P(B|A) = \frac{P(AB)}{P(B)}$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;公理&#34;&gt;公理
+&lt;/h4&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;非负性&lt;/strong&gt; $P(B|A) \ge 0$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;规范性&lt;/strong&gt; $P(\Omega | A) = 1$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;可列可加性&lt;/strong&gt; 设 $B_1 B_2 &amp;hellip; B_i$ 两两互不相容, 则 $P(\sum_{i=1}^{\infty} B_i | A) = \sum_{i=1}^{\infty} P(B_i | A)$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h4 id=&#34;性质&#34;&gt;性质
+&lt;/h4&gt;&lt;ol&gt;
+&lt;li&gt;$P(\varnothing | A) = 0$&lt;/li&gt;
+&lt;li&gt;$P(B_1 \cup B_2 | A) = P(B_1|A) + P(B_2 | A) - P(B_1B_2 | A)$&lt;/li&gt;
+&lt;li&gt;$P(B|A) = P(\bar{B}|A)=1$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;乘法公式&#34;&gt;乘法公式
+&lt;/h3&gt;&lt;p&gt;由条件概率公式可以得出:
+&lt;/p&gt;
+$$
+P(B|A)=\frac{P(AB)}{P(A)} ,\ P(A) &gt;0 \Rightarrow \ P(AB) = P(A)P(B|A)
+$$$$
+P(A|B)=\frac{P(AB)}{P(B)} ,\ P(B) &gt;0 \Rightarrow \ P(AB) = P(B)P(B|A)
+$$&lt;p&gt;有 $P(ABC) = P(A)P(B|A)P(C|AB), \ P(AB)&amp;gt;0, P(A)&amp;gt;0$ 该式求逆也成立&lt;/p&gt;
+&lt;h3 id=&#34;全概率公式&#34;&gt;全概率公式
+&lt;/h3&gt;&lt;p&gt;设定 $A_1A_2 &amp;hellip; A_n$ 是试验 $E$ 的一个完备事件组, 且 $P(A_i)&amp;gt;0$, 则对于任意的事件 $B$, 有 $P(B)=P(A_1)P(B|A_1)+P(A_2)P(P|A_2)+ &amp;hellip; + P(A_n)P(B|A_n)$. 特别的, 若 $A_1A_2 &amp;hellip; A_n$ 两两互斥, 则 $\sum_{n=1}^n A_i \supset B$&lt;/p&gt;
+&lt;h3 id=&#34;事件的独立性&#34;&gt;事件的独立性
+&lt;/h3&gt;&lt;p&gt;如果 $P(A)&amp;gt;0$, 且 $P(B|A)=P(B)$, 就称 $B$ 对 $A$ 独立, 反之不一定&lt;/p&gt;
+&lt;p&gt;相互独立: 若 $P(B|A)=P(B)$ 且 $P(A|B)= P(A)$, 则称 $AB$ 相互独立, 也可以说: 设 $P(A) &amp;gt; 0, P(B)&amp;gt;0$, 则 $AB$ 相互独立是 $P(AB)=P(A)P(B)$ 的充要条件&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;特别的, 当 $P(A)=0$ 或 $P(B) = 0$, 则 $P(AB) = P(A)P(B)$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;设 $AB$ 为随机事件, 若 $P(AB) = P(A)P(B)$, 则称 $AB$ 相互独立. 另有 $\varnothing$ 与任意事件 $A$ 独立, $P(\varnothing) = 0$; 另有 $\Omega$ 与 $A$ 相互独立, $P(\Omega A)=P(A) = P(\Omega)P(A) = 1 - P(A) = P(A)$&lt;/p&gt;
+&lt;h4 id=&#34;性质a&#34;&gt;性质a
+&lt;/h4&gt;&lt;p&gt;设 $AB$ 相互独立, 则 $A$ 与 $\bar{B}$, $\bar{A}$ 与 $B$, $\bar{A}$ 与 $\bar{B}$ 也相互独立&lt;/p&gt;
+&lt;p&gt;如果 $P(A)=1$, 则 $A$ 与 $B$ 独立&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th style=&#34;text-align: left&#34;&gt;特性&lt;/th&gt;
+          &lt;th style=&#34;text-align: left&#34;&gt;AB 相互独立 (Independence)&lt;/th&gt;
+          &lt;th style=&#34;text-align: left&#34;&gt;AB 互斥/互不相容 (Mutually Exclusive)&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;&lt;strong&gt;定义条件&lt;/strong&gt;&lt;/td&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;$P(AB) = P(A)P(B)$&lt;/td&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;$A \cap B = \varnothing$ 或 $AB = \varnothing$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;&lt;strong&gt;概率特征&lt;/strong&gt;&lt;/td&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;$P(B|A) = P(B)$ (若 $P(A)&amp;gt;0$)&lt;/td&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;$P(AB) = 0$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;&lt;strong&gt;直观关系&lt;/strong&gt;&lt;/td&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;一个事件发生不影响另一个发生&lt;/td&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;两个事件不能同时发生&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;&lt;strong&gt;计算公式&lt;/strong&gt;&lt;/td&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;$P(A \cup B) = P(A) + P(B) - P(A)P(B)$&lt;/td&gt;
+          &lt;td style=&#34;text-align: left&#34;&gt;$P(A \cup B) = P(A) + P(B)$&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id=&#34;多个事件的独立性&#34;&gt;多个事件的独立性
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;
+$$
+   P(BC)=P(B)P(C)
+   $$&lt;/li&gt;
+&lt;li&gt;
+$$
+   P(BA)=P(A)P(AB)
+   $$&lt;/li&gt;
+&lt;li&gt;
+$$
+   P(AC)=P(A)P(C)
+   $$&lt;/li&gt;
+&lt;li&gt;
+$$
+   P(ABC)=P(A)P(B)P(C)
+   $$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;其中满足 1, 2, 3 为 $ABC$ 两两独立, 而满足 1, 2, 3, 4 为 $ABC$ 相互独立&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h2 id=&#34;一维随机变量及其分布&#34;&gt;一维随机变量及其分布
+&lt;/h2&gt;&lt;h3 id=&#34;随机变量&#34;&gt;随机变量
+&lt;/h3&gt;&lt;p&gt;如果随机试验 $E$ 它的样本空间 $\Omega$ 是一个集合, 并且对于任意的 $\omega$ 都对应一个 $X(\omega), \ X(\omega) \in R$, 就称 $X$ 为一个随机变量
+&lt;/p&gt;
+$$
+E = \{X \le x\}
+$$&lt;p&gt;
+而这个事件的概率是
+&lt;/p&gt;
+$$
+P\{X \le x\}
+$$&lt;h3 id=&#34;离散型随机变量及其分布律&#34;&gt;离散型随机变量及其分布律
+&lt;/h3&gt;&lt;h4 id=&#34;概率分布分布律&#34;&gt;概率分布(分布律)
+&lt;/h4&gt;&lt;p&gt;随机变量 $X=x_k$ 的概率 $P{X=x_k} = P_k, \ k\in N^+$ 而 ${X=X_1}{X=X_2}&amp;hellip;$ 是一个完备事件组(即两两互斥). 满足:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;$P_k \ge 0$&lt;/li&gt;
+&lt;li&gt;$\sum_{k=1}^\infty P_k = 1$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;设已知 $X$ 的分布律, 则 $P{X \in I } = \sum_{x_k \in I} P{X=x_k}$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;分布函数&#34;&gt;分布函数
+&lt;/h4&gt;&lt;p&gt;设 $X$ 是一个随机变量, $F(x) = P{X = x}, \ x \in (- \infty, \ + \infty)$ 其中 $x$ 为变量&lt;/p&gt;
+&lt;h5 id=&#34;性质-1&#34;&gt;性质
+&lt;/h5&gt;&lt;ol&gt;
+&lt;li&gt;$0 \le F(x) \le 1$, 并且 $F(- \infty) = 0 = P{X \le - \infty}, \ F(+ \infty) = P{X \le + \infty } = 1$&lt;/li&gt;
+&lt;li&gt;$F(x)$ 是一个不减函数, 则 $\forall \ x_1 &amp;lt;  x_2$ , 都有 $F(x_1) \le F(x_2)$&lt;/li&gt;
+&lt;li&gt;$F(x)$ 右连续, 即 $F(x + 0) = F(x)$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+$$
+ a &lt; b: P\{A&lt; X \le b \} = F(b) - F(a) = P\{X \le b \} - P\{x \le a\}
+ $$$$
+ P\{X &gt; a \} = 1 - P\{X \le a \} = 1 - F(a)
+ $$$$
+ P\{X &lt; a\} = P\{X\le a \} - P\{X=a\} = F(a) - P\{X=a\}
+ $$&lt;p&gt;&lt;strong&gt;求分布律:&lt;/strong&gt;
+&lt;/p&gt;
+$$
+ P\{X=x_0\} = P\{X\le x_k \} - P\{X&lt; x_k\} = F(x_k) - F(x_k - 0)
+ $$&lt;p&gt;
+($x_k$ 为左极限)&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;连续性随机变量及其密度函数&#34;&gt;连续性随机变量及其密度函数
+&lt;/h3&gt;&lt;p&gt;假设 $X$ 为随机变量, 并且存在非负可积函数 $f(t), \ f(t) \ge 0$. 则对于任意的 $a \le b$, 有 $P{a &amp;lt; X \le b} = \int_a^b f(t) \ dt$. 而 $f(t)$ 就叫 $X$ 的概率密度函数&lt;/p&gt;
+&lt;h5 id=&#34;性质-2&#34;&gt;性质
+&lt;/h5&gt;&lt;ol&gt;
+&lt;li&gt;$f(t) \ge 0$&lt;/li&gt;
+&lt;li&gt;$\int_{-\infty}^{+\infty} f(t) \ dt = 1$ 即 $X$ 的所有情况的和是1&lt;/li&gt;
+&lt;li&gt;取个别点的概率是0&lt;/li&gt;
+&lt;li&gt;$P{a&amp;lt;X \le b} = P{a \le X \le b }= P{a \le X &amp;lt; b } = P{a &amp;lt; X &amp;lt; b }$&lt;/li&gt;
+&lt;li&gt;$F(x) = P{X \ge x} = \int_{-\infty}^x f(t) \ dt$&lt;/li&gt;
+&lt;li&gt;$f(t_0)$ 是在 $t_0$ 附近的概率密度&lt;/li&gt;
+&lt;li&gt;连续型随机变量的概率是在给定区间的和&lt;/li&gt;
+&lt;li&gt;连续型随机变量的概率函数 $F(t) = \int_{-\infty}^x f(t) \ dt$ 一定是连续的&lt;/li&gt;
+&lt;li&gt;由性质8可得出离散型的概率函数 $F(x)$ 不是连续的&lt;/li&gt;
+&lt;li&gt;对 $f(t)$ 的连续点求导有 $F&amp;rsquo;(t) = f(t)$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;一维随机变量的数学期望&#34;&gt;一维随机变量的数学期望
+&lt;/h2&gt;&lt;h3 id=&#34;离散型&#34;&gt;离散型
+&lt;/h3&gt;&lt;p&gt;设 $X$ 是一个离散型随机变量 $(X = P{X=X_k} = P_k)$, 则 $X$ 的数学期望是 $E(X) = \sum_{k=1}^\infty x_kp_k$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例:&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;$X$&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;$x_1$&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;$x_2$&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;&amp;hellip;&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;$x_n$&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$P$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$p_1$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$p_2$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&amp;hellip;&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$p_n$&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;则 $E(X) = x_1p_1 + x_2p_2 + &amp;hellip; + x_np_n$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;连续型&#34;&gt;连续型
+&lt;/h3&gt;&lt;p&gt;设 $X$ 的密度函数 $f(x)$, 则它的数学期望 $E(X) = \int_{-\infty}^{+\infty} xf(x) \ dx$&lt;/p&gt;
+&lt;h3 id=&#34;性质-3&#34;&gt;性质
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;$E(C)=C, \ C \in R$&lt;/li&gt;
+&lt;li&gt;$E(X+a)=E(X)+a$&lt;/li&gt;
+&lt;li&gt;$E(aX+b)=aE(X)+b$&lt;/li&gt;
+&lt;li&gt;$E(X \pm Y)=E(X) \pm E(Y)$
+推论: $E(\sum_{k=1}^\infty X_k) = \sum_{k=1}^\infty E(X_k)$
+特别的, 有 $E(\frac{\sum_{k=1}^\infty X_k}{n}) = \frac1n(\sum_{k=1}^\infty X_k)$&lt;/li&gt;
+&lt;li&gt;设 $X, Y$ 独立, 则 $E(XY)=E(X) \cdot E(Y)$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;一维随机变量的方差&#34;&gt;一维随机变量的方差
+&lt;/h2&gt;&lt;p&gt;方差 $D(X) = [X - E(X)]^2$, 离差($X-E(X)$)的平方的期望就叫它的方差&lt;/p&gt;
+$$
+D(X) = E(X^2)-[E(X)]^2
+$$&lt;p&gt;
+其中, $D(X) \ge 0$, 而 $X$ 的标准差为 $\sqrt{D(X)}$&lt;/p&gt;
+&lt;h3 id=&#34;方差的性质&#34;&gt;方差的性质
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;$D(C) = 0, \ C \in R$&lt;/li&gt;
+&lt;li&gt;$D(CX) = C^2D(X), \ C \in R$&lt;/li&gt;
+&lt;li&gt;$D(X+C) = D(X)$&lt;/li&gt;
+&lt;li&gt;$D(aX+b)=a^2D(X)$&lt;/li&gt;
+&lt;li&gt;设定 $X, Y$ 独立, $D(X \pm Y) = D(X) + D(Y)$&lt;/li&gt;
+&lt;li&gt;$D(aX \pm bY) = a^2D(x) + b^2D(Y)$&lt;/li&gt;
+&lt;li&gt;对于任意的 $X, Y$, 有 $D(X \pm Y) = D(X) + D(Y) \pm 2E[X-E(X)][Y-E(X)]$ 记作 $(X, Y)$ 的斜方差&lt;/li&gt;
+&lt;li&gt;设 $D(X) = 0 \Leftrightarrow P{X=E(X)} = 1$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;推论1:&lt;/strong&gt; 设 $X_1X_2&amp;hellip;X_n$ 相互独立, 有 $D(a_1X_1+a_2X_2+&amp;hellip;+a_nX_n)=a1^2D(X_1)+a_2^2D(X_2)+&amp;hellip;+a_n^2D(X_n)$&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;推论2:&lt;/strong&gt; 设 $X_1X_2&amp;hellip;X_n$ 独立且同分布: $D(\frac{X_1+X_2+&amp;hellip;+X_n}{n}) = \frac1{n^2}[D(X_1)+D(X_2)+&amp;hellip;+D(X_n)]=\frac1{n^2}n\sigma ^2 = \frac{\sigma ^2} n$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h2 id=&#34;常用的随机变量的期望与方差&#34;&gt;常用的随机变量的期望与方差
+&lt;/h2&gt;&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;分布&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;记作&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;公式&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;$E(X)$&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;$D(X)$&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;0~1分布&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;-&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$P{X=k} = p^k(1-p)^{1-k}, \ k=0.1$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$p$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$p(1-p)$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;二项分布&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$X \sim B(n,p)$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$P{X=k}=C_n^kp^k(1-p)^{n-k}, \ k\in(0,n)$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$np$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$np(1-p)$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;泊松分布&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$P(\lambda)$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$P{X=k}=\frac{\lambda^k}{k!}e^{-\lambda}$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\lambda$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\lambda$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;几何分布&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$G(p)$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$P{X=k}=(1-p)^{k-1} \cdot p, \ k \in N^*, \ k \ne 0$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\frac1p$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\frac{1-p}{p^2}$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;超几何分布&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$p_k=P{X=k}=\frac{C_M^kC_{N-M}^{n-k}}{C_N^n}, \ k \in [0,l], \ l = \min{M,n}$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\frac{nM}N$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\frac{nM(N-M)(N-n)}{N^2(N-1)}$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;均匀分布&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$U[a,b]$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$f(x) = \begin{cases}  \frac{1}{b - a}, &amp;amp; a \le x \le b \  0, &amp;amp; \text{else}  \end{cases}$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\frac{a+b}2$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\frac{(b-a)^2}{12}$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;指数分布&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$E_{xp}(\lambda)$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$f(x) = \begin{cases}  \lambda e^{-\lambda x}, &amp;amp; x \ge 0 \  0, &amp;amp; x &amp;lt; 0  \end{cases}$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\frac1\lambda$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\frac1{\lambda^2}$&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;正态分布&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$N(\mu, \sigma^2)$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$f(x) = \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{(x-\mu)^2}{2\sigma^2}}$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\mu$&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$\sigma^2$&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+</description>
+        </item>
+        <item>
         <title>线性代数 (更新中)</title>
         <link>https://blog.candquarzy.top/p/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0-%E6%9B%B4%E6%96%B0%E4%B8%AD/</link>
         <pubDate>Fri, 07 Nov 2025 00:00:00 +0000</pubDate>
@@ -15,9 +433,250 @@
         <guid>https://blog.candquarzy.top/p/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0-%E6%9B%B4%E6%96%B0%E4%B8%AD/</guid>
         <description>&lt;img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/129931657_p0.webp" alt="Featured image of post 线性代数 (更新中)" /&gt;&lt;h1 id=&#34;线性代数&#34;&gt;线性代数
 &lt;/h1&gt;&lt;h2 id=&#34;行列式&#34;&gt;行列式
-&lt;/h2&gt;&lt;h2 id=&#34;矩阵&#34;&gt;矩阵
-&lt;/h2&gt;&lt;h3 id=&#34;初等行变换&#34;&gt;初等行变换
-&lt;/h3&gt;&lt;h2 id=&#34;向量代数&#34;&gt;向量代数
+&lt;/h2&gt;&lt;h3 id=&#34;二阶三阶行列式&#34;&gt;二阶三阶行列式
+&lt;/h3&gt;&lt;h4 id=&#34;二阶行列式&#34;&gt;二阶行列式
+&lt;/h4&gt;$$
+D = \left| \begin{array}{cc} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \end{array} \right| = a_{11}a_{22} - a_{12}a_{21} 
+$$&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘 - 副对角线相乘 &lt;strong&gt;(对角线法则)&lt;/strong&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;三阶行列式&#34;&gt;三阶行列式
+&lt;/h4&gt;$$
+D=\left|\begin{array}{cccc}a_{11} &amp; a_{12} &amp; a_{13} \\a_{21} &amp; a_{22} &amp; a_{23} \\a_{31} &amp; a_{32} &amp; a_{33}\end{array}\right|=\begin{array}{c}a_{11} a_{22} a_{33}+a_{12} a_{23} a_{31}+a_{3} a_{21} a_{32}-a_{13} a_{22} a_{31}-a_{12} a_{21} a_{33}-a_{11} a_{23} a_{32}\end{array} 
+$$&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘 - 副对角线相乘&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;n-阶行列式&#34;&gt;n 阶行列式
+&lt;/h3&gt;$$
+D = \left| \begin{array}{ccccc} a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\ \vdots &amp; \vdots &amp; &amp; \vdots \\ a_{n1} &amp; a_{n2} &amp; \cdots &amp; a_{nn} \end{array} \right|
+$$&lt;h5 id=&#34;上三角行列式&#34;&gt;上三角行列式
+&lt;/h5&gt;$$
+A = \left | \begin{array}{cccc}a_{11} &amp; a_{12} &amp; a_{13} &amp; a_{14} \\ 0 &amp; a_{22} &amp; a_{23} &amp; a_{24} \\ 0 &amp; 0 &amp; \cdots &amp; \cdots \\ 0 &amp; 0 &amp; 0 &amp; a_{nn}\end{array} \right |
+$$&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h5 id=&#34;下三角行列式&#34;&gt;下三角行列式
+&lt;/h5&gt;$$
+A = \left | \begin{array}{cccc} 
+a_{11} &amp; 0 &amp; 0 &amp; 0 \\ 
+a_{21} &amp; a_{22} &amp; 0 &amp; 0 \\ 
+\cdots &amp; \cdots &amp; \cdots &amp; 0 \\ 
+a_{n1} &amp; a_{n2} &amp; a_{n3} &amp; a_{nn} 
+\end{array} \right |
+$$&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;对角行列式&#34;&gt;对角行列式
+&lt;/h4&gt;$$
+A = \left | \begin{array}{cccc}a_{11} &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; a_{22} &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; \cdots &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; a_{nn} \end{array} \right |
+$$&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;行列式的性质&#34;&gt;行列式的性质
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;行列式与它的转置行列式相等&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;行列式的某两行(列)互换, 行列式要变号&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;可以用用非零常数 $k$ 乘以行列式的某一列&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;把行列式的某一行(列)的各元素乘以同一数 $k$ 然后加到另一行(列)所对应的元素上, 行列式的值不变&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;行列式的某一列(行)的元素都是两个数相加之和等于拆开之和&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;推论1&lt;/strong&gt; 如果行列式有两行(列)完全相同, 则此行列式的值为 0&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;推论2&lt;/strong&gt; 行列式如果有两行(列)元素成比例, 则此行列式的值为 0&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;推论3&lt;/strong&gt; 行列式中如果有一行(列)元素全为 0 , 则此行列式的值为0&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;拉普拉斯展开定理&#34;&gt;拉普拉斯展开定理
+&lt;/h3&gt;&lt;p&gt;设 $B = (b_{ij})$ 是一个$n × n$矩阵。$B$ 关于第 $i$ 行第 $j$ 列的余子式 $M_{ij}$ 是指 $B$ 中去掉第 $i$ 行第 $j$ 列后得到的 $n-1$ 阶子矩阵的行列式。有时可以简称为 $B$ 的 $(i, \ j)$ 余子式。$B$ 的$(i, \ j)$ 代数余子式：$C_{ij}$ 是指 $B$ 的$(i, \ j)$ 余子式 $M_{ij}$ 与 $(−1)i + j$ 的乘积：$C_{ij} = (−1)i + j \ M_{ij}$&lt;/p&gt;
+&lt;h4 id=&#34;余子式&#34;&gt;余子式
+&lt;/h4&gt;&lt;p&gt;有行列式 $ \left| \begin{array}{ccc} a_{11}&amp;amp;a_{12}&amp;amp;a_{13}\ a_{21}&amp;amp;a_{22}&amp;amp;a_{23}\ a_{31}&amp;amp;a_{32}&amp;amp;a_{33}\end{array} \right| $ 划去元素 $a_{mn}$ 所在的行和列, 剩下的元素按照原来的次序构成的一个二阶行列式 $ \left| \begin{array}{ll} a_{11}&amp;amp;a_{12}\ a_{21}&amp;amp;a_{22}\end{array} \right| $ ,称为元素 $a_{mn}$ 的余子式, 记作 $M_{mn}$&lt;/p&gt;
+&lt;h4 id=&#34;代数余子式&#34;&gt;代数余子式
+&lt;/h4&gt;&lt;p&gt;$ \left| \begin{array}{ll} a_{11}&amp;amp;a_{12}\ a_{21}&amp;amp;a_{22}\end{array} \right| $ ,称为元素 $a_{mn}$ 的余子式, 记作 $M_{mn}$ ; 则 $A _ { m n } = ( - 1 ) ^ { m + n } M _ { m n }$为元素 $a_{mn}$ 的代数余子式&lt;/p&gt;
+&lt;h3 id=&#34;克莱姆法则&#34;&gt;克莱姆法则
+&lt;/h3&gt;$$
+\left\{\begin{array}{l}a_{11} x_{1}+a_{12}x_{2}+\cdots a_{1n}x_{n}=b_{1},\\a_{21} x_{1}+a_{22}x_{2}+\cdots a_{2n}x_{n}=b_{2},\\\vdots\\a_{n_{1}} x_{1}+a_{n_{2}}x_{2}+\cdots a_{n_{n}}x_{n}=b_{n}\end{array}\right.
+$$&lt;blockquote&gt;
+&lt;p&gt;当上式中 $b_1, b_2, &amp;hellip; , b_n$ 不全为 $0$ 时, 称方程为非齐次线性方程组. 若全为 $0$ 则称方程为齐次线性方程组&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;如果线性方程组的系数行列式 $D \ne 0$ , 则方程组有且只有唯一解: $X _ { 1 } = \frac { D _ { 1 } } { D } , X _ { 2 } = \frac { D _ { 2 } } { D } \cdots , X _ { n } = \frac { D _ { n } } { D }$ . 其中 $D_j \  (j \in N^*) $ 是把系数行列式 $D$ 中的第 $j$ 列的元素以此用方程组右端的常数 $b_1, b_2, &amp;hellip; , b_n$ 组成的列代替后得到的 $n$ 阶行列式. 例如:
+&lt;/p&gt;
+$$
+x_{1}= \frac{D_{1}}{D}= \frac{ \left| \begin{matrix} b_{1}&amp;a_{12}&amp;a_{13} \\ b_{2}&amp;a_{22}&amp;a_{23} \\ b_{3}&amp;a_{32}&amp;a_{33} \end{matrix} \right|}{ \left| \begin{matrix} a_{11}&amp;a_{12}&amp;a_{13} \\ a_{21}&amp;a_{22}&amp;a_{23} \\ a_{31}&amp;a_{32}&amp;a_{33} \end{matrix} \right|}
+$$&lt;h2 id=&#34;矩阵&#34;&gt;矩阵
+&lt;/h2&gt;$$
+A = \left( \begin{array}{ccccc} a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\ \vdots &amp; \vdots &amp; &amp; \vdots \\ a_{m1} &amp; a_{m2} &amp; \cdots &amp; a_{nn} \end{array} \right)
+$$&lt;p&gt;由 $m × n$ 个数 $a_{ij}, \ (i,\ j \in N^+)$ 排成的 $m$ 行 $n$ 列矩形数表叫做 $m × n$ 矩阵. 记作 $A = (a_{ij})&lt;em&gt;{m×n}$ . 其中 $a&lt;/em&gt;{ij}$ 为矩阵第 $i$ 行第 $j$ 列的元素. 其可以是数也可以是代数式&lt;/p&gt;
+&lt;h3 id=&#34;特殊矩阵&#34;&gt;特殊矩阵
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;行矩阵&lt;/strong&gt; 行数为 1 的矩阵, 也成为行向量. 例如 $A = [a_1, a_2 \cdots a_n]$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;列矩阵&lt;/strong&gt; 列数为 1 的矩阵, 也成为列向量. 例如 $A = [a_1, a_2, \dots, a_n]$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;$n$阶方阵&lt;/strong&gt; 行与列都等于 $n$ 的矩阵&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;单位矩阵&lt;/strong&gt; 主对角线元素全为 1 同时其余元素全为 0 的 $n$ 阶方阵. 例如 $E = \begin{bmatrix}
+1 &amp;amp; 0 &amp;amp; 0 &amp;amp; 0 \
+0 &amp;amp; 1 &amp;amp; 0 &amp;amp; 0 \
+0 &amp;amp; 0 &amp;amp; 1 &amp;amp; 0 \
+0 &amp;amp; 0 &amp;amp; 0 &amp;amp; 1
+\end{bmatrix}$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;对称矩阵&lt;/strong&gt; 有 $n$ 阶方阵 $A$ , 若 $A^T = A$ , 则称 $A$ 为对称矩阵. 即 $A_{ij}=A_{ji}, \ i \ne j$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;反对称矩阵&lt;/strong&gt;   有 $n$ 阶方阵 $A$ , 若 $A^T = -A$ , 则称 $A$ 为反对称矩阵&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;零矩阵&lt;/strong&gt; 元素全为 0 的矩阵, 记作 $O$ . 例如 $O = \begin{bmatrix}
+0 &amp;amp; 0 &amp;amp; 0 &amp;amp; 0 \
+0 &amp;amp; 0 &amp;amp; 0 &amp;amp; 0 \
+0 &amp;amp; 0 &amp;amp; 0 &amp;amp; 0 \
+0 &amp;amp; 0 &amp;amp; 0 &amp;amp; 0
+\end{bmatrix} $&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;同型矩阵&lt;/strong&gt; 两个矩阵行 列都相等. 则称这两个矩阵为同型矩阵&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;上/下三角矩阵&lt;/strong&gt; 主对角线上/下方全为 0 的矩阵&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;矩阵的计算&#34;&gt;矩阵的计算
+&lt;/h3&gt;&lt;h4 id=&#34;加减&#34;&gt;加减
+&lt;/h4&gt;&lt;ol&gt;
+&lt;li&gt;判断矩阵是否为同型矩阵&lt;/li&gt;
+&lt;li&gt;对应元素相加减&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;矩阵加减满足以下运算律:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;交换律 $A \pm B = B \pm A$&lt;/li&gt;
+&lt;li&gt;结合律 $A \pm B \pm C = (A \pm B) \pm C$&lt;/li&gt;
+&lt;li&gt;$A \pm O = A;$&lt;/li&gt;
+&lt;li&gt;$A + (-A) = O$&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;数乘&#34;&gt;数乘
+&lt;/h4&gt;&lt;p&gt;用数 $k$ 乘以矩阵的每一个元素, 记作 $kA$&lt;/p&gt;
+&lt;h4 id=&#34;乘法&#34;&gt;乘法
+&lt;/h4&gt;&lt;p&gt;设 $A = (a_{ik})&lt;em&gt;{m \times s}$ 是一个 $m \times s$ 矩阵, $B= (b&lt;/em&gt;{kj})&lt;em&gt;{s \times n}$ 矩阵, 则规定矩阵 $A$ 与矩阵 $B$ 的乘积是一个 $m \times n$ 矩阵 $C = (C&lt;/em&gt;{ij})_{m \times n}$ , 其中
+&lt;/p&gt;
+$$
+C_{ij} = a_{i1}b_{1j} + a_{i2}b_{2j} + \cdots + a_{is}b_{sj} = \sum_{k=1}^{s} a_{ik}b_{kj}, \ 
+(i=1, 2, \dots, m; \ j=1, 2, \dots, n)
+$$&lt;p&gt;
+矩阵 $C$ 的第 $i$ 行第 $j$ 列的元素等于矩阵 $A$ 的第 $i$ 行各元素与矩阵 $B$ 的第 $j$ 列对应元素乘积的和, 并且矩阵 $C$ 的行数等于矩阵 $A$ 的列数, 矩阵 $C$ 的列数等于矩阵 $B$ 的列数. 记作 $C=AB$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;矩阵乘法满足一下运算律:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;结合律 $(AB)C = A(BC)$&lt;/li&gt;
+&lt;li&gt;分配律 $(A+B)C = AC + BC，\ A(B+C) = AB + AC$&lt;/li&gt;
+&lt;li&gt;数与矩阵乘积的结合律 $k(AB) = (kA)B = A(kB)$ 其中 $k \in R$&lt;/li&gt;
+&lt;li&gt;$AE=A ; \ EA=A$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;矩阵乘法不满足交换律!!!&lt;/strong&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;方阵的幂&#34;&gt;方阵的幂
+&lt;/h4&gt;&lt;p&gt;设 $A$ 为 $n$ 阶方阵, $k \in N^+$ , 则称 $A^k = \underbrace{AA \cdots A}_{k}$&lt;/p&gt;
+&lt;p&gt;若约定 $A^0 = E$ , 则 $\forall \ k$ 和 $l \in N^+$ 都有 $A^kA^l = A^{k+l}$&lt;/p&gt;
+&lt;p&gt;对于任意的对角矩阵, 只需要将对角线上的元素乘以 $k$ 即可 $A = \begin{bmatrix} a_{11} &amp;amp; 0 \ 0 &amp;amp; a_{22} \end{bmatrix}, \
+A^3 = \begin{bmatrix} a_{11}^3 &amp;amp; 0 \ 0 &amp;amp; a_{22}^3 \end{bmatrix}$&lt;/p&gt;
+&lt;h3 id=&#34;矩阵的转置&#34;&gt;矩阵的转置
+&lt;/h3&gt;&lt;p&gt;由 $n$ 阶方阵 $A=(a_ij)_{m\times n}$ 的所有行和列互换后得到的矩阵, 称为矩阵 $A$ 的转置矩阵. 记作 $A^T$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;$(A^T)^T = A$&lt;/li&gt;
+&lt;li&gt;$(A+B)^T=A^T+B^T$&lt;/li&gt;
+&lt;li&gt;$(kA)^T=kA^T\ (k \in R)$&lt;/li&gt;
+&lt;li&gt;$(AB)^T = B^TA^T$&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;矩阵的行列式&#34;&gt;矩阵的行列式
+&lt;/h3&gt;&lt;p&gt;由 $n$ 阶方阵 $A=(a_ij)_{m\times m}$ 的元素按原来的位置所构成的行列式称为 $A$ 的行列式, 记作 $\begin{vmatrix}
+A
+\end{vmatrix} \ (\det A)$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;$|A^T| = |A|$&lt;/li&gt;
+&lt;li&gt;$|kA| = k^n|A|$ ( $k$ 为公因式, $n$ 为行列式的值)&lt;/li&gt;
+&lt;li&gt;$|AB| = |A||B|$&lt;/li&gt;
+&lt;li&gt;$|A|^k = |A^k|$&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;逆矩阵&#34;&gt;逆矩阵
+&lt;/h3&gt;&lt;p&gt;对于 $n$ 阶方阵 $A$ , 若存在一个 $n$ 阶方阵 $B$ , 且满足 $AB=BA=E$ . 则称矩阵可逆. 且 $A^{-1} = B$&lt;/p&gt;
+&lt;h4 id=&#34;逆矩阵的性质&#34;&gt;逆矩阵的性质
+&lt;/h4&gt;&lt;ol&gt;
+&lt;li&gt;若 $A$ 可逆, 则 $A^{-1}$ 也可逆. 且 $(A^{-1})^{-1}=A$&lt;/li&gt;
+&lt;li&gt;若 $A$ 可逆, 数 $k \ne 0$ , 则 $kA$ 也可逆. 且 $kA^{-1}=\frac1{k}{A^{-1}}$&lt;/li&gt;
+&lt;li&gt;若 $A, \ B$ 为同阶矩阵且均可逆, 则 $AB$ 可逆. 且 $(AB)^{-1}=B^{-1}A^{-1}$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;推论1&lt;/strong&gt; 矩阵乘法一般不满足交换律, 但若 $A$ 可逆, 则有 $AB=BA=E$ . 此时可使用交换律&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;推论2&lt;/strong&gt; 通过 $AB=O$ 一般不能推出 $A=O$ 或 $B=O$ . 但若 $A$ 可逆, 则 $AB=O \ \Rightarrow \ B=O$&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;推论3&lt;/strong&gt; 通过 $AB=AC$ 一般不能推出 $B=C$ . 但若 $A$ 可逆, 则 $AB=AC \ \Rightarrow \ B=C$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;矩阵求逆&#34;&gt;矩阵求逆
+&lt;/h4&gt;&lt;blockquote&gt;
+&lt;p&gt;矩阵可逆的充要条件是 $|A| \ne 0$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;公式法&lt;/strong&gt;
+&lt;/p&gt;
+$$
+   A^{-1} = \frac{A^*}{|A|}
+   $$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;初等变换&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;$A^*$ 为 $A$ 的伴随矩阵.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;求二阶伴随矩阵:&lt;/strong&gt; 主对调, 副变号&lt;/p&gt;
+$$
+ A = \begin{bmatrix} a &amp; c \\ d &amp; b \end{bmatrix}, \quad 
+ A^* = \begin{bmatrix} b &amp; -c \\ -d &amp; a \end{bmatrix}
+$$&lt;/blockquote&gt;
+&lt;h3 id=&#34;初等变换&#34;&gt;初等变换
+&lt;/h3&gt;&lt;p&gt;矩阵的初等行变换和初等列变换统称为矩阵的初等变换.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;矩阵的初等列变换不常用. 故本文章不会写相关内容&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;初等行变换&#34;&gt;初等行变换
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;对换变换:&lt;/strong&gt; 矩阵的两行互换&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;倍乘变换:&lt;/strong&gt; 用非0数 $k$ 乘以矩阵的某一行&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;倍加变换:&lt;/strong&gt; 把矩阵的某行元素的 $k$ 倍加到另一行的对应元素上&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h4 id=&#34;行阶梯型矩阵&#34;&gt;行阶梯型矩阵
+&lt;/h4&gt;&lt;p&gt;若矩阵满足如下两条需求:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;矩阵如果有零行(元素全为0的行), 则零行排在所有非零行(元素不全为0的行)的下面;&lt;/li&gt;
+&lt;li&gt;非零行的排列次序为: 第 $i$ 行 $(i&amp;gt;1)$ 的首非零元(左起第一个非零元素)所在列的序号大于上一行(第 $i-1$ 行)的首非零元所在列的序号&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;则称 $A$ 为行阶梯型矩阵
+&lt;/p&gt;
+$$
+A = \begin{bmatrix} 
+3 &amp; 2 &amp; 0 &amp; 1 \\ 
+0 &amp; 2 &amp; 4 &amp; 1 \\ 
+0 &amp; 0 &amp; 1 &amp; 3 
+\end{bmatrix}
+$$&lt;h4 id=&#34;行最简形矩阵&#34;&gt;行最简形矩阵
+&lt;/h4&gt;&lt;p&gt;若行阶梯型矩阵 $A$ 又满足如下条件:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;非零行的首非零元都是1;&lt;/li&gt;
+&lt;li&gt;非零行的首非零元所在的列的其余元素都为0&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;则称 $B$ 为行最简形矩阵
+&lt;/p&gt;
+$$
+B = \begin{bmatrix} 
+1 &amp; 0 &amp; 0 &amp; 1 \\ 
+0 &amp; 1 &amp; 0 &amp; 4 \\ 
+0 &amp; 0 &amp; 1 &amp; 2 
+\end{bmatrix}
+$$&lt;h4 id=&#34;初等矩阵&#34;&gt;初等矩阵
+&lt;/h4&gt;&lt;p&gt;对单位矩阵 $E$ 求一次初等变换所得到的矩阵称为初等矩阵&lt;/p&gt;
+&lt;h5 id=&#34;通过初等变换求逆矩阵&#34;&gt;通过初等变换求逆矩阵
+&lt;/h5&gt;&lt;p&gt;对 $A$ 和 $E$ 做相同的初等行变换, 只要将 $A$ 变换成 $E$ , 也就将 $E$ 变换成了 $A^{-1}$&lt;/p&gt;
+&lt;blockquote&gt;
+$$
+ (A|E) \Rightarrow (E|A^{-1})
+ $$&lt;/blockquote&gt;
+&lt;h3 id=&#34;矩阵的秩&#34;&gt;矩阵的秩
+&lt;/h3&gt;&lt;p&gt;设 $A$ 是 $m \times n$ 矩阵, 在 $A$ 中任取 $k$ 行 $k$ 列 $k \le  \min {m, \ n}$ ,将位于这些行和列相交处的元素, 按照原来的次序组成一个 $k$ 阶行列式, 称为矩阵 $A$ 的一个 $k$ 阶子式. 若矩阵 $A_{m \times n}$ 中存在一个 $r$ 阶子式不为0, 而所有高于 $r$ 阶子式全为0, 则称 $r$ 为矩阵 $A$ 的秩. 记作 $r(A)=r$ . 规定零矩阵的秩 $r(O)=0$ .&lt;/p&gt;
+&lt;p&gt;对于 $n$ 阶方阵 $A$ , 若 $r(A)=n$ , 则称 $A$ 为满秩&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;$n$ 阶方阵 $A$ 满秩的充分必要条件是 $|A| \ne 0$&lt;/p&gt;
+&lt;p&gt;$n$ 阶方阵 $A$ 可逆的充分必要条件是 $A$ 为满秩矩阵&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;矩阵方程&#34;&gt;矩阵方程
+&lt;/h3&gt;&lt;blockquote&gt;
+&lt;p&gt;待定&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h2 id=&#34;向量代数&#34;&gt;向量代数
 &lt;/h2&gt;&lt;h3 id=&#34;向量的概念&#34;&gt;向量的概念
 &lt;/h3&gt;&lt;p&gt;既有大小又有方向的量被成为向量, 也称矢量. 例如 $\overrightarrow{A}$ 或 $\overrightarrow{a}$&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;向量的模:&lt;/strong&gt; 指向量的大小, 记作 $|\overrightarrow{AB}|$ 或 $\overrightarrow{a}$&lt;/p&gt;
@@ -237,16 +896,142 @@ $$
      \sin \theta = \frac{|Am+Bn+Cp|}{\sqrt{m^2+n^2+p^2} \sqrt{A^2+B^2+C^2}}
      $$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h2 id=&#34;向量与线性方程组&#34;&gt;向量与线性方程组
-&lt;/h2&gt;</description>
+&lt;h2 id=&#34;向量组&#34;&gt;向量组
+&lt;/h2&gt;&lt;h3 id=&#34;向量组的概念&#34;&gt;向量组的概念
+&lt;/h3&gt;&lt;h3 id=&#34;向量的线性运算&#34;&gt;向量的线性运算
+&lt;/h3&gt;&lt;h3 id=&#34;向量组的线性相关性&#34;&gt;向量组的线性相关性
+&lt;/h3&gt;&lt;h3 id=&#34;极大线性无关组&#34;&gt;极大线性无关组
+&lt;/h3&gt;&lt;h3 id=&#34;向量组的秩&#34;&gt;向量组的秩
+&lt;/h3&gt;&lt;h2 id=&#34;线性方程组&#34;&gt;线性方程组
+&lt;/h2&gt;&lt;h3 id=&#34;线性方程组的概念&#34;&gt;线性方程组的概念
+&lt;/h3&gt;&lt;p&gt;方程组
+&lt;/p&gt;
+$$
+\begin{cases} 
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = b_1, \\ 
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = b_2, \\ 
+\vdots \\ 
+a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = b_m 
+\end{cases}
+$$&lt;p&gt;
+称为 $n$ 元线性方程组&lt;/p&gt;
+&lt;h4 id=&#34;有解的充要条件&#34;&gt;有解的充要条件
+&lt;/h4&gt;&lt;h5 id=&#34;齐次线性方程组-ax0&#34;&gt;齐次线性方程组 $Ax=0$
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;有唯一零解&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;$r(A)=n$  其中 $n$ 为列数, 即满秩&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;有非零解&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;$r(A) &amp;lt; n$ 含有 $n$ 个未知变量 $n$ 个方程的系数矩阵  或 $|A| = 0$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h5 id=&#34;非齐次线性方程组-axb&#34;&gt;非齐次线性方程组 $Ax=b$
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;有解&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;$r(A)=r(A|b)$ :&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;有唯一解&lt;/strong&gt; $r(A)=r(A|b)=n$&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;无穷多解&lt;/strong&gt; $r(A)=r(A|b) &amp;lt; n$&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;p&gt;$n$ 为未知变量的个数, 即 $A$ 的列数&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;无解&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;$r(A) \ne r(A|b)$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;齐次线性方程组&#34;&gt;齐次线性方程组
+&lt;/h3&gt;&lt;p&gt;线性方程组
+&lt;/p&gt;
+$$
+\begin{cases} 
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = 0, \\ 
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = 0, \\ 
+\vdots \\ 
+a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = 0 
+\end{cases}
+$$&lt;p&gt;
+称为 $n$ 元齐次线性方程组.
+&lt;/p&gt;
+$$
+A = \begin{bmatrix} 
+a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ 
+a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\ 
+\vdots &amp; \vdots &amp; &amp; \vdots \\ 
+a_{m1} &amp; a_{m2} &amp; \cdots &amp; a_{mn} 
+\end{bmatrix}, \quad 
+x = \begin{pmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{pmatrix}
+$$&lt;p&gt;
+上式中 $A$ 为方程组的系数矩阵,  $x$ 为方程组的未知数向量. 则方程组可表示为
+&lt;/p&gt;
+$$
+Ax=0
+$$&lt;p&gt;
+方程组只有零解的充要条件为 $a_1, a_2, &amp;hellip; , a_n$ 线性无关, 而 $a_1, a_2, &amp;hellip; , a_n$ 线性无关的充要条件为 $r(A)=n$ , 所以方程组只有零解的充要条件为 $r(A)=n$&lt;/p&gt;
+&lt;h4 id=&#34;其次线性方程组的解&#34;&gt;其次线性方程组的解
+&lt;/h4&gt;&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;性质&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;若 $\xi_1 , \xi_2$ 为齐次线性方程组 $Ax=0$ 的解, 则 $\xi_1 + \xi_2$ 也是 $Ax=0$ 的解&lt;/li&gt;
+&lt;li&gt;若 $\xi$ 为齐次线性方程组 $Ax=0$ 的解, 有一常数 $k$ , 则 $k \xi$ 也是 $Ax=0$ 的解&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;p&gt;若齐次线性方程组 $Ax=0$ 的解向量 $\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 满足:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;$\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 线性无关&lt;/li&gt;
+&lt;li&gt;$Ax=0$ 的每一个解都能由  $\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 线性表示&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;则把  $\xi_1 , \xi_2 , &amp;hellip; , \xi_s$ 称为方程组 $Ax=0$ 的一个基础解系, 基础解析的线性组合
+&lt;/p&gt;
+$$
+x = k_1 \xi_1 = k_2 \xi_2 + ... + k_n \xi_n
+$$&lt;p&gt;
+称为方程组 $Ax=0$ 的通解, 其中 $k_1, k_2, &amp;hellip; , k_n \in R$&lt;/p&gt;
+&lt;h3 id=&#34;非齐次线性方程组&#34;&gt;非齐次线性方程组
+&lt;/h3&gt;&lt;p&gt;线性方程组
+&lt;/p&gt;
+$$
+\begin{cases} 
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = b_1, \\ 
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = b_2, \\ 
+\vdots \\ 
+a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = b_m 
+\end{cases}
+$$&lt;p&gt;
+称为 $n$ 元非齐次线性方程组, 其中 $b_1, b_2, &amp;hellip;, b_n$ 不全为0&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;如果把线性方程组的常数项都换成0, 就能得到对应的齐次线性方程组, 得到的齐次线性方程组称为原方程组的导出组&lt;/p&gt;&lt;/blockquote&gt;
+$$
+A = \begin{bmatrix} 
+a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ 
+a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\ 
+\vdots &amp; \vdots &amp; &amp; \vdots \\ 
+a_{m1} &amp; a_{m2} &amp; \cdots &amp; a_{mn} 
+\end{bmatrix}, \quad 
+x = \begin{pmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{pmatrix}, \quad 
+b = \begin{pmatrix} b_1 \\ b_2 \\ \vdots \\ b_n \end{pmatrix}
+$$&lt;p&gt;方程组可以表示为
+&lt;/p&gt;
+$$
+Ax=b
+$$&lt;p&gt;
+称 $(A,b)$ 或 $(A|b)$ 为方程组的增广矩阵&lt;/p&gt;
+&lt;h4 id=&#34;非齐次线性方程组的解&#34;&gt;非齐次线性方程组的解
+&lt;/h4&gt;&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;性质&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;若 $\eta_1, \eta_2$ 为 $Ax=b$ 的两个解, 则 $\eta_1 - \eta_2$ 是齐次线性方程组 $Ax=0$ 的解&lt;/li&gt;
+&lt;li&gt;若 $\xi$ 为 $Ax=0$ 的解, $\eta$ 为 $Ax=b$ 的解, 则 $\xi + \eta$ 为 $Ax=b$ 的解&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;p&gt;当 $r(A)&amp;lt;r(B)$ 时, 非齐次线性方程组无解&lt;/p&gt;
+&lt;p&gt;当 $r(A)=r(B)=n$ 时, 非齐次线性方程组有唯一解&lt;/p&gt;
+&lt;p&gt;当 $r(A)=r(B)=r&amp;lt;n$ 时, 方程组有无穷多解, 若 $\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 为 $Ax=0$ 的基础解系, $\eta$ 为方程组 $Ax=b$ 的一个解, 则方程组 $Ax=b$ 的通解为
+&lt;/p&gt;
+$$
+x=k_1\xi_1 + k_2\xi_2 + ... + k_{n-r}\xi_{n-r} + \eta
+$$</description>
         </item>
         <item>
-        <title>高等数学-下 (更新中)</title>
-        <link>https://blog.candquarzy.top/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B-%E6%9B%B4%E6%96%B0%E4%B8%AD/</link>
+        <title>高等数学-下</title>
+        <link>https://blog.candquarzy.top/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B/</link>
         <pubDate>Sat, 06 Sep 2025 00:00:00 +0000</pubDate>
         
-        <guid>https://blog.candquarzy.top/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B-%E6%9B%B4%E6%96%B0%E4%B8%AD/</guid>
-        <description>&lt;img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/128601295_p0.webp" alt="Featured image of post 高等数学-下 (更新中)" /&gt;&lt;h1 id=&#34;微积分下&#34;&gt;微积分(下)
+        <guid>https://blog.candquarzy.top/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B/</guid>
+        <description>&lt;img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/128601295_p0.webp" alt="Featured image of post 高等数学-下" /&gt;&lt;h1 id=&#34;微积分下&#34;&gt;微积分(下)
 &lt;/h1&gt;&lt;h2 id=&#34;多元函数微分&#34;&gt;多元函数微分
 &lt;/h2&gt;&lt;h3 id=&#34;二元函数的极限&#34;&gt;二元函数的极限
 &lt;/h3&gt;$$
@@ -515,28 +1300,175 @@ $$&lt;ol&gt;
 &lt;h2 id=&#34;无穷级数&#34;&gt;无穷级数
 &lt;/h2&gt;&lt;h3 id=&#34;常数项级数&#34;&gt;常数项级数
 &lt;/h3&gt;$$
-\sum_{n=1}^{\infty} u_n = u_1+u_2+...+u_n+...
+\sum_{n=1}^{\infty} u_n = u_1+u_2+...+u_n+... \  (u_n &gt; 0)
 $$&lt;h4 id=&#34;常数项级数的审敛法&#34;&gt;常数项级数的审敛法
-&lt;/h4&gt;&lt;h5 id=&#34;比较审敛法&#34;&gt;比较审敛法
+&lt;/h4&gt;&lt;blockquote&gt;
+&lt;p&gt;优先级从上到下&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h5 id=&#34;发散定理&#34;&gt;发散定理
+&lt;/h5&gt;&lt;p&gt;当 $\lim u_n \to 0$ 不成立, 则级数发散&lt;/p&gt;
+&lt;h5 id=&#34;根值审敛法&#34;&gt;根值审敛法
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;设 $\sum_{n=1}^{\infty} u_n$ 是一个正项级数, 如果 $\lim_{n \to \infty} \sqrt[n]{u_n} = \rho$, 则有&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;当 $\rho &amp;lt; 1$ 时,  级数收敛&lt;/li&gt;
+&lt;li&gt;当 $\rho &amp;gt; 1$  或 $\lim_{n \to \infty} \sqrt[n]{u_n} = +\infty$ 时,  级数发散&lt;/li&gt;
+&lt;li&gt;当  $\rho = 1$ 时, 无法判断&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h5 id=&#34;比值审敛法&#34;&gt;比值审敛法
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;设 $\sum_{n=1}^{\infty} u_n$ 是一个正项级数, 如果 $\lim_{n \to \infty} \frac{u_{n+1}}{u_n} = \rho$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;当 $\rho &amp;lt; 1$ 时,  级数收敛&lt;/li&gt;
+&lt;li&gt;当 $\rho &amp;gt; 1$  或 $\lim_{n \to \infty} \frac{u_{n+1}}{u_n} = +\infty$ 时,  级数发散&lt;/li&gt;
+&lt;li&gt;当  $\rho = 1$ 时, 无法判断&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h5 id=&#34;比较审敛法极限形式&#34;&gt;比较审敛法(极限形式)
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;设 $\sum_{n=1}^{\infty}u_n$ 和 $\sum_{n=1}^{\infty}v_n$ 均为正项级数, 且 $\lim_{n \to \infty} \frac{u_n}{v_n} = A$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;若 $0&amp;lt;A&amp;lt;+\infty$ , 则 $\sum_{n=1}^{\infty}u_n$ 和 $\sum_{n=1}^{\infty}v_n$ 有相同的敛散性&lt;/li&gt;
+&lt;li&gt;若 $A=0$ , 且 $\sum_{n=1}^{\infty}v_n$ 收敛， 则 $\sum_{n=1}^{\infty}u_n$ 也收敛&lt;/li&gt;
+&lt;li&gt;若 $A=+\infty$ , 且 $\sum_{n=1}^{\infty}v_n$ 发散, 则 $\sum_{n=1}^{\infty}u_n$ 发散&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;可以使用等价无穷小替换的方式来选择 $v_n$&lt;/p&gt;
+&lt;p&gt;或者选择抓大头的方式来选择 $v_n$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h5 id=&#34;比较审敛法&#34;&gt;比较审敛法
 &lt;/h5&gt;&lt;blockquote&gt;
 &lt;p&gt;设 $\sum_{n=1}^{\infty}u_n$ 和 $\sum_{n=1}^{\infty}v_n$ 均为正项级数, 且 $u_n\le v_n(n=1,2,3,..)$&lt;/p&gt;&lt;/blockquote&gt;
 &lt;ol&gt;
 &lt;li&gt;如果级数 $\sum_{n=1}^{\infty}v_n$ 收敛,则级数 $\sum_{n=1}^{\infty}u_n$ 收敛&lt;/li&gt;
 &lt;li&gt;如果级数 $\sum_{n=1}^{\infty}u_n$ 发散,则级数 $\sum_{n=1}^{\infty}v_n$ 发散&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h5 id=&#34;比值审敛法&#34;&gt;比值审敛法
-&lt;/h5&gt;&lt;h5 id=&#34;根值审敛法&#34;&gt;根值审敛法
-&lt;/h5&gt;&lt;h4 id=&#34;交错级数的审敛法&#34;&gt;交错级数的审敛法
-&lt;/h4&gt;&lt;h4 id=&#34;绝对收敛与条件收敛&#34;&gt;绝对收敛与条件收敛
-&lt;/h4&gt;&lt;h3 id=&#34;幂级数&#34;&gt;幂级数
-&lt;/h3&gt;&lt;h4 id=&#34;阿贝尔定理&#34;&gt;阿贝尔定理
-&lt;/h4&gt;&lt;h4 id=&#34;幂级数的运算性质&#34;&gt;幂级数的运算性质
-&lt;/h4&gt;&lt;h3 id=&#34;函数展开成幂级数&#34;&gt;函数展开成幂级数
-&lt;/h3&gt;&lt;h4 id=&#34;泰勒公式与麦克劳林公式&#34;&gt;泰勒公式与麦克劳林公式
-&lt;/h4&gt;&lt;h4 id=&#34;泰勒级数与麦克劳林级数&#34;&gt;泰勒级数与麦克劳林级数
-&lt;/h4&gt;&lt;h4 id=&#34;直接展开&#34;&gt;直接展开
-&lt;/h4&gt;&lt;h4 id=&#34;间接展开&#34;&gt;间接展开
-&lt;/h4&gt;</description>
+&lt;blockquote&gt;
+&lt;p&gt;大收则小收，小发则大发&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;交错级数的审敛法莱布尼兹判别法&#34;&gt;交错级数的审敛法(莱布尼兹判别法)
+&lt;/h4&gt;&lt;blockquote&gt;
+&lt;p&gt;如果交错级数 $\sum_{n=1}^{\infty} (-1)^n-1 \ u_n$ 满足&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;$u_n \ge u_{n+1} \ (n = 1, 2, 3, &amp;hellip;)$&lt;/li&gt;
+&lt;li&gt;$\lim_{n \to \infty} u_n = 0$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;则级数  $\sum_{n=1}^{\infty} (-1)^n-1 \ u_n$ 收敛&lt;/p&gt;
+&lt;h4 id=&#34;绝对收敛与条件收敛&#34;&gt;绝对收敛与条件收敛
+&lt;/h4&gt;&lt;p&gt;设级数
+&lt;/p&gt;
+$$
+\sum_{n=1}^{\infty} u_n = u_1+u_2+...+u_n+...
+$$&lt;p&gt;
+其中 $u_n \in R$ , 则称该级数为任意项级数&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;对于任意项级数 $u_n$&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;如果 $\sum_{n=1}^{\infty} |u_n| $ 收敛, 则称 $\sum_{n=1}^{\infty} u_n $ 绝对收敛&lt;/p&gt;
+&lt;p&gt;如果 $\sum_{n=1}^{\infty} |u_n|$ 发散, 而级数 $\sum_{n=1}^{\infty} u_n $ 收敛，则称级数 $\sum_{n=1}^{\infty} u_n $ 条件收敛&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;如果级数 $\sum_{n=1}^{\infty} u_n $ 绝对收敛，则级数 $\sum_{n=1}^{\infty} u_n $ 一定收敛&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;幂级数&#34;&gt;幂级数
+&lt;/h3&gt;&lt;h4 id=&#34;幂级数-1&#34;&gt;幂级数
+&lt;/h4&gt;&lt;p&gt;形如
+&lt;/p&gt;
+$$
+\sum_{n=1}^{\infty} a_nx^n = a_0 +a_1x + a_2 x^2 + ... + a_nx^n + ...
+$$&lt;p&gt;
+此时称级数为 $x$ 的幂级数&lt;/p&gt;
+&lt;h4 id=&#34;幂级数的敛散性&#34;&gt;幂级数的敛散性
+&lt;/h4&gt;&lt;p&gt;对于幂级数 $\sum_{n=1}^{\infty} a_nx^n$ ,  设 $\lim_{n\to \infty} \frac{a_{n+1}}{a_n} = \rho$ , 该级数的收敛半径为 $R$ ， 则&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;若 $\rho \ne 0$ , 则 $R = \frac1 {\rho}$&lt;/li&gt;
+&lt;li&gt;若 $\rho=0$, 则 $R=+\infty$&lt;/li&gt;
+&lt;li&gt;若 $\rho = +\infty$ , 则 $R=0$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;上述的正数 $R$ 成为幂级数 $\sum_{n=1}^{\infty} a_nx^n$ 的&lt;strong&gt;收敛半径&lt;/strong&gt;，开区间 $(-R, R)$ 成为称为幂级数的&lt;strong&gt;收敛区间&lt;/strong&gt; ，由收敛区间及幂级数在 $x\in \pm R$ 处的敛散性就可以得到幂级数的收敛域&lt;/p&gt;
+&lt;h5 id=&#34;幂级数收敛区间的判别方式&#34;&gt;幂级数收敛区间的判别方式
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;不缺项情形：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;使用比值判别法(不包括 $x$)&lt;/p&gt;
+&lt;p&gt;$\lim_{n \to \infty} \frac{u_{n+1}}{u_n} = \rho$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;缺项情形：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;直接法&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;适用于$\sum_{n=1}^{\infty} a_n(x-k)^n$ 、 $\sum_{n=1}^{\infty} a_nx^{2n}$、 $\sum_{n=1}^{\infty} a_nx^{2n-1}$ 等(通用)&lt;/p&gt;
+&lt;p&gt;令 $\lim_{n\to \infty} \left | \frac{u_{n+1}(x)}{u_n(x)} \right | \ &amp;lt; \ 1$ , 后解出收敛半径及收敛区间&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;公式法&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;适用于$\sum_{n=1}^{\infty} a_n(x-k)^n$ 、 $\sum_{n=1}^{\infty} a_nx^{2n}$ 等&lt;/p&gt;
+&lt;p&gt;换元，令 $t=x-k$,  $t=x^2$, 求出 $t$ 的收敛半径，再进行变量回代求出原级数的收敛半径和收敛区间&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h4 id=&#34;幂级数的性质&#34;&gt;幂级数的性质
+&lt;/h4&gt;&lt;h5 id=&#34;四则运算&#34;&gt;四则运算
+&lt;/h5&gt;&lt;p&gt;设幂级数 $\sum_{n=1}^{\infty} a_nx^n$ 在收敛区间 $(-R_1, R_1), (R_1&amp;gt;0)$ 内的和函数为 $S_1(x)$ , 幂级数 $\sum_{n=1}^{\infty} b_nx^n$ 在收敛区间 $(-R_2, R_2), (R_2&amp;gt;0)$ 内的和函数为 $S_2(x)$ , 取 $R=min{R_1, \ R_2}$ 作为收敛半径&lt;/p&gt;
+&lt;h4 id=&#34;幂级数的和函数的性质&#34;&gt;幂级数的和函数的性质
+&lt;/h4&gt;&lt;p&gt;设幂级数 $\sum_{n=1}^{\infty} a_nx^n$ 在收敛区间 $(-R, R), (R&amp;gt;0)$ 内的和函数为 $S(x)$ , 则&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;$S(x)$ 在其收敛域上连续, 当 $x_0 \in (-R, \ R)$ 时, 有
+&lt;/p&gt;
+$$
+   \lim_{x\to x_0}(\sum_{n=0}^{\infty}a_nx^n)=\sum_{n=0}^{\infty}(\lim_{x\to x_0}a_nx^n)=\sum_{n=0}^{\infty}a_nx^n=S(x_0)
+   $$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;逐项求导 收敛区间 $(-R, R)$
+&lt;/p&gt;
+$$
+   S&#39;(x)=(\sum_{n=0}^{\infty}a_nx^n)&#39;=\sum_{n=0}^{\infty}(a_nx^n)&#39;=\sum_{n=1}^{\infty}na_nx^{n-1}
+   $$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;逐项积分 收敛区间 $(-R, R)$​
+&lt;/p&gt;
+$$
+   \int_0^x S(t)\ dt = \int_0^x (\sum_{n=0}^\infty a_nt^n)\ dt = \sum_{n=0}^\infty(\int_0^x a_nt^n\ dt) = \sum_{n=0}^\infty \frac{a_n}{n+1}x^{n+1}
+   $$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;求和函数方法:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;求级数收敛域&lt;/li&gt;
+&lt;li&gt;根据 $a_n$ 的情况先进行求导或积分&lt;/li&gt;
+&lt;li&gt;转换成等比求和公式形式进行求和&lt;/li&gt;
+&lt;li&gt;反过来进行积分或求导&lt;/li&gt;
+&lt;li&gt;写出最后的结果(要写出 $x$ 的范围)&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;常用展开式&#34;&gt;常用展开式
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;指数函数
+&lt;/p&gt;
+$$e^x = \sum_{n=0}^{\infty} \frac{x^n}{n!}, \quad x \in (-\infty, +\infty)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;正弦函数
+&lt;/p&gt;
+$$\sin x = \sum_{n=0}^{\infty} (-1)^n \frac{x^{2n+1}}{(2n+1)!}, \quad x \in (-\infty, +\infty)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;几何级数 (1)
+&lt;/p&gt;
+$$\frac{1}{1+x} = \sum_{n=0}^{\infty} (-1)^n x^n, \quad x \in (-1, 1)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;几何级数 (2)
+&lt;/p&gt;
+$$\frac{1}{1-x} = \sum_{n=0}^{\infty} x^n, \quad x \in (-1, 1)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;对数函数
+&lt;/p&gt;
+$$\ln(1+x) = \sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n}x^n, \quad x \in (-1, 1]$$&lt;/li&gt;
+&lt;li&gt;&lt;/li&gt;
+&lt;/ol&gt;
+$$\frac{1}{1+x^2} = \sum_{n=0}^{\infty} (-1)^n x^{2n}, \quad x \in (-1, 1)$$&lt;ol start=&#34;7&#34;&gt;
+&lt;li&gt;
+&lt;p&gt;余弦函数
+&lt;/p&gt;
+$$\cos x = \sum_{n=0}^{\infty} (-1)^n \frac{x^{2n}}{(2n)!}, \quad x \in (-\infty, +\infty)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;反正切函数
+&lt;/p&gt;
+$$\arctan x = \sum_{n=0}^{\infty} \frac{(-1)^n}{2n+1} x^{2n+1}, \quad x \in [-1, 1]$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;一般指数函数
+&lt;/p&gt;
+$$a^x = e^{x \ln a} = \sum_{n=0}^{\infty} \frac{(\ln a)^n}{n!}x^n, \quad x \in (-\infty, +\infty)$$&lt;/li&gt;
+&lt;/ol&gt;
+</description>
         </item>
         <item>
         <title>高等数学-上</title>

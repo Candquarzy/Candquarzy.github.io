@@ -8,12 +8,12 @@
         <language>zh-cn</language>
         <copyright>By Candy</copyright>
         <lastBuildDate>Sat, 06 Sep 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://blog.candquarzy.top/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/index.xml" rel="self" type="application/rss+xml" /><item>
-        <title>高等数学-下 (更新中)</title>
-        <link>https://blog.candquarzy.top/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B-%E6%9B%B4%E6%96%B0%E4%B8%AD/</link>
+        <title>高等数学-下</title>
+        <link>https://blog.candquarzy.top/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B/</link>
         <pubDate>Sat, 06 Sep 2025 00:00:00 +0000</pubDate>
         
-        <guid>https://blog.candquarzy.top/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B-%E6%9B%B4%E6%96%B0%E4%B8%AD/</guid>
-        <description>&lt;img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/128601295_p0.webp" alt="Featured image of post 高等数学-下 (更新中)" /&gt;&lt;h1 id=&#34;微积分下&#34;&gt;微积分(下)
+        <guid>https://blog.candquarzy.top/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B/</guid>
+        <description>&lt;img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/128601295_p0.webp" alt="Featured image of post 高等数学-下" /&gt;&lt;h1 id=&#34;微积分下&#34;&gt;微积分(下)
 &lt;/h1&gt;&lt;h2 id=&#34;多元函数微分&#34;&gt;多元函数微分
 &lt;/h2&gt;&lt;h3 id=&#34;二元函数的极限&#34;&gt;二元函数的极限
 &lt;/h3&gt;$$
@@ -282,28 +282,175 @@ $$&lt;ol&gt;
 &lt;h2 id=&#34;无穷级数&#34;&gt;无穷级数
 &lt;/h2&gt;&lt;h3 id=&#34;常数项级数&#34;&gt;常数项级数
 &lt;/h3&gt;$$
-\sum_{n=1}^{\infty} u_n = u_1+u_2+...+u_n+...
+\sum_{n=1}^{\infty} u_n = u_1+u_2+...+u_n+... \  (u_n &gt; 0)
 $$&lt;h4 id=&#34;常数项级数的审敛法&#34;&gt;常数项级数的审敛法
-&lt;/h4&gt;&lt;h5 id=&#34;比较审敛法&#34;&gt;比较审敛法
+&lt;/h4&gt;&lt;blockquote&gt;
+&lt;p&gt;优先级从上到下&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h5 id=&#34;发散定理&#34;&gt;发散定理
+&lt;/h5&gt;&lt;p&gt;当 $\lim u_n \to 0$ 不成立, 则级数发散&lt;/p&gt;
+&lt;h5 id=&#34;根值审敛法&#34;&gt;根值审敛法
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;设 $\sum_{n=1}^{\infty} u_n$ 是一个正项级数, 如果 $\lim_{n \to \infty} \sqrt[n]{u_n} = \rho$, 则有&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;当 $\rho &amp;lt; 1$ 时,  级数收敛&lt;/li&gt;
+&lt;li&gt;当 $\rho &amp;gt; 1$  或 $\lim_{n \to \infty} \sqrt[n]{u_n} = +\infty$ 时,  级数发散&lt;/li&gt;
+&lt;li&gt;当  $\rho = 1$ 时, 无法判断&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h5 id=&#34;比值审敛法&#34;&gt;比值审敛法
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;设 $\sum_{n=1}^{\infty} u_n$ 是一个正项级数, 如果 $\lim_{n \to \infty} \frac{u_{n+1}}{u_n} = \rho$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;当 $\rho &amp;lt; 1$ 时,  级数收敛&lt;/li&gt;
+&lt;li&gt;当 $\rho &amp;gt; 1$  或 $\lim_{n \to \infty} \frac{u_{n+1}}{u_n} = +\infty$ 时,  级数发散&lt;/li&gt;
+&lt;li&gt;当  $\rho = 1$ 时, 无法判断&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h5 id=&#34;比较审敛法极限形式&#34;&gt;比较审敛法(极限形式)
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;设 $\sum_{n=1}^{\infty}u_n$ 和 $\sum_{n=1}^{\infty}v_n$ 均为正项级数, 且 $\lim_{n \to \infty} \frac{u_n}{v_n} = A$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;若 $0&amp;lt;A&amp;lt;+\infty$ , 则 $\sum_{n=1}^{\infty}u_n$ 和 $\sum_{n=1}^{\infty}v_n$ 有相同的敛散性&lt;/li&gt;
+&lt;li&gt;若 $A=0$ , 且 $\sum_{n=1}^{\infty}v_n$ 收敛， 则 $\sum_{n=1}^{\infty}u_n$ 也收敛&lt;/li&gt;
+&lt;li&gt;若 $A=+\infty$ , 且 $\sum_{n=1}^{\infty}v_n$ 发散, 则 $\sum_{n=1}^{\infty}u_n$ 发散&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;可以使用等价无穷小替换的方式来选择 $v_n$&lt;/p&gt;
+&lt;p&gt;或者选择抓大头的方式来选择 $v_n$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h5 id=&#34;比较审敛法&#34;&gt;比较审敛法
 &lt;/h5&gt;&lt;blockquote&gt;
 &lt;p&gt;设 $\sum_{n=1}^{\infty}u_n$ 和 $\sum_{n=1}^{\infty}v_n$ 均为正项级数, 且 $u_n\le v_n(n=1,2,3,..)$&lt;/p&gt;&lt;/blockquote&gt;
 &lt;ol&gt;
 &lt;li&gt;如果级数 $\sum_{n=1}^{\infty}v_n$ 收敛,则级数 $\sum_{n=1}^{\infty}u_n$ 收敛&lt;/li&gt;
 &lt;li&gt;如果级数 $\sum_{n=1}^{\infty}u_n$ 发散,则级数 $\sum_{n=1}^{\infty}v_n$ 发散&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h5 id=&#34;比值审敛法&#34;&gt;比值审敛法
-&lt;/h5&gt;&lt;h5 id=&#34;根值审敛法&#34;&gt;根值审敛法
-&lt;/h5&gt;&lt;h4 id=&#34;交错级数的审敛法&#34;&gt;交错级数的审敛法
-&lt;/h4&gt;&lt;h4 id=&#34;绝对收敛与条件收敛&#34;&gt;绝对收敛与条件收敛
-&lt;/h4&gt;&lt;h3 id=&#34;幂级数&#34;&gt;幂级数
-&lt;/h3&gt;&lt;h4 id=&#34;阿贝尔定理&#34;&gt;阿贝尔定理
-&lt;/h4&gt;&lt;h4 id=&#34;幂级数的运算性质&#34;&gt;幂级数的运算性质
-&lt;/h4&gt;&lt;h3 id=&#34;函数展开成幂级数&#34;&gt;函数展开成幂级数
-&lt;/h3&gt;&lt;h4 id=&#34;泰勒公式与麦克劳林公式&#34;&gt;泰勒公式与麦克劳林公式
-&lt;/h4&gt;&lt;h4 id=&#34;泰勒级数与麦克劳林级数&#34;&gt;泰勒级数与麦克劳林级数
-&lt;/h4&gt;&lt;h4 id=&#34;直接展开&#34;&gt;直接展开
-&lt;/h4&gt;&lt;h4 id=&#34;间接展开&#34;&gt;间接展开
-&lt;/h4&gt;</description>
+&lt;blockquote&gt;
+&lt;p&gt;大收则小收，小发则大发&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h4 id=&#34;交错级数的审敛法莱布尼兹判别法&#34;&gt;交错级数的审敛法(莱布尼兹判别法)
+&lt;/h4&gt;&lt;blockquote&gt;
+&lt;p&gt;如果交错级数 $\sum_{n=1}^{\infty} (-1)^n-1 \ u_n$ 满足&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;$u_n \ge u_{n+1} \ (n = 1, 2, 3, &amp;hellip;)$&lt;/li&gt;
+&lt;li&gt;$\lim_{n \to \infty} u_n = 0$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;则级数  $\sum_{n=1}^{\infty} (-1)^n-1 \ u_n$ 收敛&lt;/p&gt;
+&lt;h4 id=&#34;绝对收敛与条件收敛&#34;&gt;绝对收敛与条件收敛
+&lt;/h4&gt;&lt;p&gt;设级数
+&lt;/p&gt;
+$$
+\sum_{n=1}^{\infty} u_n = u_1+u_2+...+u_n+...
+$$&lt;p&gt;
+其中 $u_n \in R$ , 则称该级数为任意项级数&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;对于任意项级数 $u_n$&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;如果 $\sum_{n=1}^{\infty} |u_n| $ 收敛, 则称 $\sum_{n=1}^{\infty} u_n $ 绝对收敛&lt;/p&gt;
+&lt;p&gt;如果 $\sum_{n=1}^{\infty} |u_n|$ 发散, 而级数 $\sum_{n=1}^{\infty} u_n $ 收敛，则称级数 $\sum_{n=1}^{\infty} u_n $ 条件收敛&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;如果级数 $\sum_{n=1}^{\infty} u_n $ 绝对收敛，则级数 $\sum_{n=1}^{\infty} u_n $ 一定收敛&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;幂级数&#34;&gt;幂级数
+&lt;/h3&gt;&lt;h4 id=&#34;幂级数-1&#34;&gt;幂级数
+&lt;/h4&gt;&lt;p&gt;形如
+&lt;/p&gt;
+$$
+\sum_{n=1}^{\infty} a_nx^n = a_0 +a_1x + a_2 x^2 + ... + a_nx^n + ...
+$$&lt;p&gt;
+此时称级数为 $x$ 的幂级数&lt;/p&gt;
+&lt;h4 id=&#34;幂级数的敛散性&#34;&gt;幂级数的敛散性
+&lt;/h4&gt;&lt;p&gt;对于幂级数 $\sum_{n=1}^{\infty} a_nx^n$ ,  设 $\lim_{n\to \infty} \frac{a_{n+1}}{a_n} = \rho$ , 该级数的收敛半径为 $R$ ， 则&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;若 $\rho \ne 0$ , 则 $R = \frac1 {\rho}$&lt;/li&gt;
+&lt;li&gt;若 $\rho=0$, 则 $R=+\infty$&lt;/li&gt;
+&lt;li&gt;若 $\rho = +\infty$ , 则 $R=0$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;上述的正数 $R$ 成为幂级数 $\sum_{n=1}^{\infty} a_nx^n$ 的&lt;strong&gt;收敛半径&lt;/strong&gt;，开区间 $(-R, R)$ 成为称为幂级数的&lt;strong&gt;收敛区间&lt;/strong&gt; ，由收敛区间及幂级数在 $x\in \pm R$ 处的敛散性就可以得到幂级数的收敛域&lt;/p&gt;
+&lt;h5 id=&#34;幂级数收敛区间的判别方式&#34;&gt;幂级数收敛区间的判别方式
+&lt;/h5&gt;&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;不缺项情形：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;使用比值判别法(不包括 $x$)&lt;/p&gt;
+&lt;p&gt;$\lim_{n \to \infty} \frac{u_{n+1}}{u_n} = \rho$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;缺项情形：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;直接法&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;适用于$\sum_{n=1}^{\infty} a_n(x-k)^n$ 、 $\sum_{n=1}^{\infty} a_nx^{2n}$、 $\sum_{n=1}^{\infty} a_nx^{2n-1}$ 等(通用)&lt;/p&gt;
+&lt;p&gt;令 $\lim_{n\to \infty} \left | \frac{u_{n+1}(x)}{u_n(x)} \right | \ &amp;lt; \ 1$ , 后解出收敛半径及收敛区间&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;公式法&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;适用于$\sum_{n=1}^{\infty} a_n(x-k)^n$ 、 $\sum_{n=1}^{\infty} a_nx^{2n}$ 等&lt;/p&gt;
+&lt;p&gt;换元，令 $t=x-k$,  $t=x^2$, 求出 $t$ 的收敛半径，再进行变量回代求出原级数的收敛半径和收敛区间&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h4 id=&#34;幂级数的性质&#34;&gt;幂级数的性质
+&lt;/h4&gt;&lt;h5 id=&#34;四则运算&#34;&gt;四则运算
+&lt;/h5&gt;&lt;p&gt;设幂级数 $\sum_{n=1}^{\infty} a_nx^n$ 在收敛区间 $(-R_1, R_1), (R_1&amp;gt;0)$ 内的和函数为 $S_1(x)$ , 幂级数 $\sum_{n=1}^{\infty} b_nx^n$ 在收敛区间 $(-R_2, R_2), (R_2&amp;gt;0)$ 内的和函数为 $S_2(x)$ , 取 $R=min{R_1, \ R_2}$ 作为收敛半径&lt;/p&gt;
+&lt;h4 id=&#34;幂级数的和函数的性质&#34;&gt;幂级数的和函数的性质
+&lt;/h4&gt;&lt;p&gt;设幂级数 $\sum_{n=1}^{\infty} a_nx^n$ 在收敛区间 $(-R, R), (R&amp;gt;0)$ 内的和函数为 $S(x)$ , 则&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;$S(x)$ 在其收敛域上连续, 当 $x_0 \in (-R, \ R)$ 时, 有
+&lt;/p&gt;
+$$
+   \lim_{x\to x_0}(\sum_{n=0}^{\infty}a_nx^n)=\sum_{n=0}^{\infty}(\lim_{x\to x_0}a_nx^n)=\sum_{n=0}^{\infty}a_nx^n=S(x_0)
+   $$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;逐项求导 收敛区间 $(-R, R)$
+&lt;/p&gt;
+$$
+   S&#39;(x)=(\sum_{n=0}^{\infty}a_nx^n)&#39;=\sum_{n=0}^{\infty}(a_nx^n)&#39;=\sum_{n=1}^{\infty}na_nx^{n-1}
+   $$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;逐项积分 收敛区间 $(-R, R)$​
+&lt;/p&gt;
+$$
+   \int_0^x S(t)\ dt = \int_0^x (\sum_{n=0}^\infty a_nt^n)\ dt = \sum_{n=0}^\infty(\int_0^x a_nt^n\ dt) = \sum_{n=0}^\infty \frac{a_n}{n+1}x^{n+1}
+   $$&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;求和函数方法:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;求级数收敛域&lt;/li&gt;
+&lt;li&gt;根据 $a_n$ 的情况先进行求导或积分&lt;/li&gt;
+&lt;li&gt;转换成等比求和公式形式进行求和&lt;/li&gt;
+&lt;li&gt;反过来进行积分或求导&lt;/li&gt;
+&lt;li&gt;写出最后的结果(要写出 $x$ 的范围)&lt;/li&gt;
+&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;常用展开式&#34;&gt;常用展开式
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;指数函数
+&lt;/p&gt;
+$$e^x = \sum_{n=0}^{\infty} \frac{x^n}{n!}, \quad x \in (-\infty, +\infty)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;正弦函数
+&lt;/p&gt;
+$$\sin x = \sum_{n=0}^{\infty} (-1)^n \frac{x^{2n+1}}{(2n+1)!}, \quad x \in (-\infty, +\infty)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;几何级数 (1)
+&lt;/p&gt;
+$$\frac{1}{1+x} = \sum_{n=0}^{\infty} (-1)^n x^n, \quad x \in (-1, 1)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;几何级数 (2)
+&lt;/p&gt;
+$$\frac{1}{1-x} = \sum_{n=0}^{\infty} x^n, \quad x \in (-1, 1)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;对数函数
+&lt;/p&gt;
+$$\ln(1+x) = \sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n}x^n, \quad x \in (-1, 1]$$&lt;/li&gt;
+&lt;li&gt;&lt;/li&gt;
+&lt;/ol&gt;
+$$\frac{1}{1+x^2} = \sum_{n=0}^{\infty} (-1)^n x^{2n}, \quad x \in (-1, 1)$$&lt;ol start=&#34;7&#34;&gt;
+&lt;li&gt;
+&lt;p&gt;余弦函数
+&lt;/p&gt;
+$$\cos x = \sum_{n=0}^{\infty} (-1)^n \frac{x^{2n}}{(2n)!}, \quad x \in (-\infty, +\infty)$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;反正切函数
+&lt;/p&gt;
+$$\arctan x = \sum_{n=0}^{\infty} \frac{(-1)^n}{2n+1} x^{2n+1}, \quad x \in [-1, 1]$$&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;一般指数函数
+&lt;/p&gt;
+$$a^x = e^{x \ln a} = \sum_{n=0}^{\infty} \frac{(\ln a)^n}{n!}x^n, \quad x \in (-\infty, +\infty)$$&lt;/li&gt;
+&lt;/ol&gt;
+</description>
         </item>
         <item>
         <title>高等数学-上</title>

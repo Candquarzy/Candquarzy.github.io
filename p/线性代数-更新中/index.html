@@ -294,10 +294,59 @@
         <div class="widget--toc">
             <nav id="TableOfContents">
   <ol>
-    <li><a href="#行列式">行列式</a></li>
+    <li><a href="#行列式">行列式</a>
+      <ol>
+        <li><a href="#二阶三阶行列式">二阶三阶行列式</a>
+          <ol>
+            <li><a href="#二阶行列式">二阶行列式</a></li>
+            <li><a href="#三阶行列式">三阶行列式</a></li>
+          </ol>
+        </li>
+        <li><a href="#n-阶行列式">n 阶行列式</a>
+          <ol>
+            <li></li>
+            <li><a href="#对角行列式">对角行列式</a></li>
+          </ol>
+        </li>
+        <li><a href="#行列式的性质">行列式的性质</a></li>
+        <li><a href="#拉普拉斯展开定理">拉普拉斯展开定理</a>
+          <ol>
+            <li><a href="#余子式">余子式</a></li>
+            <li><a href="#代数余子式">代数余子式</a></li>
+          </ol>
+        </li>
+        <li><a href="#克莱姆法则">克莱姆法则</a></li>
+      </ol>
+    </li>
     <li><a href="#矩阵">矩阵</a>
       <ol>
-        <li><a href="#初等行变换">初等行变换</a></li>
+        <li><a href="#特殊矩阵">特殊矩阵</a></li>
+        <li><a href="#矩阵的计算">矩阵的计算</a>
+          <ol>
+            <li><a href="#加减">加减</a></li>
+            <li><a href="#数乘">数乘</a></li>
+            <li><a href="#乘法">乘法</a></li>
+            <li><a href="#方阵的幂">方阵的幂</a></li>
+          </ol>
+        </li>
+        <li><a href="#矩阵的转置">矩阵的转置</a></li>
+        <li><a href="#矩阵的行列式">矩阵的行列式</a></li>
+        <li><a href="#逆矩阵">逆矩阵</a>
+          <ol>
+            <li><a href="#逆矩阵的性质">逆矩阵的性质</a></li>
+            <li><a href="#矩阵求逆">矩阵求逆</a></li>
+          </ol>
+        </li>
+        <li><a href="#初等变换">初等变换</a></li>
+        <li><a href="#初等行变换">初等行变换</a>
+          <ol>
+            <li><a href="#行阶梯型矩阵">行阶梯型矩阵</a></li>
+            <li><a href="#行最简形矩阵">行最简形矩阵</a></li>
+            <li><a href="#初等矩阵">初等矩阵</a></li>
+          </ol>
+        </li>
+        <li><a href="#矩阵的秩">矩阵的秩</a></li>
+        <li><a href="#矩阵方程">矩阵方程</a></li>
       </ol>
     </li>
     <li><a href="#向量代数">向量代数</a>
@@ -324,7 +373,34 @@
         <li><a href="#直线与平面的位置关系">直线与平面的位置关系</a></li>
       </ol>
     </li>
-    <li><a href="#向量与线性方程组">向量与线性方程组</a></li>
+    <li><a href="#向量组">向量组</a>
+      <ol>
+        <li><a href="#向量组的概念">向量组的概念</a></li>
+        <li><a href="#向量的线性运算">向量的线性运算</a></li>
+        <li><a href="#向量组的线性相关性">向量组的线性相关性</a></li>
+        <li><a href="#极大线性无关组">极大线性无关组</a></li>
+        <li><a href="#向量组的秩">向量组的秩</a></li>
+      </ol>
+    </li>
+    <li><a href="#线性方程组">线性方程组</a>
+      <ol>
+        <li><a href="#线性方程组的概念">线性方程组的概念</a>
+          <ol>
+            <li><a href="#有解的充要条件">有解的充要条件</a></li>
+          </ol>
+        </li>
+        <li><a href="#齐次线性方程组">齐次线性方程组</a>
+          <ol>
+            <li><a href="#其次线性方程组的解">其次线性方程组的解</a></li>
+          </ol>
+        </li>
+        <li><a href="#非齐次线性方程组">非齐次线性方程组</a>
+          <ol>
+            <li><a href="#非齐次线性方程组的解">非齐次线性方程组的解</a></li>
+          </ol>
+        </li>
+      </ol>
+    </li>
   </ol>
 </nav>
         </div>
@@ -396,7 +472,7 @@
         <div>
             <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-file-typography"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" /><path d="M11 18h2" /><path d="M12 18v-7" /><path d="M9 12v-1h6v1" /></svg>
             <time class="article-time--reading">
-                971 字
+                4780 字
             </time>
         </div>
         
@@ -414,7 +490,7 @@
 
 
                 <time class="article-time--reading">
-                    阅读时长: 2 分钟
+                    阅读时长: 10 分钟
                 </time>
             </div>
         
@@ -431,9 +507,250 @@
     
     <h1 id="线性代数">线性代数
 </h1><h2 id="行列式">行列式
-</h2><h2 id="矩阵">矩阵
-</h2><h3 id="初等行变换">初等行变换
-</h3><h2 id="向量代数">向量代数
+</h2><h3 id="二阶三阶行列式">二阶三阶行列式
+</h3><h4 id="二阶行列式">二阶行列式
+</h4>$$
+D = \left| \begin{array}{cc} a_{11} & a_{12} \\ a_{21} & a_{22} \end{array} \right| = a_{11}a_{22} - a_{12}a_{21} 
+$$<blockquote>
+<p><strong>计算方式:</strong> 主对角线相乘 - 副对角线相乘 <strong>(对角线法则)</strong></p></blockquote>
+<h4 id="三阶行列式">三阶行列式
+</h4>$$
+D=\left|\begin{array}{cccc}a_{11} & a_{12} & a_{13} \\a_{21} & a_{22} & a_{23} \\a_{31} & a_{32} & a_{33}\end{array}\right|=\begin{array}{c}a_{11} a_{22} a_{33}+a_{12} a_{23} a_{31}+a_{3} a_{21} a_{32}-a_{13} a_{22} a_{31}-a_{12} a_{21} a_{33}-a_{11} a_{23} a_{32}\end{array} 
+$$<blockquote>
+<p><strong>计算方式:</strong> 主对角线相乘 - 副对角线相乘</p></blockquote>
+<h3 id="n-阶行列式">n 阶行列式
+</h3>$$
+D = \left| \begin{array}{ccccc} a_{11} & a_{12} & \cdots & a_{1n} \\ a_{21} & a_{22} & \cdots & a_{2n} \\ \vdots & \vdots & & \vdots \\ a_{n1} & a_{n2} & \cdots & a_{nn} \end{array} \right|
+$$<h5 id="上三角行列式">上三角行列式
+</h5>$$
+A = \left | \begin{array}{cccc}a_{11} & a_{12} & a_{13} & a_{14} \\ 0 & a_{22} & a_{23} & a_{24} \\ 0 & 0 & \cdots & \cdots \\ 0 & 0 & 0 & a_{nn}\end{array} \right |
+$$<blockquote>
+<p><strong>计算方式:</strong> 主对角线相乘</p></blockquote>
+<h5 id="下三角行列式">下三角行列式
+</h5>$$
+A = \left | \begin{array}{cccc} 
+a_{11} & 0 & 0 & 0 \\ 
+a_{21} & a_{22} & 0 & 0 \\ 
+\cdots & \cdots & \cdots & 0 \\ 
+a_{n1} & a_{n2} & a_{n3} & a_{nn} 
+\end{array} \right |
+$$<blockquote>
+<p><strong>计算方式:</strong> 主对角线相乘</p></blockquote>
+<h4 id="对角行列式">对角行列式
+</h4>$$
+A = \left | \begin{array}{cccc}a_{11} & 0 & 0 & 0 \\ 0 & a_{22} & 0 & 0 \\ 0 & 0 & \cdots & 0 \\ 0 & 0 & 0 & a_{nn} \end{array} \right |
+$$<blockquote>
+<p><strong>计算方式:</strong> 主对角线相乘</p></blockquote>
+<h3 id="行列式的性质">行列式的性质
+</h3><ol>
+<li>
+<p>行列式与它的转置行列式相等</p>
+</li>
+<li>
+<p>行列式的某两行(列)互换, 行列式要变号</p>
+</li>
+<li>
+<p>可以用用非零常数 $k$ 乘以行列式的某一列</p>
+</li>
+<li>
+<p>把行列式的某一行(列)的各元素乘以同一数 $k$ 然后加到另一行(列)所对应的元素上, 行列式的值不变</p>
+</li>
+<li>
+<p>行列式的某一列(行)的元素都是两个数相加之和等于拆开之和</p>
+</li>
+</ol>
+<blockquote>
+<p><strong>推论1</strong> 如果行列式有两行(列)完全相同, 则此行列式的值为 0</p>
+<p><strong>推论2</strong> 行列式如果有两行(列)元素成比例, 则此行列式的值为 0</p>
+<p><strong>推论3</strong> 行列式中如果有一行(列)元素全为 0 , 则此行列式的值为0</p></blockquote>
+<h3 id="拉普拉斯展开定理">拉普拉斯展开定理
+</h3><p>设 $B = (b_{ij})$ 是一个$n × n$矩阵。$B$ 关于第 $i$ 行第 $j$ 列的余子式 $M_{ij}$ 是指 $B$ 中去掉第 $i$ 行第 $j$ 列后得到的 $n-1$ 阶子矩阵的行列式。有时可以简称为 $B$ 的 $(i, \ j)$ 余子式。$B$ 的$(i, \ j)$ 代数余子式：$C_{ij}$ 是指 $B$ 的$(i, \ j)$ 余子式 $M_{ij}$ 与 $(−1)i + j$ 的乘积：$C_{ij} = (−1)i + j \ M_{ij}$</p>
+<h4 id="余子式">余子式
+</h4><p>有行列式 $ \left| \begin{array}{ccc} a_{11}&amp;a_{12}&amp;a_{13}\ a_{21}&amp;a_{22}&amp;a_{23}\ a_{31}&amp;a_{32}&amp;a_{33}\end{array} \right| $ 划去元素 $a_{mn}$ 所在的行和列, 剩下的元素按照原来的次序构成的一个二阶行列式 $ \left| \begin{array}{ll} a_{11}&amp;a_{12}\ a_{21}&amp;a_{22}\end{array} \right| $ ,称为元素 $a_{mn}$ 的余子式, 记作 $M_{mn}$</p>
+<h4 id="代数余子式">代数余子式
+</h4><p>$ \left| \begin{array}{ll} a_{11}&amp;a_{12}\ a_{21}&amp;a_{22}\end{array} \right| $ ,称为元素 $a_{mn}$ 的余子式, 记作 $M_{mn}$ ; 则 $A _ { m n } = ( - 1 ) ^ { m + n } M _ { m n }$为元素 $a_{mn}$ 的代数余子式</p>
+<h3 id="克莱姆法则">克莱姆法则
+</h3>$$
+\left\{\begin{array}{l}a_{11} x_{1}+a_{12}x_{2}+\cdots a_{1n}x_{n}=b_{1},\\a_{21} x_{1}+a_{22}x_{2}+\cdots a_{2n}x_{n}=b_{2},\\\vdots\\a_{n_{1}} x_{1}+a_{n_{2}}x_{2}+\cdots a_{n_{n}}x_{n}=b_{n}\end{array}\right.
+$$<blockquote>
+<p>当上式中 $b_1, b_2, &hellip; , b_n$ 不全为 $0$ 时, 称方程为非齐次线性方程组. 若全为 $0$ 则称方程为齐次线性方程组</p></blockquote>
+<p>如果线性方程组的系数行列式 $D \ne 0$ , 则方程组有且只有唯一解: $X _ { 1 } = \frac { D _ { 1 } } { D } , X _ { 2 } = \frac { D _ { 2 } } { D } \cdots , X _ { n } = \frac { D _ { n } } { D }$ . 其中 $D_j \  (j \in N^*) $ 是把系数行列式 $D$ 中的第 $j$ 列的元素以此用方程组右端的常数 $b_1, b_2, &hellip; , b_n$ 组成的列代替后得到的 $n$ 阶行列式. 例如:
+</p>
+$$
+x_{1}= \frac{D_{1}}{D}= \frac{ \left| \begin{matrix} b_{1}&a_{12}&a_{13} \\ b_{2}&a_{22}&a_{23} \\ b_{3}&a_{32}&a_{33} \end{matrix} \right|}{ \left| \begin{matrix} a_{11}&a_{12}&a_{13} \\ a_{21}&a_{22}&a_{23} \\ a_{31}&a_{32}&a_{33} \end{matrix} \right|}
+$$<h2 id="矩阵">矩阵
+</h2>$$
+A = \left( \begin{array}{ccccc} a_{11} & a_{12} & \cdots & a_{1n} \\ a_{21} & a_{22} & \cdots & a_{2n} \\ \vdots & \vdots & & \vdots \\ a_{m1} & a_{m2} & \cdots & a_{nn} \end{array} \right)
+$$<p>由 $m × n$ 个数 $a_{ij}, \ (i,\ j \in N^+)$ 排成的 $m$ 行 $n$ 列矩形数表叫做 $m × n$ 矩阵. 记作 $A = (a_{ij})<em>{m×n}$ . 其中 $a</em>{ij}$ 为矩阵第 $i$ 行第 $j$ 列的元素. 其可以是数也可以是代数式</p>
+<h3 id="特殊矩阵">特殊矩阵
+</h3><ol>
+<li><strong>行矩阵</strong> 行数为 1 的矩阵, 也成为行向量. 例如 $A = [a_1, a_2 \cdots a_n]$</li>
+<li><strong>列矩阵</strong> 列数为 1 的矩阵, 也成为列向量. 例如 $A = [a_1, a_2, \dots, a_n]$</li>
+<li><strong>$n$阶方阵</strong> 行与列都等于 $n$ 的矩阵</li>
+<li><strong>单位矩阵</strong> 主对角线元素全为 1 同时其余元素全为 0 的 $n$ 阶方阵. 例如 $E = \begin{bmatrix}
+1 &amp; 0 &amp; 0 &amp; 0 \
+0 &amp; 1 &amp; 0 &amp; 0 \
+0 &amp; 0 &amp; 1 &amp; 0 \
+0 &amp; 0 &amp; 0 &amp; 1
+\end{bmatrix}$</li>
+<li><strong>对称矩阵</strong> 有 $n$ 阶方阵 $A$ , 若 $A^T = A$ , 则称 $A$ 为对称矩阵. 即 $A_{ij}=A_{ji}, \ i \ne j$</li>
+<li><strong>反对称矩阵</strong>   有 $n$ 阶方阵 $A$ , 若 $A^T = -A$ , 则称 $A$ 为反对称矩阵</li>
+<li><strong>零矩阵</strong> 元素全为 0 的矩阵, 记作 $O$ . 例如 $O = \begin{bmatrix}
+0 &amp; 0 &amp; 0 &amp; 0 \
+0 &amp; 0 &amp; 0 &amp; 0 \
+0 &amp; 0 &amp; 0 &amp; 0 \
+0 &amp; 0 &amp; 0 &amp; 0
+\end{bmatrix} $</li>
+<li><strong>同型矩阵</strong> 两个矩阵行 列都相等. 则称这两个矩阵为同型矩阵</li>
+<li><strong>上/下三角矩阵</strong> 主对角线上/下方全为 0 的矩阵</li>
+</ol>
+<h3 id="矩阵的计算">矩阵的计算
+</h3><h4 id="加减">加减
+</h4><ol>
+<li>判断矩阵是否为同型矩阵</li>
+<li>对应元素相加减</li>
+</ol>
+<blockquote>
+<p><strong>矩阵加减满足以下运算律:</strong></p>
+<ol>
+<li>交换律 $A \pm B = B \pm A$</li>
+<li>结合律 $A \pm B \pm C = (A \pm B) \pm C$</li>
+<li>$A \pm O = A;$</li>
+<li>$A + (-A) = O$</li>
+</ol></blockquote>
+<h4 id="数乘">数乘
+</h4><p>用数 $k$ 乘以矩阵的每一个元素, 记作 $kA$</p>
+<h4 id="乘法">乘法
+</h4><p>设 $A = (a_{ik})<em>{m \times s}$ 是一个 $m \times s$ 矩阵, $B= (b</em>{kj})<em>{s \times n}$ 矩阵, 则规定矩阵 $A$ 与矩阵 $B$ 的乘积是一个 $m \times n$ 矩阵 $C = (C</em>{ij})_{m \times n}$ , 其中
+</p>
+$$
+C_{ij} = a_{i1}b_{1j} + a_{i2}b_{2j} + \cdots + a_{is}b_{sj} = \sum_{k=1}^{s} a_{ik}b_{kj}, \ 
+(i=1, 2, \dots, m; \ j=1, 2, \dots, n)
+$$<p>
+矩阵 $C$ 的第 $i$ 行第 $j$ 列的元素等于矩阵 $A$ 的第 $i$ 行各元素与矩阵 $B$ 的第 $j$ 列对应元素乘积的和, 并且矩阵 $C$ 的行数等于矩阵 $A$ 的列数, 矩阵 $C$ 的列数等于矩阵 $B$ 的列数. 记作 $C=AB$</p>
+<blockquote>
+<p><strong>矩阵乘法满足一下运算律:</strong></p>
+<ol>
+<li>结合律 $(AB)C = A(BC)$</li>
+<li>分配律 $(A+B)C = AC + BC，\ A(B+C) = AB + AC$</li>
+<li>数与矩阵乘积的结合律 $k(AB) = (kA)B = A(kB)$ 其中 $k \in R$</li>
+<li>$AE=A ; \ EA=A$</li>
+</ol>
+<p><strong>矩阵乘法不满足交换律!!!</strong></p></blockquote>
+<h4 id="方阵的幂">方阵的幂
+</h4><p>设 $A$ 为 $n$ 阶方阵, $k \in N^+$ , 则称 $A^k = \underbrace{AA \cdots A}_{k}$</p>
+<p>若约定 $A^0 = E$ , 则 $\forall \ k$ 和 $l \in N^+$ 都有 $A^kA^l = A^{k+l}$</p>
+<p>对于任意的对角矩阵, 只需要将对角线上的元素乘以 $k$ 即可 $A = \begin{bmatrix} a_{11} &amp; 0 \ 0 &amp; a_{22} \end{bmatrix}, \
+A^3 = \begin{bmatrix} a_{11}^3 &amp; 0 \ 0 &amp; a_{22}^3 \end{bmatrix}$</p>
+<h3 id="矩阵的转置">矩阵的转置
+</h3><p>由 $n$ 阶方阵 $A=(a_ij)_{m\times n}$ 的所有行和列互换后得到的矩阵, 称为矩阵 $A$ 的转置矩阵. 记作 $A^T$</p>
+<blockquote>
+<ol>
+<li>$(A^T)^T = A$</li>
+<li>$(A+B)^T=A^T+B^T$</li>
+<li>$(kA)^T=kA^T\ (k \in R)$</li>
+<li>$(AB)^T = B^TA^T$</li>
+</ol></blockquote>
+<h3 id="矩阵的行列式">矩阵的行列式
+</h3><p>由 $n$ 阶方阵 $A=(a_ij)_{m\times m}$ 的元素按原来的位置所构成的行列式称为 $A$ 的行列式, 记作 $\begin{vmatrix}
+A
+\end{vmatrix} \ (\det A)$</p>
+<blockquote>
+<ol>
+<li>$|A^T| = |A|$</li>
+<li>$|kA| = k^n|A|$ ( $k$ 为公因式, $n$ 为行列式的值)</li>
+<li>$|AB| = |A||B|$</li>
+<li>$|A|^k = |A^k|$</li>
+</ol></blockquote>
+<h3 id="逆矩阵">逆矩阵
+</h3><p>对于 $n$ 阶方阵 $A$ , 若存在一个 $n$ 阶方阵 $B$ , 且满足 $AB=BA=E$ . 则称矩阵可逆. 且 $A^{-1} = B$</p>
+<h4 id="逆矩阵的性质">逆矩阵的性质
+</h4><ol>
+<li>若 $A$ 可逆, 则 $A^{-1}$ 也可逆. 且 $(A^{-1})^{-1}=A$</li>
+<li>若 $A$ 可逆, 数 $k \ne 0$ , 则 $kA$ 也可逆. 且 $kA^{-1}=\frac1{k}{A^{-1}}$</li>
+<li>若 $A, \ B$ 为同阶矩阵且均可逆, 则 $AB$ 可逆. 且 $(AB)^{-1}=B^{-1}A^{-1}$</li>
+</ol>
+<blockquote>
+<p><strong>推论1</strong> 矩阵乘法一般不满足交换律, 但若 $A$ 可逆, 则有 $AB=BA=E$ . 此时可使用交换律</p>
+<p><strong>推论2</strong> 通过 $AB=O$ 一般不能推出 $A=O$ 或 $B=O$ . 但若 $A$ 可逆, 则 $AB=O \ \Rightarrow \ B=O$</p>
+<p><strong>推论3</strong> 通过 $AB=AC$ 一般不能推出 $B=C$ . 但若 $A$ 可逆, 则 $AB=AC \ \Rightarrow \ B=C$</p></blockquote>
+<h4 id="矩阵求逆">矩阵求逆
+</h4><blockquote>
+<p>矩阵可逆的充要条件是 $|A| \ne 0$</p></blockquote>
+<ol>
+<li>
+<p><strong>公式法</strong>
+</p>
+$$
+   A^{-1} = \frac{A^*}{|A|}
+   $$</li>
+<li>
+<p><strong>初等变换</strong></p>
+</li>
+</ol>
+<blockquote>
+<p>$A^*$ 为 $A$ 的伴随矩阵.</p>
+<p><strong>求二阶伴随矩阵:</strong> 主对调, 副变号</p>
+$$
+ A = \begin{bmatrix} a & c \\ d & b \end{bmatrix}, \quad 
+ A^* = \begin{bmatrix} b & -c \\ -d & a \end{bmatrix}
+$$</blockquote>
+<h3 id="初等变换">初等变换
+</h3><p>矩阵的初等行变换和初等列变换统称为矩阵的初等变换.</p>
+<blockquote>
+<p>矩阵的初等列变换不常用. 故本文章不会写相关内容</p></blockquote>
+<h3 id="初等行变换">初等行变换
+</h3><ol>
+<li><strong>对换变换:</strong> 矩阵的两行互换</li>
+<li><strong>倍乘变换:</strong> 用非0数 $k$ 乘以矩阵的某一行</li>
+<li><strong>倍加变换:</strong> 把矩阵的某行元素的 $k$ 倍加到另一行的对应元素上</li>
+</ol>
+<h4 id="行阶梯型矩阵">行阶梯型矩阵
+</h4><p>若矩阵满足如下两条需求:</p>
+<ol>
+<li>矩阵如果有零行(元素全为0的行), 则零行排在所有非零行(元素不全为0的行)的下面;</li>
+<li>非零行的排列次序为: 第 $i$ 行 $(i&gt;1)$ 的首非零元(左起第一个非零元素)所在列的序号大于上一行(第 $i-1$ 行)的首非零元所在列的序号</li>
+</ol>
+<p>则称 $A$ 为行阶梯型矩阵
+</p>
+$$
+A = \begin{bmatrix} 
+3 & 2 & 0 & 1 \\ 
+0 & 2 & 4 & 1 \\ 
+0 & 0 & 1 & 3 
+\end{bmatrix}
+$$<h4 id="行最简形矩阵">行最简形矩阵
+</h4><p>若行阶梯型矩阵 $A$ 又满足如下条件:</p>
+<ol>
+<li>非零行的首非零元都是1;</li>
+<li>非零行的首非零元所在的列的其余元素都为0</li>
+</ol>
+<p>则称 $B$ 为行最简形矩阵
+</p>
+$$
+B = \begin{bmatrix} 
+1 & 0 & 0 & 1 \\ 
+0 & 1 & 0 & 4 \\ 
+0 & 0 & 1 & 2 
+\end{bmatrix}
+$$<h4 id="初等矩阵">初等矩阵
+</h4><p>对单位矩阵 $E$ 求一次初等变换所得到的矩阵称为初等矩阵</p>
+<h5 id="通过初等变换求逆矩阵">通过初等变换求逆矩阵
+</h5><p>对 $A$ 和 $E$ 做相同的初等行变换, 只要将 $A$ 变换成 $E$ , 也就将 $E$ 变换成了 $A^{-1}$</p>
+<blockquote>
+$$
+ (A|E) \Rightarrow (E|A^{-1})
+ $$</blockquote>
+<h3 id="矩阵的秩">矩阵的秩
+</h3><p>设 $A$ 是 $m \times n$ 矩阵, 在 $A$ 中任取 $k$ 行 $k$ 列 $k \le  \min {m, \ n}$ ,将位于这些行和列相交处的元素, 按照原来的次序组成一个 $k$ 阶行列式, 称为矩阵 $A$ 的一个 $k$ 阶子式. 若矩阵 $A_{m \times n}$ 中存在一个 $r$ 阶子式不为0, 而所有高于 $r$ 阶子式全为0, 则称 $r$ 为矩阵 $A$ 的秩. 记作 $r(A)=r$ . 规定零矩阵的秩 $r(O)=0$ .</p>
+<p>对于 $n$ 阶方阵 $A$ , 若 $r(A)=n$ , 则称 $A$ 为满秩</p>
+<blockquote>
+<p>$n$ 阶方阵 $A$ 满秩的充分必要条件是 $|A| \ne 0$</p>
+<p>$n$ 阶方阵 $A$ 可逆的充分必要条件是 $A$ 为满秩矩阵</p></blockquote>
+<h3 id="矩阵方程">矩阵方程
+</h3><blockquote>
+<p>待定</p></blockquote>
+<h2 id="向量代数">向量代数
 </h2><h3 id="向量的概念">向量的概念
 </h3><p>既有大小又有方向的量被成为向量, 也称矢量. 例如 $\overrightarrow{A}$ 或 $\overrightarrow{a}$</p>
 <p><strong>向量的模:</strong> 指向量的大小, 记作 $|\overrightarrow{AB}|$ 或 $\overrightarrow{a}$</p>
@@ -653,8 +970,134 @@ $$
      \sin \theta = \frac{|Am+Bn+Cp|}{\sqrt{m^2+n^2+p^2} \sqrt{A^2+B^2+C^2}}
      $$</li>
 </ol>
-<h2 id="向量与线性方程组">向量与线性方程组
-</h2>
+<h2 id="向量组">向量组
+</h2><h3 id="向量组的概念">向量组的概念
+</h3><h3 id="向量的线性运算">向量的线性运算
+</h3><h3 id="向量组的线性相关性">向量组的线性相关性
+</h3><h3 id="极大线性无关组">极大线性无关组
+</h3><h3 id="向量组的秩">向量组的秩
+</h3><h2 id="线性方程组">线性方程组
+</h2><h3 id="线性方程组的概念">线性方程组的概念
+</h3><p>方程组
+</p>
+$$
+\begin{cases} 
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = b_1, \\ 
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = b_2, \\ 
+\vdots \\ 
+a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = b_m 
+\end{cases}
+$$<p>
+称为 $n$ 元线性方程组</p>
+<h4 id="有解的充要条件">有解的充要条件
+</h4><h5 id="齐次线性方程组-ax0">齐次线性方程组 $Ax=0$
+</h5><blockquote>
+<p><strong>有唯一零解</strong></p>
+<p>$r(A)=n$  其中 $n$ 为列数, 即满秩</p></blockquote>
+<blockquote>
+<p><strong>有非零解</strong></p>
+<p>$r(A) &lt; n$ 含有 $n$ 个未知变量 $n$ 个方程的系数矩阵  或 $|A| = 0$</p></blockquote>
+<h5 id="非齐次线性方程组-axb">非齐次线性方程组 $Ax=b$
+</h5><blockquote>
+<p><strong>有解</strong></p>
+<p>$r(A)=r(A|b)$ :</p>
+<ol>
+<li><strong>有唯一解</strong> $r(A)=r(A|b)=n$</li>
+<li><strong>无穷多解</strong> $r(A)=r(A|b) &lt; n$</li>
+</ol></blockquote>
+<p>$n$ 为未知变量的个数, 即 $A$ 的列数</p>
+<blockquote>
+<p><strong>无解</strong></p>
+<p>$r(A) \ne r(A|b)$</p></blockquote>
+<h3 id="齐次线性方程组">齐次线性方程组
+</h3><p>线性方程组
+</p>
+$$
+\begin{cases} 
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = 0, \\ 
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = 0, \\ 
+\vdots \\ 
+a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = 0 
+\end{cases}
+$$<p>
+称为 $n$ 元齐次线性方程组.
+</p>
+$$
+A = \begin{bmatrix} 
+a_{11} & a_{12} & \cdots & a_{1n} \\ 
+a_{21} & a_{22} & \cdots & a_{2n} \\ 
+\vdots & \vdots & & \vdots \\ 
+a_{m1} & a_{m2} & \cdots & a_{mn} 
+\end{bmatrix}, \quad 
+x = \begin{pmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{pmatrix}
+$$<p>
+上式中 $A$ 为方程组的系数矩阵,  $x$ 为方程组的未知数向量. 则方程组可表示为
+</p>
+$$
+Ax=0
+$$<p>
+方程组只有零解的充要条件为 $a_1, a_2, &hellip; , a_n$ 线性无关, 而 $a_1, a_2, &hellip; , a_n$ 线性无关的充要条件为 $r(A)=n$ , 所以方程组只有零解的充要条件为 $r(A)=n$</p>
+<h4 id="其次线性方程组的解">其次线性方程组的解
+</h4><blockquote>
+<p><strong>性质</strong></p>
+<ol>
+<li>若 $\xi_1 , \xi_2$ 为齐次线性方程组 $Ax=0$ 的解, 则 $\xi_1 + \xi_2$ 也是 $Ax=0$ 的解</li>
+<li>若 $\xi$ 为齐次线性方程组 $Ax=0$ 的解, 有一常数 $k$ , 则 $k \xi$ 也是 $Ax=0$ 的解</li>
+</ol></blockquote>
+<p>若齐次线性方程组 $Ax=0$ 的解向量 $\xi_1 , \xi_2 , &hellip; , \xi_n$ 满足:</p>
+<ol>
+<li>$\xi_1 , \xi_2 , &hellip; , \xi_n$ 线性无关</li>
+<li>$Ax=0$ 的每一个解都能由  $\xi_1 , \xi_2 , &hellip; , \xi_n$ 线性表示</li>
+</ol>
+<p>则把  $\xi_1 , \xi_2 , &hellip; , \xi_s$ 称为方程组 $Ax=0$ 的一个基础解系, 基础解析的线性组合
+</p>
+$$
+x = k_1 \xi_1 = k_2 \xi_2 + ... + k_n \xi_n
+$$<p>
+称为方程组 $Ax=0$ 的通解, 其中 $k_1, k_2, &hellip; , k_n \in R$</p>
+<h3 id="非齐次线性方程组">非齐次线性方程组
+</h3><p>线性方程组
+</p>
+$$
+\begin{cases} 
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = b_1, \\ 
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = b_2, \\ 
+\vdots \\ 
+a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = b_m 
+\end{cases}
+$$<p>
+称为 $n$ 元非齐次线性方程组, 其中 $b_1, b_2, &hellip;, b_n$ 不全为0</p>
+<blockquote>
+<p>如果把线性方程组的常数项都换成0, 就能得到对应的齐次线性方程组, 得到的齐次线性方程组称为原方程组的导出组</p></blockquote>
+$$
+A = \begin{bmatrix} 
+a_{11} & a_{12} & \cdots & a_{1n} \\ 
+a_{21} & a_{22} & \cdots & a_{2n} \\ 
+\vdots & \vdots & & \vdots \\ 
+a_{m1} & a_{m2} & \cdots & a_{mn} 
+\end{bmatrix}, \quad 
+x = \begin{pmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{pmatrix}, \quad 
+b = \begin{pmatrix} b_1 \\ b_2 \\ \vdots \\ b_n \end{pmatrix}
+$$<p>方程组可以表示为
+</p>
+$$
+Ax=b
+$$<p>
+称 $(A,b)$ 或 $(A|b)$ 为方程组的增广矩阵</p>
+<h4 id="非齐次线性方程组的解">非齐次线性方程组的解
+</h4><blockquote>
+<p><strong>性质</strong></p>
+<ol>
+<li>若 $\eta_1, \eta_2$ 为 $Ax=b$ 的两个解, 则 $\eta_1 - \eta_2$ 是齐次线性方程组 $Ax=0$ 的解</li>
+<li>若 $\xi$ 为 $Ax=0$ 的解, $\eta$ 为 $Ax=b$ 的解, 则 $\xi + \eta$ 为 $Ax=b$ 的解</li>
+</ol></blockquote>
+<p>当 $r(A)&lt;r(B)$ 时, 非齐次线性方程组无解</p>
+<p>当 $r(A)=r(B)=n$ 时, 非齐次线性方程组有唯一解</p>
+<p>当 $r(A)=r(B)=r&lt;n$ 时, 方程组有无穷多解, 若 $\xi_1 , \xi_2 , &hellip; , \xi_n$ 为 $Ax=0$ 的基础解系, $\eta$ 为方程组 $Ax=b$ 的一个解, 则方程组 $Ax=b$ 的通解为
+</p>
+$$
+x=k_1\xi_1 + k_2\xi_2 + ... + k_{n-r}\xi_{n-r} + \eta
+$$
 </section>
 
 
@@ -728,7 +1171,26 @@ $$
             
                 
 <article class="has-image">
-    <a href="/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B-%E6%9B%B4%E6%96%B0%E4%B8%AD/">
+    <a href="/p/%E6%A6%82%E7%8E%87%E8%AE%BA/">
+        
+        
+            <div class="article-image">
+                
+                    <img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/131403970_p0.webp" loading="lazy" data-key="" data-hash="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/131403970_p0.webp"/>
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">概率论</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B/">
         
         
             <div class="article-image">
@@ -739,7 +1201,7 @@ $$
         
 
         <div class="article-details">
-            <h2 class="article-title">高等数学-下 (更新中)</h2>
+            <h2 class="article-title">高等数学-下</h2>
         </div>
     </a>
 </article>
@@ -824,7 +1286,7 @@ $$
         
         2024 -
         
-        2025 By Candy
+        2026 By Candy
     </section>
 
     <section class="powerby">
@@ -876,8 +1338,10 @@ $$
         
         
         
-        发表了12篇文章 ·
-        总计57.67k字
+        
+        
+        发表了13篇文章 ·
+        总计65.62k字
     </section>
 
 

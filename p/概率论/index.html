@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="概率论自学总结">
+<title>概率论</title>
+
+<link rel='canonical' href='https://blog.candquarzy.top/p/%E6%A6%82%E7%8E%87%E8%AE%BA/'>
+
+<script src="https://fastly.jsdelivr.net/npm/live2d-widgets@1.0.0-rc.7/dist/autoload.js"></script>
+
+<link rel="stylesheet" href="/scss/style.min.d189c50acff7a397a4117a4e786c695bfda5d371c93229e0cc8e059ec7769ebd.css"><meta property='og:title' content="概率论">
+<meta property='og:description' content="概率论自学总结">
+<meta property='og:url' content='https://blog.candquarzy.top/p/%E6%A6%82%E7%8E%87%E8%AE%BA/'>
+<meta property='og:site_name' content='糖果罐🍥 - Candy的博客'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='概率' /><meta property='article:tag' content='古典概型' /><meta property='article:tag' content='条件概率' /><meta property='article:tag' content='随机变量' /><meta property='article:tag' content='方差' /><meta property='article:published_time' content='2026-01-08T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2026-01-08T00:00:00&#43;00:00'/><meta property='og:image' content='https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/131403970_p0.webp' />
+<meta name="twitter:title" content="概率论">
+<meta name="twitter:description" content="概率论自学总结"><meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content='https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/131403970_p0.webp' />
+    <link rel="shortcut icon" href="https://www.emojiall.com/en/header-svg/%F0%9F%8D%A5.svg" />
+
+
+
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-YB3JRV78P9"></script>
+      <script>
+        var doNotTrack = false;
+        if ( false ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-YB3JRV78P9');
+        }
+      </script>
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="切换菜单">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+            <figure class="site-avatar">
+                <a href="/">
+                
+                    
+                    
+                    
+                        
+                        <img src="/img/avatar_hu_c6aef3d413c27a14.jpg" width="300"
+                            height="300" class="site-logo" loading="lazy" alt="Avatar">
+                    
+                
+                </a>
+                
+                    <span class="emoji">🍥</span>
+                
+            </figure>
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">糖果罐🍥 - Candy的博客</a></h1>
+            <h2 class="site-description">这是什么? Candy? 可以吃吗?</h2>
+        </div>
+    </header><ol class="menu-social">
+            
+                <li>
+                    <a 
+                        href='https://github.com/Candquarzy'
+                        target="_blank"
+                        title="GitHub"
+                        rel="me"
+                    >
+                        
+                        
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" />
+</svg>
+
+
+
+                        
+                    </a>
+                </li>
+            
+                <li>
+                    <a 
+                        href='mailto:CandyQuartz_qwq@outlook.com'
+                        target="_blank"
+                        title="Mail"
+                        rel="me"
+                    >
+                        
+                        
+                            <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-mail"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /><path d="M3 7l9 6l9 -6" /></svg>
+                        
+                    </a>
+                </li>
+            
+                <li>
+                    <a 
+                        href='https://t.me/Candquarzy_QwQ'
+                        target="_blank"
+                        title="Telegram"
+                        rel="me"
+                    >
+                        
+                        
+                            <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-telegram"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M15 10l-4 4l6 6l4 -16l-18 7l4 2l2 6l3 -4" /></svg>
+                        
+                    </a>
+                </li>
+            
+        </ol><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>归档</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/%E5%8F%8B%E9%93%BE/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>友链</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/%E5%85%B3%E4%BA%8E/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>关于</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/search/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>搜索</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span>暗色模式</span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    <aside class="sidebar right-sidebar sticky">
+        
+            
+                
+    <section class="widget archives">
+        <div class="widget-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-hash" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <line x1="5" y1="9" x2="19" y2="9" />
+  <line x1="5" y1="15" x2="19" y2="15" />
+  <line x1="11" y1="4" x2="7" y2="20" />
+  <line x1="17" y1="4" x2="13" y2="20" />
+</svg>
+
+
+
+        </div>
+        <h2 class="widget-title section-title">目录</h2>
+        
+        <div class="widget--toc">
+            <nav id="TableOfContents">
+  <ol>
+    <li><a href="#排列与组合">排列与组合</a>
+      <ol>
+        <li><a href="#加法原理">加法原理</a></li>
+        <li><a href="#乘法原理">乘法原理</a></li>
+        <li><a href="#不可重复排列">不可重复排列</a></li>
+        <li><a href="#可重复排列">可重复排列</a></li>
+        <li><a href="#组合">组合</a></li>
+      </ol>
+    </li>
+    <li><a href="#随机试验与随机事件">随机试验与随机事件</a>
+      <ol>
+        <li><a href="#随机实验">随机实验</a></li>
+        <li><a href="#随机事件">随机事件</a></li>
+        <li><a href="#事件与集合">事件与集合</a></li>
+        <li><a href="#互不相容与对立">互不相容与对立</a></li>
+        <li><a href="#事件的运算律">事件的运算律</a></li>
+        <li><a href="#频率与概率">频率与概率</a>
+          <ol>
+            <li><a href="#概率的性质">概率的性质</a></li>
+          </ol>
+        </li>
+      </ol>
+    </li>
+    <li><a href="#古典概型等可能模型">古典概型(等可能模型)</a>
+      <ol>
+        <li><a href="#条件概率">条件概率</a>
+          <ol>
+            <li><a href="#公理">公理</a></li>
+            <li><a href="#性质">性质</a></li>
+          </ol>
+        </li>
+        <li><a href="#乘法公式">乘法公式</a></li>
+        <li><a href="#全概率公式">全概率公式</a></li>
+        <li><a href="#事件的独立性">事件的独立性</a>
+          <ol>
+            <li><a href="#性质a">性质a</a></li>
+          </ol>
+        </li>
+        <li><a href="#多个事件的独立性">多个事件的独立性</a></li>
+      </ol>
+    </li>
+    <li><a href="#一维随机变量及其分布">一维随机变量及其分布</a>
+      <ol>
+        <li><a href="#随机变量">随机变量</a></li>
+        <li><a href="#离散型随机变量及其分布律">离散型随机变量及其分布律</a>
+          <ol>
+            <li><a href="#概率分布分布律">概率分布(分布律)</a></li>
+            <li><a href="#分布函数">分布函数</a></li>
+          </ol>
+        </li>
+        <li><a href="#连续性随机变量及其密度函数">连续性随机变量及其密度函数</a>
+          <ol>
+            <li></li>
+          </ol>
+        </li>
+      </ol>
+    </li>
+    <li><a href="#一维随机变量的数学期望">一维随机变量的数学期望</a>
+      <ol>
+        <li><a href="#离散型">离散型</a></li>
+        <li><a href="#连续型">连续型</a></li>
+        <li><a href="#性质-3">性质</a></li>
+      </ol>
+    </li>
+    <li><a href="#一维随机变量的方差">一维随机变量的方差</a>
+      <ol>
+        <li><a href="#方差的性质">方差的性质</a></li>
+      </ol>
+    </li>
+    <li><a href="#常用的随机变量的期望与方差">常用的随机变量的期望与方差</a></li>
+  </ol>
+</nav>
+        </div>
+    </section>
+
+            
+        
+    </aside>
+
+
+            <main class="main full-width">
+    <article class="has-image main-article">
+    <header class="article-header">
+        <div class="article-image">
+            <a href="/p/%E6%A6%82%E7%8E%87%E8%AE%BA/">
+                
+                    <img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/131403970_p0.webp" loading="lazy" alt="Featured image of post 概率论" />
+                
+            </a>
+        </div>
+    
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/categories/%E6%95%B0%E5%AD%A6/" style="background-color: #2a9d8f; color: #fff;">
+                数学
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/p/%E6%A6%82%E7%8E%87%E8%AE%BA/">概率论</a>
+        </h2>
+    
+        
+        <h3 class="article-subtitle">
+            概率论自学总结
+        </h3>
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">2026-01-08</time>
+            </div>
+        
+
+    
+
+        
+        <div>
+            <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-file-typography"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" /><path d="M11 18h2" /><path d="M12 18v-7" /><path d="M9 12v-1h6v1" /></svg>
+            <time class="article-time--reading">
+                3091 字
+            </time>
+        </div>
+        
+
+    
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    阅读时长: 7 分钟
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <h1 id="概率学">概率学
+</h1><h2 id="排列与组合">排列与组合
+</h2><h3 id="加法原理">加法原理
+</h3><p>做一件事,完成它可以有 $n$ 类方法, 在第一类方法中有 $m_1$ 种不同方法. 在第二类方法中有 $m_2$ 种不同方法&hellip;在第 $n$ 类方法中有 $m_n$ 种不同方法. 那么完成这件事共有 $\sum_{n=1}^n m_n$ 种方法</p>
+<h3 id="乘法原理">乘法原理
+</h3><p>做一件事,完成它需要分成 $n$ 个步骤, 做第一步有 $m_1$ 种不同方法. 做第二步有 $m_2$ 种不同方法&hellip;做第 $n$ 步有 $m_n$ 种不同方法. 那么完成这件事共有 $m_1 \times m_2 \times &hellip; \times m_n$ 种方法</p>
+<h3 id="不可重复排列">不可重复排列
+</h3><p>从 $n$ 个不同元素中任取 $m$ 个 $(1 \le m \le n)$ 不同的元素, 按顺序排成一列: 记作 $P_n^m$ 或者 $A_n^m$</p>
+<ol>
+<li><strong>选排列:</strong> $m&lt;n$ 则 $P_n^m$ 或 $A_n^m = n(n-1)(n-2)&hellip;(n-m+1)$</li>
+<li><strong>全排列:</strong> $m=n$ 则 $P_n^n$ 或 $A_n^n = n(n-1)(n-2)&hellip;2 \times 1$ , 即 $n!$</li>
+</ol>
+<blockquote>
+<p><strong>例:</strong>
+</p>
+$$
+ P_5^3 = 5 \times 4 \times 3
+ $$$$
+ P_3^3 = 3 \times 2 \times 1
+ $$</blockquote>
+<h3 id="可重复排列">可重复排列
+</h3><p>从 $n$ 个不同的元素中有放回地取 $m$ 个元素, 按顺序排列: $n^m$</p>
+<blockquote>
+<p><strong>例:</strong></p>
+<p>从 $1,2,3$ 中任取3个数, 观察后放回, 重复三次. 共有 $3^3$ 种可能</p>
+<ul>
+<li>选出的一组元素若需要讲顺序即为排列. 不讲顺序即为组合</li>
+</ul></blockquote>
+<h3 id="组合">组合
+</h3><p>从 $n$ 个不同元素中取出 $m$ 个不同元素, 不管顺序构成一组, 记作 $C_n^m = \frac{P_n^m}{m!} = \frac{n(n-1)(n-2)&hellip;(n-m+1)}{m!}$</p>
+<blockquote>
+<p><strong>例:</strong>
+</p>
+$$
+ C_5^2 = \frac{5 \times 4}{2!}
+ $$$$
+ C_5^3= \frac{5 \times 4 \times 3}{3!}
+ $$<ul>
+<li>规定 $0!=1$</li>
+</ul></blockquote>
+<h2 id="随机试验与随机事件">随机试验与随机事件
+</h2><h3 id="随机实验">随机实验
+</h3><p>诸如扔硬币, 投骰子这类事件满足:</p>
+<ol>
+<li><strong>可重复性:</strong> 试验可以在相同的事件下重复进行;</li>
+<li><strong>多结果性:</strong> 每次试验都有多个可能的结果(不唯一), 并在试验之前能够明确所有可能的结果;</li>
+<li><strong>不确定性:</strong> 在每次试验之前不能确定哪一个结果会出现</li>
+</ol>
+<p>上述3个特点的试验称为随机试验(简称试验), 用 $E$ 来表示</p>
+<p>将试验 $E$ 的所有可能结果组成的集合称为 $E$ 的样本空间. 记作 $\Omega$ (或者 $S$). 样本空间的元素(即 $E$ 的每一个可能的结果)称为样本点. 记作 $\omega$</p>
+<h3 id="随机事件">随机事件
+</h3><p><strong>事件 $A$ 发生:</strong> 属于 $A$ 的任一样本点出现</p>
+<p><strong>基本事件:</strong> 一个样本点组成的集合(单点集)</p>
+<p><strong>必然事件:</strong> 每次实验必须发生, 即样本空间 $\omega$</p>
+<p><strong>不可能事件:</strong> 每次试验都不会发生, 记作 $\varnothing$ (空集)</p>
+<h3 id="事件与集合">事件与集合
+</h3><ol>
+<li>
+<p><strong>包含 $A\subset B$ :</strong>  $A$ 发生必然导致 $B$  发生
+要证明 $A\Leftrightarrow B$, 可以先证明 $A\subset B \cup B\subset A$</p>
+</li>
+<li>
+<p><strong>并(和) $A\cup B (A+B)$ :</strong>  $A$ 或 $B$ 至少有一个发生: (有 &lt;1&gt; $A \cup B \supset A$; &lt;2&gt; $A+A=A$; &lt;3&gt; $A+\Omega = \Omega$)</p>
+</li>
+<li>
+<p><strong>交(积) $A \cap B$ (AB) :</strong> $A$ 和 $B$ 同时发生: (有 &lt;1&gt; $AB \subset A$; &lt;2&gt; $AA=A$; &lt;3&gt; $A\varnothing = \varnothing$; &lt;4&gt; $A \cap B \subset A \subset A \cup B \subset \Omega$)</p>
+</li>
+<li>
+<p>**差 $A-B \Leftrightarrow A-AB$ : ** $A$ 发生而 $B$ 不发生</p>
+</li>
+<li>
+<p><strong>互斥(互不相容) $AB= \varnothing$</strong> : $AB$ 不能同时发生: (有 $A_1A_2&hellip;A_n$ 两两互不相容, 则 $A_iA_j=\varnothing$)</p>
+</li>
+<li>
+<p><strong>对立事件:</strong> $A \cup B = \Omega$ , 且 $A \cap B = \varnothing$</p>
+<blockquote>
+<p><strong>$A$ 的对立事件 $\bar{A}$ :</strong>
+</p>
+$$
+    \bar{A} = \Omega - A
+    $$$$
+    A \bar{A} = \varnothing
+    $$$$
+    \bar{\bar{A}} = A
+    $$</blockquote>
+</li>
+</ol>
+<h3 id="互不相容与对立">互不相容与对立
+</h3><ol>
+<li>$AB$ 对立 $\Rightarrow $ $AB$ 互不相容, 反之无法推出</li>
+<li>对立适用于2个事件, 而互不相容适用多个事件</li>
+<li>若 $AB$ 互斥无法推出 $\bar{A}$ 与 $\bar{B}$ 相容(或是不相容); 但若 $AB$ 对立则有 $\bar{A}(B)$ 与 $\bar{B}(A)$ 对立</li>
+</ol>
+<h3 id="事件的运算律">事件的运算律
+</h3><ol>
+<li><strong>交换律:</strong> $A \cup B = B \cup A ; \ A \cap B = B \cap A$</li>
+<li><strong>结合律:</strong> $(A \cup B) \cup C = A \cup (B \cup C); \ (A \cap B) \cap C = A \cap (B \cap C)$</li>
+<li><strong>分配律:</strong> $(A \cup B) \cap C = (A \cap C) \cup (B \cap C); \ (A \cap B) \cup C = (A \cup C) \cap (B \cup C)$</li>
+<li><strong>对偶律(德摩根律):</strong> $\overline{{A \cup B}} = \bar A \cap \bar B$</li>
+</ol>
+<blockquote>
+<p>对偶律可以使用 <strong>长线变短线, 符号要变换</strong> 来记忆</p></blockquote>
+<h3 id="频率与概率">频率与概率
+</h3><p><strong>频率:</strong> 事件发生的次数 除以 试验次数 即为事件的频率</p>
+<p><strong>频率的稳定性:</strong> 试验次数越多越接近某一常数</p>
+<p><strong>概率的定义:</strong> 假设 $E$ 为一个随机试验, $\Omega$ 是其样本空间, 此时对于他的任意事件 $A$ 都对应了一个实数, 纪做 $P(A)$. 叫做这个事件 $A$ 的概率</p>
+<blockquote>
+<p>集合函数 $P()$ 满足一下条件:</p>
+<ol>
+<li>非负性 $P(A) \ge 0$</li>
+<li>规范性 $\Omega, P(A) = 1$</li>
+<li>可列可加性 设 $A_1 A_2 &hellip; A_n$ 两两互不相容. 则 $P(\sum_{i=1}^\infty A_i) = \sum_{i=1}^\infty P(A_i)$</li>
+</ol></blockquote>
+<h4 id="概率的性质">概率的性质
+</h4><ol>
+<li>$P(\varnothing) = 0$, 不可能事件的概率为0, 反之不成立 $P(A)=0$ 无法推出 $A=\varnothing$. 概率为0的事件也有可能发生</li>
+<li>有限可加性 设 $A_1 A_2 &hellip; A_n$ 互不相容. 则 $P(\sum_{i=1}^\infty A_i) = \sum_{i=1}^\infty P(A_i)$ 也就是说 $AB$ 互不相容可以推出 $P(A+B) = P(A) + P(B)$. 反之不成立</li>
+<li>$P(A + B) = P(A \cup B) = P(A) + P(B) - P(AB)$
+推广: $P(A+B+C) = P(A)+P(B)+P(C) - P(AB) - P(AC) - P(BC) + P(ABC)$</li>
+<li>$P(\bar{A}) = 1 - P(A)$  $P(A) + P(\bar{A}) = 1$</li>
+<li>减法公式: 若 $A \supset B$, 则 $P(A-B) = P(A) - P(B)$, 且 $P(A) \ge P(B)$
+推广: 对于任意的 $AB$ 都有 $P(A-B) = P(A) - P(AB)$</li>
+<li>$P(A \cup B) = P(A) + P(B) - P(AB)$</li>
+<li>如果 $AB$ 互斥 $\Rightarrow P(AB) = P(\varnothing) = 0$</li>
+</ol>
+<h2 id="古典概型等可能模型">古典概型(等可能模型)
+</h2><p>若一个试验满足:</p>
+<ol>
+<li>试验结果的个数是有限的(有限个样本点)</li>
+<li>每个样本点出现的可能性相同(等可能性)</li>
+</ol>
+<p>则称该试验模型为古典概型</p>
+<blockquote>
+<p>古典概型的概率如下:
+</p>
+$$
+ P(A) = \frac mn
+ $$<p>
+其中 $m$ 为 $A$ 中样本点的个数 $n$ 为 $\Omega$ 样本点的个数</p></blockquote>
+<h3 id="条件概率">条件概率
+</h3><p>设实验 $E$ 的d样本空间为 $\Omega$, $AB$ 是两个事件, 且 $P(A) &gt; 0$, 在 $A$ 已经发生的条件下 $B$ 发生的概率. 称为 $B$ 对 $A$ 的条件概率. 记作 $P(B|A)$</p>
+<blockquote>
+<p>推导: $P(B|A) = \frac{P(AB)}{P(B)}$</p></blockquote>
+<h4 id="公理">公理
+</h4><ol>
+<li><strong>非负性</strong> $P(B|A) \ge 0$</li>
+<li><strong>规范性</strong> $P(\Omega | A) = 1$</li>
+<li><strong>可列可加性</strong> 设 $B_1 B_2 &hellip; B_i$ 两两互不相容, 则 $P(\sum_{i=1}^{\infty} B_i | A) = \sum_{i=1}^{\infty} P(B_i | A)$</li>
+</ol>
+<h4 id="性质">性质
+</h4><ol>
+<li>$P(\varnothing | A) = 0$</li>
+<li>$P(B_1 \cup B_2 | A) = P(B_1|A) + P(B_2 | A) - P(B_1B_2 | A)$</li>
+<li>$P(B|A) = P(\bar{B}|A)=1$</li>
+</ol>
+<h3 id="乘法公式">乘法公式
+</h3><p>由条件概率公式可以得出:
+</p>
+$$
+P(B|A)=\frac{P(AB)}{P(A)} ,\ P(A) >0 \Rightarrow \ P(AB) = P(A)P(B|A)
+$$$$
+P(A|B)=\frac{P(AB)}{P(B)} ,\ P(B) >0 \Rightarrow \ P(AB) = P(B)P(B|A)
+$$<p>有 $P(ABC) = P(A)P(B|A)P(C|AB), \ P(AB)&gt;0, P(A)&gt;0$ 该式求逆也成立</p>
+<h3 id="全概率公式">全概率公式
+</h3><p>设定 $A_1A_2 &hellip; A_n$ 是试验 $E$ 的一个完备事件组, 且 $P(A_i)&gt;0$, 则对于任意的事件 $B$, 有 $P(B)=P(A_1)P(B|A_1)+P(A_2)P(P|A_2)+ &hellip; + P(A_n)P(B|A_n)$. 特别的, 若 $A_1A_2 &hellip; A_n$ 两两互斥, 则 $\sum_{n=1}^n A_i \supset B$</p>
+<h3 id="事件的独立性">事件的独立性
+</h3><p>如果 $P(A)&gt;0$, 且 $P(B|A)=P(B)$, 就称 $B$ 对 $A$ 独立, 反之不一定</p>
+<p>相互独立: 若 $P(B|A)=P(B)$ 且 $P(A|B)= P(A)$, 则称 $AB$ 相互独立, 也可以说: 设 $P(A) &gt; 0, P(B)&gt;0$, 则 $AB$ 相互独立是 $P(AB)=P(A)P(B)$ 的充要条件</p>
+<blockquote>
+<p>特别的, 当 $P(A)=0$ 或 $P(B) = 0$, 则 $P(AB) = P(A)P(B)$</p></blockquote>
+<p>设 $AB$ 为随机事件, 若 $P(AB) = P(A)P(B)$, 则称 $AB$ 相互独立. 另有 $\varnothing$ 与任意事件 $A$ 独立, $P(\varnothing) = 0$; 另有 $\Omega$ 与 $A$ 相互独立, $P(\Omega A)=P(A) = P(\Omega)P(A) = 1 - P(A) = P(A)$</p>
+<h4 id="性质a">性质a
+</h4><p>设 $AB$ 相互独立, 则 $A$ 与 $\bar{B}$, $\bar{A}$ 与 $B$, $\bar{A}$ 与 $\bar{B}$ 也相互独立</p>
+<p>如果 $P(A)=1$, 则 $A$ 与 $B$ 独立</p>
+<div class="table-wrapper"><table>
+  <thead>
+      <tr>
+          <th style="text-align: left">特性</th>
+          <th style="text-align: left">AB 相互独立 (Independence)</th>
+          <th style="text-align: left">AB 互斥/互不相容 (Mutually Exclusive)</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left"><strong>定义条件</strong></td>
+          <td style="text-align: left">$P(AB) = P(A)P(B)$</td>
+          <td style="text-align: left">$A \cap B = \varnothing$ 或 $AB = \varnothing$</td>
+      </tr>
+      <tr>
+          <td style="text-align: left"><strong>概率特征</strong></td>
+          <td style="text-align: left">$P(B|A) = P(B)$ (若 $P(A)&gt;0$)</td>
+          <td style="text-align: left">$P(AB) = 0$</td>
+      </tr>
+      <tr>
+          <td style="text-align: left"><strong>直观关系</strong></td>
+          <td style="text-align: left">一个事件发生不影响另一个发生</td>
+          <td style="text-align: left">两个事件不能同时发生</td>
+      </tr>
+      <tr>
+          <td style="text-align: left"><strong>计算公式</strong></td>
+          <td style="text-align: left">$P(A \cup B) = P(A) + P(B) - P(A)P(B)$</td>
+          <td style="text-align: left">$P(A \cup B) = P(A) + P(B)$</td>
+      </tr>
+  </tbody>
+</table></div>
+<h3 id="多个事件的独立性">多个事件的独立性
+</h3><ol>
+<li>
+$$
+   P(BC)=P(B)P(C)
+   $$</li>
+<li>
+$$
+   P(BA)=P(A)P(AB)
+   $$</li>
+<li>
+$$
+   P(AC)=P(A)P(C)
+   $$</li>
+<li>
+$$
+   P(ABC)=P(A)P(B)P(C)
+   $$</li>
+</ol>
+<blockquote>
+<p>其中满足 1, 2, 3 为 $ABC$ 两两独立, 而满足 1, 2, 3, 4 为 $ABC$ 相互独立</p></blockquote>
+<h2 id="一维随机变量及其分布">一维随机变量及其分布
+</h2><h3 id="随机变量">随机变量
+</h3><p>如果随机试验 $E$ 它的样本空间 $\Omega$ 是一个集合, 并且对于任意的 $\omega$ 都对应一个 $X(\omega), \ X(\omega) \in R$, 就称 $X$ 为一个随机变量
+</p>
+$$
+E = \{X \le x\}
+$$<p>
+而这个事件的概率是
+</p>
+$$
+P\{X \le x\}
+$$<h3 id="离散型随机变量及其分布律">离散型随机变量及其分布律
+</h3><h4 id="概率分布分布律">概率分布(分布律)
+</h4><p>随机变量 $X=x_k$ 的概率 $P{X=x_k} = P_k, \ k\in N^+$ 而 ${X=X_1}{X=X_2}&hellip;$ 是一个完备事件组(即两两互斥). 满足:</p>
+<ol>
+<li>$P_k \ge 0$</li>
+<li>$\sum_{k=1}^\infty P_k = 1$</li>
+</ol>
+<blockquote>
+<p>设已知 $X$ 的分布律, 则 $P{X \in I } = \sum_{x_k \in I} P{X=x_k}$</p></blockquote>
+<h4 id="分布函数">分布函数
+</h4><p>设 $X$ 是一个随机变量, $F(x) = P{X = x}, \ x \in (- \infty, \ + \infty)$ 其中 $x$ 为变量</p>
+<h5 id="性质-1">性质
+</h5><ol>
+<li>$0 \le F(x) \le 1$, 并且 $F(- \infty) = 0 = P{X \le - \infty}, \ F(+ \infty) = P{X \le + \infty } = 1$</li>
+<li>$F(x)$ 是一个不减函数, 则 $\forall \ x_1 &lt;  x_2$ , 都有 $F(x_1) \le F(x_2)$</li>
+<li>$F(x)$ 右连续, 即 $F(x + 0) = F(x)$</li>
+</ol>
+<blockquote>
+$$
+ a < b: P\{A< X \le b \} = F(b) - F(a) = P\{X \le b \} - P\{x \le a\}
+ $$$$
+ P\{X > a \} = 1 - P\{X \le a \} = 1 - F(a)
+ $$$$
+ P\{X < a\} = P\{X\le a \} - P\{X=a\} = F(a) - P\{X=a\}
+ $$<p><strong>求分布律:</strong>
+</p>
+$$
+ P\{X=x_0\} = P\{X\le x_k \} - P\{X< x_k\} = F(x_k) - F(x_k - 0)
+ $$<p>
+($x_k$ 为左极限)</p></blockquote>
+<h3 id="连续性随机变量及其密度函数">连续性随机变量及其密度函数
+</h3><p>假设 $X$ 为随机变量, 并且存在非负可积函数 $f(t), \ f(t) \ge 0$. 则对于任意的 $a \le b$, 有 $P{a &lt; X \le b} = \int_a^b f(t) \ dt$. 而 $f(t)$ 就叫 $X$ 的概率密度函数</p>
+<h5 id="性质-2">性质
+</h5><ol>
+<li>$f(t) \ge 0$</li>
+<li>$\int_{-\infty}^{+\infty} f(t) \ dt = 1$ 即 $X$ 的所有情况的和是1</li>
+<li>取个别点的概率是0</li>
+<li>$P{a&lt;X \le b} = P{a \le X \le b }= P{a \le X &lt; b } = P{a &lt; X &lt; b }$</li>
+<li>$F(x) = P{X \ge x} = \int_{-\infty}^x f(t) \ dt$</li>
+<li>$f(t_0)$ 是在 $t_0$ 附近的概率密度</li>
+<li>连续型随机变量的概率是在给定区间的和</li>
+<li>连续型随机变量的概率函数 $F(t) = \int_{-\infty}^x f(t) \ dt$ 一定是连续的</li>
+<li>由性质8可得出离散型的概率函数 $F(x)$ 不是连续的</li>
+<li>对 $f(t)$ 的连续点求导有 $F&rsquo;(t) = f(t)$</li>
+</ol>
+<h2 id="一维随机变量的数学期望">一维随机变量的数学期望
+</h2><h3 id="离散型">离散型
+</h3><p>设 $X$ 是一个离散型随机变量 $(X = P{X=X_k} = P_k)$, 则 $X$ 的数学期望是 $E(X) = \sum_{k=1}^\infty x_kp_k$</p>
+<blockquote>
+<p>例:</p>
+<div class="table-wrapper"><table>
+  <thead>
+      <tr>
+          <th style="text-align: center">$X$</th>
+          <th style="text-align: center">$x_1$</th>
+          <th style="text-align: center">$x_2$</th>
+          <th style="text-align: center">&hellip;</th>
+          <th style="text-align: center">$x_n$</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: center">$P$</td>
+          <td style="text-align: center">$p_1$</td>
+          <td style="text-align: center">$p_2$</td>
+          <td style="text-align: center">&hellip;</td>
+          <td style="text-align: center">$p_n$</td>
+      </tr>
+  </tbody>
+</table></div>
+<p>则 $E(X) = x_1p_1 + x_2p_2 + &hellip; + x_np_n$</p></blockquote>
+<h3 id="连续型">连续型
+</h3><p>设 $X$ 的密度函数 $f(x)$, 则它的数学期望 $E(X) = \int_{-\infty}^{+\infty} xf(x) \ dx$</p>
+<h3 id="性质-3">性质
+</h3><ol>
+<li>$E(C)=C, \ C \in R$</li>
+<li>$E(X+a)=E(X)+a$</li>
+<li>$E(aX+b)=aE(X)+b$</li>
+<li>$E(X \pm Y)=E(X) \pm E(Y)$
+推论: $E(\sum_{k=1}^\infty X_k) = \sum_{k=1}^\infty E(X_k)$
+特别的, 有 $E(\frac{\sum_{k=1}^\infty X_k}{n}) = \frac1n(\sum_{k=1}^\infty X_k)$</li>
+<li>设 $X, Y$ 独立, 则 $E(XY)=E(X) \cdot E(Y)$</li>
+</ol>
+<h2 id="一维随机变量的方差">一维随机变量的方差
+</h2><p>方差 $D(X) = [X - E(X)]^2$, 离差($X-E(X)$)的平方的期望就叫它的方差</p>
+$$
+D(X) = E(X^2)-[E(X)]^2
+$$<p>
+其中, $D(X) \ge 0$, 而 $X$ 的标准差为 $\sqrt{D(X)}$</p>
+<h3 id="方差的性质">方差的性质
+</h3><ol>
+<li>$D(C) = 0, \ C \in R$</li>
+<li>$D(CX) = C^2D(X), \ C \in R$</li>
+<li>$D(X+C) = D(X)$</li>
+<li>$D(aX+b)=a^2D(X)$</li>
+<li>设定 $X, Y$ 独立, $D(X \pm Y) = D(X) + D(Y)$</li>
+<li>$D(aX \pm bY) = a^2D(x) + b^2D(Y)$</li>
+<li>对于任意的 $X, Y$, 有 $D(X \pm Y) = D(X) + D(Y) \pm 2E[X-E(X)][Y-E(X)]$ 记作 $(X, Y)$ 的斜方差</li>
+<li>设 $D(X) = 0 \Leftrightarrow P{X=E(X)} = 1$</li>
+</ol>
+<blockquote>
+<p><strong>推论1:</strong> 设 $X_1X_2&hellip;X_n$ 相互独立, 有 $D(a_1X_1+a_2X_2+&hellip;+a_nX_n)=a1^2D(X_1)+a_2^2D(X_2)+&hellip;+a_n^2D(X_n)$</p>
+<p><strong>推论2:</strong> 设 $X_1X_2&hellip;X_n$ 独立且同分布: $D(\frac{X_1+X_2+&hellip;+X_n}{n}) = \frac1{n^2}[D(X_1)+D(X_2)+&hellip;+D(X_n)]=\frac1{n^2}n\sigma ^2 = \frac{\sigma ^2} n$</p></blockquote>
+<h2 id="常用的随机变量的期望与方差">常用的随机变量的期望与方差
+</h2><div class="table-wrapper"><table>
+  <thead>
+      <tr>
+          <th style="text-align: center">分布</th>
+          <th style="text-align: center">记作</th>
+          <th style="text-align: center">公式</th>
+          <th style="text-align: center">$E(X)$</th>
+          <th style="text-align: center">$D(X)$</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: center">0~1分布</td>
+          <td style="text-align: center">-</td>
+          <td style="text-align: center">$P{X=k} = p^k(1-p)^{1-k}, \ k=0.1$</td>
+          <td style="text-align: center">$p$</td>
+          <td style="text-align: center">$p(1-p)$</td>
+      </tr>
+      <tr>
+          <td style="text-align: center">二项分布</td>
+          <td style="text-align: center">$X \sim B(n,p)$</td>
+          <td style="text-align: center">$P{X=k}=C_n^kp^k(1-p)^{n-k}, \ k\in(0,n)$</td>
+          <td style="text-align: center">$np$</td>
+          <td style="text-align: center">$np(1-p)$</td>
+      </tr>
+      <tr>
+          <td style="text-align: center">泊松分布</td>
+          <td style="text-align: center">$P(\lambda)$</td>
+          <td style="text-align: center">$P{X=k}=\frac{\lambda^k}{k!}e^{-\lambda}$</td>
+          <td style="text-align: center">$\lambda$</td>
+          <td style="text-align: center">$\lambda$</td>
+      </tr>
+      <tr>
+          <td style="text-align: center">几何分布</td>
+          <td style="text-align: center">$G(p)$</td>
+          <td style="text-align: center">$P{X=k}=(1-p)^{k-1} \cdot p, \ k \in N^*, \ k \ne 0$</td>
+          <td style="text-align: center">$\frac1p$</td>
+          <td style="text-align: center">$\frac{1-p}{p^2}$</td>
+      </tr>
+      <tr>
+          <td style="text-align: center">超几何分布</td>
+          <td style="text-align: center"></td>
+          <td style="text-align: center">$p_k=P{X=k}=\frac{C_M^kC_{N-M}^{n-k}}{C_N^n}, \ k \in [0,l], \ l = \min{M,n}$</td>
+          <td style="text-align: center">$\frac{nM}N$</td>
+          <td style="text-align: center">$\frac{nM(N-M)(N-n)}{N^2(N-1)}$</td>
+      </tr>
+      <tr>
+          <td style="text-align: center">均匀分布</td>
+          <td style="text-align: center">$U[a,b]$</td>
+          <td style="text-align: center">$f(x) = \begin{cases}  \frac{1}{b - a}, &amp; a \le x \le b \  0, &amp; \text{else}  \end{cases}$</td>
+          <td style="text-align: center">$\frac{a+b}2$</td>
+          <td style="text-align: center">$\frac{(b-a)^2}{12}$</td>
+      </tr>
+      <tr>
+          <td style="text-align: center">指数分布</td>
+          <td style="text-align: center">$E_{xp}(\lambda)$</td>
+          <td style="text-align: center">$f(x) = \begin{cases}  \lambda e^{-\lambda x}, &amp; x \ge 0 \  0, &amp; x &lt; 0  \end{cases}$</td>
+          <td style="text-align: center">$\frac1\lambda$</td>
+          <td style="text-align: center">$\frac1{\lambda^2}$</td>
+      </tr>
+      <tr>
+          <td style="text-align: center">正态分布</td>
+          <td style="text-align: center">$N(\mu, \sigma^2)$</td>
+          <td style="text-align: center">$f(x) = \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{(x-\mu)^2}{2\sigma^2}}$</td>
+          <td style="text-align: center">$\mu$</td>
+          <td style="text-align: center">$\sigma^2$</td>
+      </tr>
+  </tbody>
+</table></div>
+
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/%E6%A6%82%E7%8E%87/">概率</a>
+        
+            <a href="/tags/%E5%8F%A4%E5%85%B8%E6%A6%82%E5%9E%8B/">古典概型</a>
+        
+            <a href="/tags/%E6%9D%A1%E4%BB%B6%E6%A6%82%E7%8E%87/">条件概率</a>
+        
+            <a href="/tags/%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F/">随机变量</a>
+        
+            <a href="/tags/%E6%96%B9%E5%B7%AE/">方差</a>
+        
+    </section>
+
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI&#43;WdtXRGWt2kTvGFasHpSy3SV"crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG&#43;vnGctmUb0ZY0l8"crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"integrity="sha384-&#43;VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4&#43;/RRE05"crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+	const mainArticleElement = document.querySelector(".main-article");
+        renderMathInElement(mainArticleElement, {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ],
+            ignoredClasses: ["gist"]
+        });})
+</script>
+
+    
+</article>
+
+    
+
+    
+
+<aside class="related-content--wrapper">
+    <h2 class="section-title">相关文章</h2>
+    <div class="related-content">
+        <div class="flex article-list--tile">
+            
+                
+<article class="has-image">
+    <a href="/p/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0-%E6%9B%B4%E6%96%B0%E4%B8%AD/">
+        
+        
+            <div class="article-image">
+                
+                    <img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/129931657_p0.webp" loading="lazy" data-key="" data-hash="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/129931657_p0.webp"/>
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">线性代数 (更新中)</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8B/">
+        
+        
+            <div class="article-image">
+                
+                    <img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/128601295_p0.webp" loading="lazy" data-key="" data-hash="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/128601295_p0.webp"/>
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">高等数学-下</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/p/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6-%E4%B8%8A/">
+        
+        
+            <div class="article-image">
+                
+                    <img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/124956717_p0.webp" loading="lazy" data-key="" data-hash="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/124956717_p0.webp"/>
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">高等数学-上</h2>
+        </div>
+    </a>
+</article>
+
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    <script src="//cdn.jsdelivr.net/npm/twikoo@1.6.39/dist/twikoo.all.min.js"></script>
+<div id="tcomment"></div>
+<style>
+    .twikoo {
+        background-color: var(--card-background);
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l1);
+        padding: var(--card-padding);
+    }
+    :root[data-scheme="dark"] {
+        --twikoo-body-text-color-main: rgba(255, 255, 255, 0.9);
+        --twikoo-body-text-color: rgba(255, 255, 255, 0.7);
+    }
+    .twikoo .el-input-group__prepend,
+    .twikoo .tk-action-icon,
+    .twikoo .tk-submit-action-icon,
+    .twikoo .tk-time,
+    .twikoo .tk-comments-no,
+    .twikoo .tk-comments-count {
+        color: var(--twikoo-body-text-color);
+    }
+    .twikoo .el-input__inner,
+    .twikoo .el-textarea__inner,
+    .twikoo .tk-preview-container,
+    .twikoo .tk-content,
+    .twikoo .tk-nick,
+    .twikoo .tk-send {
+        color: var(--twikoo-body-text-color-main);
+    }
+    .twikoo .el-button{
+        color: var(--twikoo-body-text-color)!important;
+    }
+    .twikoo .el-input__count {
+        color: var(--twikoo-body-text-color) !important;
+    }
+    .OwO .OwO-body {
+        background-color: var(--body-background) !important;
+        color: var(--body-text-color) !important;
+    }
+</style><script>
+    twikoo.init({
+        envId: 'https:\/\/comment.candquarzy.top\/.netlify\/functions\/twikoo',
+        el: '#tcomment',})
+</script>
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy;
+        
+        2024 -
+        
+        2026 By Candy
+    </section>
+
+    <section class="powerby">
+        
+        不向焦虑与抑郁投降 这个世界终会有我们存在的地方 <br />
+        使用 <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> 构建 <br />
+        主题 <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener"
+                data-version="3.30.0">Stack</a></b> 由 <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a> 设计
+    </section>
+    
+    <section class="running-time">
+        本博客已稳定运行
+        <span id="runningdays" class="running-days"></span>
+    </section>
+
+    
+    <section class="totalcount">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        发表了13篇文章 ·
+        总计65.62k字
+    </section>
+
+
+</footer>
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/ts/main.1e9a3bafd846ced4c345d084b355fb8c7bae75701c338f8a1f8a82c780137826.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+<script>
+    let s1 = '2025-1-2'; 
+    s1 = new Date(s1.replace(/-/g, "/"));
+    let s2 = new Date();
+    let timeDifference = s2.getTime() - s1.getTime();
+
+    let days = Math.floor(timeDifference / (1000 * 60 * 60 * 24));
+    let hours = Math.floor((timeDifference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    let minutes = Math.floor((timeDifference % (1000 * 60 * 60)) / (1000 * 60));
+
+    let result = days + "天" + hours + "小时" + minutes + "分钟";
+    document.getElementById('runningdays').innerHTML = result;
+</script>
+
+<style>
+  @font-face {
+    font-family: '字体名';
+    src: url(https://blog.candquarzy.top/font/FiraCode-SemiBold.ttf) format('truetype');
+  }
+
+  :root {
+    --code-font-family: 'Fira Code';
+  }
+</style>
+
+    </body>
+</html>
