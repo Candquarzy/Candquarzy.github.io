@@ -8,7 +8,7 @@
 
 <script src="https://fastly.jsdelivr.net/npm/live2d-widgets@1.0.0-rc.7/dist/autoload.js"></script>
 
-<link rel="stylesheet" href="/scss/style.min.d189c50acff7a397a4117a4e786c695bfda5d371c93229e0cc8e059ec7769ebd.css"><meta property='og:title' content="C语言学习记录">
+<link rel="stylesheet" href="/scss/style.min.c083e1c43606011a6d6e47e502e72f92a43fbbbb806e99c7d60c843bf8c9868c.css"><meta property='og:title' content="C语言学习记录">
 <meta property='og:description' content="C语言学习笔记总结喵！不保证内容100%无误哦！">
 <meta property='og:url' content='https://blog.candquarzy.top/p/c%E8%AF%AD%E8%A8%80%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/'>
 <meta property='og:site_name' content='糖果罐🍥 - Candy的博客'>
@@ -23,7 +23,7 @@
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-YB3JRV78P9"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -77,7 +77,7 @@
                     
                     
                         
-                        <img src="/img/avatar_hu_c6aef3d413c27a14.jpg" width="300"
+                        <img src="/img/avatar_hu_f53d841b329ee249.jpg" width="300"
                             height="300" class="site-logo" loading="lazy" alt="Avatar">
                     
                 
@@ -662,9 +662,11 @@
 </style>
 <h2 id="基础语法">基础语法
 </h2><blockquote>
-<p>C语言是一门通用计算机编程语言，广泛应用于底层开发。C语言的设计目标是提供一种能以简易的方式编译、处理低级存储器、产生少量的机器码以及不需要任何运行环境支持便能运行的编程语言。</p></blockquote>
+<p>C语言是一门通用计算机编程语言，广泛应用于底层开发。C语言的设计目标是提供一种能以简易的方式编译、处理低级存储器、产生少量的机器码以及不需要任何运行环境支持便能运行的编程语言。</p>
+</blockquote>
 <blockquote>
-<p>二进制语言(<code>101011110</code>) -&gt; 汇编语言(<code>mov eax 10</code>) -&gt; 高级语言(如B语言, C语言等等)</p></blockquote>
+<p>二进制语言(<code>101011110</code>) -&gt; 汇编语言(<code>mov eax 10</code>) -&gt; 高级语言(如B语言, C语言等等)</p>
+</blockquote>
 <h3 id="输出-hello-world">输出 hello world!
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -678,12 +680,12 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="cp">#inculde &lt;stdio.h&gt; </span><span class="c1">//引入头文件
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">()</span> <span class="c1">//main函数
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;hello world!&#34;</span><span class="p">);</span> <span class="c1">//printf 基本输出函数
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span> <span class="c1">//返回值 0
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span> <span class="c1">//返回值 0
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><ul>
@@ -738,8 +740,8 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">i</span><span class="p">;</span> <span class="c1">//不完全初始化
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="n">i</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span> <span class="c1">//给变量赋值
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="n">i</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span> <span class="c1">//初始化变量
+</span></span></span><span class="line"><span class="cl"><span class="n">i</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span> <span class="c1">//给变量赋值
+</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">i</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span> <span class="c1">//初始化变量
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><h3 id="常用基础数据类型">常用基础数据类型
@@ -774,7 +776,8 @@
 </ul>
 <blockquote>
 <p><code>char</code> 类型也可以通过ACSII码表等价于 <code>int</code> 来使用</p>
-<p>char 类型也属于<strong>整型家族</strong></p></blockquote>
+<p>char 类型也属于<strong>整型家族</strong></p>
+</blockquote>
 <h3 id="常量">常量
 </h3><p>不能被改变的量被称为常量，分为如下 4 种</p>
 <ul>
@@ -813,9 +816,9 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="cp">#define A 10 </span><span class="c1">//define定义的常量
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="k">enum</span> <span class="n">Color</span> <span class="c1">//枚举常量
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="n">red</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">green</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">blue</span><span class="p">;</span>
@@ -824,8 +827,8 @@
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="mi">1</span><span class="p">;</span> <span class="c1">//字面常量
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">const</span> <span class="kt">int</span> <span class="n">m</span> <span class="o">=</span> <span class="mi">100</span><span class="p">;</span> <span class="c1">//const修饰的常变量
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">    <span class="k">const</span> <span class="kt">int</span> <span class="n">m</span> <span class="o">=</span> <span class="mi">100</span><span class="p">;</span> <span class="c1">//const修饰的常变量
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
@@ -843,7 +846,8 @@
 </div>
 </div><p><code>\0</code> 转义字符代表了该字符串的结束(包括<code>strlen()</code>库函数的返回值)，所有定义的字符串最后面都有 <code>\0</code>，只是被隐藏了</p>
 <blockquote>
-<p>若一个字符数组内没有加入<code>\0</code>，则<code>strlen()</code>的返回值为随机值</p></blockquote>
+<p>若一个字符数组内没有加入<code>\0</code>，则<code>strlen()</code>的返回值为随机值</p>
+</blockquote>
 <h3 id="基本输出函数-printf">基本输出函数 printf()
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -932,7 +936,7 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">a</span> <span class="o">=</span> <span class="mi">1</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="p">(</span><span class="n">a</span><span class="p">)</span> <span class="c1">//if语句
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
@@ -950,7 +954,7 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">if</span> <span class="p">(</span><span class="cm">/*表达式*/</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//表达式为真执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><h3 id="else">else
@@ -997,11 +1001,11 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">if</span> <span class="p">(</span><span class="cm">/*表达式*/</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//表达式为真时执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="k">else</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//不满足表达式的条件时执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p><strong>悬空 else:  else 会与最近的 if 相匹配</strong></p>
@@ -1061,19 +1065,20 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">if</span> <span class="p">(</span><span class="cm">/*表达式1*/</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//表达式1为真时执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="k">else</span> <span class="k">if</span> <span class="p">(</span><span class="cm">/*表达式2*/</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//表达式2为真时执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="k">else</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//不满足以上所有表达式的条件时执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><blockquote>
-<p>在代码书写上建议添加大括号，即使执行的代码只有一句</p></blockquote>
+<p>在代码书写上建议添加大括号，即使执行的代码只有一句</p>
+</blockquote>
 <h3 id="switch">switch
 </h3><p>switch 语句是一种有限制的控制流语句，它用于根据表达式的值执行不同的代码块</p>
 <div class="highlight"><div class="chroma">
@@ -1103,27 +1108,27 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">char</span> <span class="n">ch</span><span class="p">;</span> <span class="c1">//定义变量ch，但未初始化变量
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="nf">scanf</span><span class="p">(</span><span class="s">&#34;%c&#34;</span><span class="p">,</span> <span class="n">ch</span><span class="p">);</span> <span class="c1">//将用户输入的值存储在变量ch中
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl"><span class="nf">scanf</span><span class="p">(</span><span class="s">&#34;%c&#34;</span><span class="p">,</span> <span class="n">ch</span><span class="p">);</span> <span class="c1">//将用户输入的值存储在变量ch中
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="k">switch</span> <span class="p">(</span><span class="n">ch</span><span class="p">)</span> <span class="c1">//switch根据ch的值进行判断
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="k">case</span> <span class="sc">&#39;a&#39;</span><span class="o">:</span><span class="c1">//若ch的值为字符a
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="c1">//条件成立执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;input a&#34;</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl">        <span class="c1">//条件成立执行的代码
+</span></span></span><span class="line"><span class="cl">        <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;input a&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">        <span class="k">break</span><span class="p">;</span> <span class="c1">//结束判断
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">case</span> <span class="sc">&#39;b&#39;</span><span class="o">:</span><span class="c1">//若ch的值为字符b
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="c1">//条件成立执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;input b&#34;</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl">    <span class="k">case</span> <span class="sc">&#39;b&#39;</span><span class="o">:</span><span class="c1">//若ch的值为字符b
+</span></span></span><span class="line"><span class="cl">        <span class="c1">//条件成立执行的代码
+</span></span></span><span class="line"><span class="cl">        <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;input b&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">        <span class="k">break</span><span class="p">;</span> <span class="c1">//结束判断
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">case</span> <span class="sc">&#39;c&#39;</span><span class="o">:</span><span class="c1">//若ch的值为字符c
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="c1">//条件成立执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;input c&#34;</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl">    <span class="k">case</span> <span class="sc">&#39;c&#39;</span><span class="o">:</span><span class="c1">//若ch的值为字符c
+</span></span></span><span class="line"><span class="cl">        <span class="c1">//条件成立执行的代码
+</span></span></span><span class="line"><span class="cl">        <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;input c&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">        <span class="k">break</span><span class="p">;</span> <span class="c1">//结束判断
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">default</span><span class="o">:</span><span class="c1">//若以上条件都不满足
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="c1">//若以上条件都不满足执行的代码
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;input other&#34;</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl">    <span class="k">default</span><span class="o">:</span><span class="c1">//若以上条件都不满足
+</span></span></span><span class="line"><span class="cl">        <span class="c1">//若以上条件都不满足执行的代码
+</span></span></span><span class="line"><span class="cl">        <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;input other&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">        <span class="k">break</span><span class="p">;</span> <span class="c1">//结束判断
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><ul>
@@ -1150,7 +1155,8 @@
 </li>
 </ul>
 <blockquote>
-<p><code>switch()</code> 内的判断变量必须是整型，不能是浮点数</p></blockquote>
+<p><code>switch()</code> 内的判断变量必须是整型，不能是浮点数</p>
+</blockquote>
 <hr>
 <h2 id="循环语句">循环语句
 </h2><h3 id="while-循环">while 循环
@@ -1168,11 +1174,11 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">a</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="c1">//初始化变量
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="k">while</span> <span class="p">(</span><span class="n">a</span> <span class="o">&lt;=</span> <span class="mi">5</span><span class="p">)</span> <span class="c1">//当a&lt;=5时进入循环
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//循环体
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="n">a</span><span class="o">++</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
@@ -1198,16 +1204,16 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">while</span> <span class="p">(</span><span class="cm">/*表达式*/</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//循环体
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">if</span> <span class="p">(</span><span class="cm">/*表达式*/</span><span class="p">)</span>
+</span></span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="p">(</span><span class="cm">/*表达式*/</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">    <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="k">break</span><span class="p">;</span> <span class="c1">//用于中止循环
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="p">}</span>
+</span></span></span><span class="line"><span class="cl">    <span class="p">}</span>
 </span></span><span class="line"><span class="cl">    <span class="k">else</span>
 </span></span><span class="line"><span class="cl">    <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="k">continue</span><span class="p">;</span> <span class="c1">//跳过下面的代码，重新开始循环
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="p">}</span>
+</span></span></span><span class="line"><span class="cl">    <span class="p">}</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//循环体
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><ul>
@@ -1246,7 +1252,7 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">for</span> <span class="p">(</span><span class="cm">/*初始化*/</span><span class="p">;</span> <span class="cm">/*判断表达式*/</span><span class="p">;</span> <span class="cm">/*调整部分*/</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//循环体
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><ul>
@@ -1294,7 +1300,7 @@
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">do</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//循环语句
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="k">while</span> <span class="p">(</span><span class="cm">/*判断表达式*/</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl"><span class="k">while</span> <span class="p">(</span><span class="cm">/*判断表达式*/</span><span class="p">);</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><ul>
@@ -1308,7 +1314,8 @@
 <h4 id="goto-语句">goto 语句
 </h4><p>前往一个语句，允许把控制无条件转移到同意函数内的被指定的语句</p>
 <blockquote>
-<p><strong>不建议使用！容易出现混乱</strong></p></blockquote>
+<p><strong>不建议使用！容易出现混乱</strong></p>
+</blockquote>
 <p>最常用的就是跳出多层嵌套循环</p>
 <p>且 goto 语句只能在一个函数范围内跳转，不能跨函数</p>
 <div class="highlight"><div class="chroma">
@@ -1354,7 +1361,7 @@
 </span></span><span class="line"><span class="cl">    <span class="k">if</span><span class="p">(</span><span class="n">disaster</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">    <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="c1">//处理错误情况
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="p">}</span>
+</span></span></span><span class="line"><span class="cl">    <span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><hr>
@@ -1402,22 +1409,22 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="cp">#include</span> <span class="cpf">&lt;stdio.h&gt;</span><span class="cp">
-</span></span></span><span class="line"><span class="cl"><span class="cp"></span>
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">a</span> <span class="o">=</span> <span class="mi">12</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">5</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//17
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">-</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//7
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">*</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//60
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">/</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//2
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">%</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//2
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">-</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//7
+</span></span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">*</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//60
+</span></span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">/</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//2
+</span></span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">%</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//2
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="o">++</span><span class="n">a</span><span class="p">);</span> <span class="c1">//13
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="o">--</span><span class="p">);</span> <span class="c1">//13
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span> <span class="c1">//12
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="o">--</span><span class="p">);</span> <span class="c1">//13
+</span></span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span> <span class="c1">//12
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
@@ -1435,11 +1442,12 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">float</span> <span class="n">a</span> <span class="o">=</span> <span class="mf">6.28</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%2lf&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">/</span> <span class="mi">2</span><span class="p">);</span> <span class="c1">//3
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%2lf&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">);</span> <span class="c1">//3.14
+</span></span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%2lf&#34;</span><span class="p">,</span> <span class="n">a</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">);</span> <span class="c1">//3.14
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><blockquote>
-<p>要让除数 / 被除数是小数</p></blockquote>
+<p>要让除数 / 被除数是小数</p>
+</blockquote>
 <h3 id="关系运算符">关系运算符
 </h3><ul>
 <li>
@@ -1553,7 +1561,8 @@
 </div>
 </div><blockquote>
 <p>对于 <code>&amp;&amp;</code> 操作符来说，如果第一个表达式为假，后面的表达式不会进行计算</p>
-<p>对于<code>||</code>操作符来说，如果第一个表达式为真，后面的表达式都不会进行计算</p></blockquote>
+<p>对于<code>||</code>操作符来说，如果第一个表达式为真，后面的表达式都不会进行计算</p>
+</blockquote>
 <h3 id="赋值操作符">赋值操作符
 </h3><ul>
 <li>
@@ -1598,7 +1607,7 @@
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">a</span> <span class="o">+=</span> <span class="n">b</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span> <span class="c1">//30
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">a</span> <span class="o">-=</span> <span class="n">b</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span> <span class="c1">//10
 </span></span></span></code></pre></td></tr></table>
@@ -1631,7 +1640,8 @@
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><blockquote>
-<p>请不要过分追求 <code>++</code> 和 <code>--</code> 等运算符的结果 因为没有意义且不同编译器结果可能不同</p></blockquote>
+<p>请不要过分追求 <code>++</code> 和 <code>--</code> 等运算符的结果 因为没有意义且不同编译器结果可能不同</p>
+</blockquote>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
@@ -1657,7 +1667,8 @@
 </span></span></code></pre></td></tr></table>
 </div>
 </div><blockquote>
-<p>上面这段代码在MSVC编译器运行的结果为12，而在Linux系统gcc编译器运行的结果为10</p></blockquote>
+<p>上面这段代码在MSVC编译器运行的结果为12，而在Linux系统gcc编译器运行的结果为10</p>
+</blockquote>
 <ul>
 <li>
 <p><strong>&laquo;=</strong> 左移并赋值运算符</p>
@@ -1701,7 +1712,8 @@
 <li><strong>反码</strong> 原码的所有位按位取反</li>
 <li><strong>补码</strong> 反码 + 1</li>
 <li><strong>移码</strong> 补码的基础上将符号位按位取反(仅能表示整数)</li>
-</ul></blockquote>
+</ul>
+</blockquote>
 <h3 id="单目操作符">单目操作符
 </h3><p>只有一个操作数的情况下叫做单目操作符</p>
 <ul>
@@ -1743,7 +1755,8 @@
 </div>
 </div><blockquote>
 <p><strong>sizof</strong> 括号中存入的表达式是不参与运算的，并且会返回第一个读取到的变量值</p>
-<p>因为 sizeof 是在编译阶段进行处理的，而表达式是在运行阶段才执行的</p></blockquote>
+<p>因为 sizeof 是在编译阶段进行处理的，而表达式是在运行阶段才执行的</p>
+</blockquote>
 <h3 id="其他操作符">其他操作符
 </h3><ul>
 <li>
@@ -1782,11 +1795,12 @@
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">d</span> <span class="o">=</span> <span class="p">(</span><span class="n">a</span> <span class="o">=</span> <span class="n">b</span> <span class="o">+</span> <span class="mi">2</span><span class="p">,</span> <span class="n">c</span><span class="o">=</span> <span class="n">a</span> <span class="o">-</span> <span class="mi">4</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">c</span> <span class="o">+</span> <span class="mi">2</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl"><span class="c1">//        a=5         c=1       b=3        d=b=3
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">d</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">d</span><span class="p">);</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><blockquote>
-<p><code>[]</code> 操作符的操作数有两个，一个是数组名，一个是下标准</p></blockquote>
+<p><code>[]</code> 操作符的操作数有两个，一个是数组名，一个是下标准</p>
+</blockquote>
 <h3 id="操作符优先级">操作符优先级
 </h3><div class="table-wrapper"><table>
   <thead>
@@ -1908,7 +1922,8 @@
 </li>
 </ul>
 <blockquote>
-<p>请注意 <code>define</code> 和 <code>include</code> 不是关键字，而是预处理指令</p></blockquote>
+<p>请注意 <code>define</code> 和 <code>include</code> 不是关键字，而是预处理指令</p>
+</blockquote>
 <hr>
 <h2 id="函数">函数
 </h2><p>函数分为库函数和自定义函数两种，库函数为 C 编译器编译的函数如:</p>
@@ -2001,7 +2016,8 @@
 <p>若一个函数不写返回类型的话，默认返回int<br>
 函数的参数不宜过多<br>
 函数的设计应该追求高内聚低耦合<br>
-设计函数时，应做到谁申请的资源由谁释放</p></blockquote>
+设计函数时，应做到谁申请的资源由谁释放</p>
+</blockquote>
 <h3 id="调用函数">调用函数
 </h3><p>调用函数使用函数调用操作符<code>()</code></p>
 <div class="highlight"><div class="chroma">
@@ -2112,8 +2128,8 @@
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">a</span> <span class="o">=</span> <span class="mi">5</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">8</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d</span><span class="se">\n</span><span class="s">&#34;</span><span class="p">,</span> <span class="nf">Add</span><span class="p">(</span><span class="o">&amp;</span><span class="n">a</span><span class="p">,</span> <span class="o">&amp;</span><span class="n">b</span><span class="p">));</span> <span class="c1">//130
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d %d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//50 80
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d %d&#34;</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">);</span> <span class="c1">//50 80
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
@@ -2161,13 +2177,15 @@
 </div>
 </div><blockquote>
 <p>务必在函数体外计算数组元素个数，在函数内部是无法得知数组元素个数的</p>
-<p>数组传参可以使用 <code>int*</code> 和 <code>int arr[]</code> 来接收。本质都是指针</p></blockquote>
+<p>数组传参可以使用 <code>int*</code> 和 <code>int arr[]</code> 来接收。本质都是指针</p>
+</blockquote>
 <p>详细解释见 <strong>“数组”</strong> 一章</p>
 <h3 id="函数声明">函数声明
 </h3><p>由于编译器是一行一行顺序编译代码，如果你的函数体在函数调用之后，那么编译器是找不到要执行的代码的，因此会报错</p>
 <p>我们可以在调用这个函数前先对函数进行声明</p>
 <blockquote>
-<p>函数需要满足先声明后使用</p></blockquote>
+<p>函数需要满足先声明后使用</p>
+</blockquote>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
@@ -2219,7 +2237,7 @@
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="cp">#include</span> <span class="cpf">&lt;stdio.h&gt;</span><span class="cp">
 </span></span></span><span class="line"><span class="cl"><span class="cp">#include</span> <span class="cpf">&#34;add.h&#34;</span><span class="cp">
-</span></span></span><span class="line"><span class="cl"><span class="cp"></span>
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span> <span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="nf">Add</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">8</span><span class="p">));</span>
@@ -2292,10 +2310,12 @@
 <li>
 <p>调用函数，第五次判断 n/10&gt;0，条件为假，继续执行下面的代码</p>
 </li>
-</ol></blockquote>
+</ol>
+</blockquote>
 <blockquote>
 <p>此时 n%10 为 1，printf 语句即输出 1</p>
-<p>到此，Print 函数一共被调用了 5 次，但是目前只有第五次完完全全执行完了函数体，所以，现在开始返回执行</p></blockquote>
+<p>到此，Print 函数一共被调用了 5 次，但是目前只有第五次完完全全执行完了函数体，所以，现在开始返回执行</p>
+</blockquote>
 <blockquote>
 <ol start="6">
 <li>
@@ -2313,7 +2333,8 @@
 <li>
 <p>此时，函数运行结束</p>
 </li>
-</ol></blockquote>
+</ol>
+</blockquote>
 <p>因此递归有两条重要条件</p>
 <ol>
 <li>
@@ -2365,7 +2386,7 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">};</span> <span class="c1">//不完全初始化
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,};</span> <span class="c1">//完全初始化
+</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,};</span> <span class="c1">//完全初始化
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><p>数组的元素通常使用 <code>{存储数字型}</code>，<code>“存储字符串”</code>，<code>{‘存储字符’}</code> 等符号来存储元素</p>
@@ -2377,8 +2398,8 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">};</span> <span class="c1">//存储数字型 
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">char</span> <span class="n">ch</span><span class="p">[]</span> <span class="o">=</span> <span class="p">{</span><span class="sc">&#39;a&#39;</span><span class="p">,</span> <span class="sc">&#39;b&#39;</span><span class="p">,</span> <span class="sc">&#39;c&#39;</span><span class="p">};</span> <span class="c1">//存储字符
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">char</span> <span class="n">str</span><span class="p">[]</span> <span class="o">=</span> <span class="s">&#34;hello world!&#34;</span><span class="p">;</span> <span class="c1">//存储字符串，结尾有隐藏的&#39;\0&#39;
+</span></span></span><span class="line"><span class="cl"><span class="kt">char</span> <span class="n">ch</span><span class="p">[]</span> <span class="o">=</span> <span class="p">{</span><span class="sc">&#39;a&#39;</span><span class="p">,</span> <span class="sc">&#39;b&#39;</span><span class="p">,</span> <span class="sc">&#39;c&#39;</span><span class="p">};</span> <span class="c1">//存储字符
+</span></span></span><span class="line"><span class="cl"><span class="kt">char</span> <span class="n">str</span><span class="p">[]</span> <span class="o">=</span> <span class="s">&#34;hello world!&#34;</span><span class="p">;</span> <span class="c1">//存储字符串，结尾有隐藏的&#39;\0&#39;
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><h4 id="数组的使用与更改">数组的使用与更改
@@ -2395,7 +2416,7 @@
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="p">,</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">};</span>
 </span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">arr</span><span class="p">[</span><span class="mi">0</span><span class="p">]);</span> <span class="c1">//1
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="n">arr</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="n">arr</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">arr</span><span class="p">[</span><span class="mi">0</span><span class="p">]);</span> <span class="c1">//0
 </span></span></span></code></pre></td></tr></table>
 </div>
@@ -2434,7 +2455,8 @@
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><blockquote>
-<p>二维数组的行号可以省略不写，但是列必须写！</p></blockquote>
+<p>二维数组的行号可以省略不写，但是列必须写！</p>
+</blockquote>
 <h4 id="二维数组的初始化">二维数组的初始化
 </h4><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -2443,7 +2465,7 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">arr</span><span class="p">[][</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">};</span> <span class="c1">//不完全初始化
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">2</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="p">{{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">},{</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">},{</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">}};</span> <span class="c1">//完全初始化
+</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">2</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="p">{{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">},{</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">},{</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">}};</span> <span class="c1">//完全初始化
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><h4 id="二维数组的使用与更改">二维数组的使用与更改
@@ -2457,7 +2479,7 @@
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">2</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="p">{{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">},{</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">},{</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">}};</span>
 </span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="n">arr</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]);</span> <span class="c1">//1
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="p">(</span><span class="n">arr</span><span class="p">[</span><span class="mi">1</span><span class="p">])[</span><span class="mi">1</span><span class="p">]);</span> <span class="c1">//4
+</span></span></span><span class="line"><span class="cl"><span class="nf">printf</span><span class="p">(</span><span class="s">&#34;%d&#34;</span><span class="p">,</span> <span class="p">(</span><span class="n">arr</span><span class="p">[</span><span class="mi">1</span><span class="p">])[</span><span class="mi">1</span><span class="p">]);</span> <span class="c1">//4
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><p>二维数组的每行都可以看作一维数组数组名即为数组名<code>[行号]</code></p>
@@ -2516,7 +2538,8 @@
 <p>指针其实也就是内存地址，指针变量就是用来存放内存地址的变量</p>
 <blockquote>
 <p>32位计算机表示32根地址线，即32个bit位</p>
-<p>64位计算机表示64根地址线，即64个bit位</p></blockquote>
+<p>64位计算机表示64根地址线，即64个bit位</p>
+</blockquote>
 <h3 id="指针变量">指针变量
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -2560,7 +2583,8 @@
 <h3 id="指针变量的大小">指针变量的大小
 </h3><blockquote>
 <p>在 32 位计算机上是 4 个字节<br>
-在 64 位计算机上是 8 个字节</p></blockquote>
+在 64 位计算机上是 8 个字节</p>
+</blockquote>
 <p>指针变量类型的两个意义:</p>
 <ol>
 <li>指针解引用的权限有多大</li>
@@ -2568,7 +2592,8 @@
 </ol>
 <p><code>void*</code> 是一种无具体类型的指针，所以任何类型的地址都可以丢进去 <strong>注:  <code>void*</code>类型的指针无法解引用!</strong></p>
 <blockquote>
-<p>这里的权限与步长指的是该指针变量可以操作内存的bit位数</p></blockquote>
+<p>这里的权限与步长指的是该指针变量可以操作内存的bit位数</p>
+</blockquote>
 <h3 id="野指针">野指针
 </h3><p>野指针就是指针指向的位置是不可知的指针</p>
 <h4 id="指针未初始化">指针未初始化
@@ -2586,8 +2611,8 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span><span class="o">*</span> <span class="n">p</span><span class="p">;</span> <span class="c1">//指针变量p是一个未初始化的局部变量，不初始化的话默认是随机值
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="o">*</span><span class="n">p</span> <span class="o">=</span> <span class="mi">20</span><span class="p">;</span> <span class="c1">//非法访问内存
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">    <span class="o">*</span><span class="n">p</span> <span class="o">=</span> <span class="mi">20</span><span class="p">;</span> <span class="c1">//非法访问内存
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
@@ -2669,7 +2694,8 @@
 <p>当知道指针指向哪里的时候，指向一个地址<br>
 当不知道指针指向哪里的时候，置为空指针<br>
 当指针空间被释放的时候，也可以置为空指针<br>
-每次使用指针变量的时候，可以先 if 判断一下指针变量是否为空</p></blockquote>
+每次使用指针变量的时候，可以先 if 判断一下指针变量是否为空</p>
+</blockquote>
 <h3 id="指针运算">指针运算
 </h3><ol>
 <li>
@@ -2697,7 +2723,8 @@
 </div><blockquote>
 <p>指针和指针相减的前提是两个指针指向同一块空间</p>
 <p>标准规定:允许指向数组元素与指向数组最后一个元素后面的那个内存位置的指针比较，但是不允许与指向第一个元素之前的那个内存位置的指针进行比较</p>
-<p>指针+指针是没有意义的。类比如日期加日期</p></blockquote>
+<p>指针+指针是没有意义的。类比如日期加日期</p>
+</blockquote>
 <h3 id="指针与数组">指针与数组
 </h3><p>数组名是数组首元素的地址</p>
 <div class="highlight"><div class="chroma">
@@ -2715,7 +2742,8 @@
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><blockquote>
-<p>上文中注释的原理:因为代码为 <code>arr[2]</code> 时，编译器会处理为 <code>*(arr+2)</code> 也就等价于 <code>*(2+arr)</code> 等价于 <code>2[arr]</code></p></blockquote>
+<p>上文中注释的原理:因为代码为 <code>arr[2]</code> 时，编译器会处理为 <code>*(arr+2)</code> 也就等价于 <code>*(2+arr)</code> 等价于 <code>2[arr]</code></p>
+</blockquote>
 <h3 id="二级指针">二级指针
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -2734,9 +2762,9 @@
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">a</span> <span class="o">=</span> <span class="mi">10</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span><span class="o">*</span> <span class="n">pa</span> <span class="o">=</span> <span class="o">&amp;</span><span class="n">a</span><span class="p">;</span> <span class="c1">//pa是一级指针变量
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span><span class="o">**</span> <span class="n">ppa</span> <span class="o">=</span> <span class="o">&amp;</span><span class="n">pa</span><span class="p">;</span> <span class="c1">//pa也是给变量，取出pa的内存地址放入二级指针变量ppa中
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
+</span></span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
@@ -2744,11 +2772,13 @@
 </div><blockquote>
 <p><code>*ppa == pa;</code>
 <code>*pa == a;</code><br>
-<code>**ppa == a;</code></p></blockquote>
+<code>**ppa == a;</code></p>
+</blockquote>
 <p>二级指针在实际开发中不常用，当然也可以有三级指针，四级指针</p>
 <h3 id="指针数组">指针数组
 </h3><blockquote>
-<p>接下来要开始乱了，做好心理准备</p></blockquote>
+<p>接下来要开始乱了，做好心理准备</p>
+</blockquote>
 <ul>
 <li>
 <p>存放整型的数组就是整型数组</p>
@@ -2829,9 +2859,9 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">5</span><span class="p">];</span> <span class="c1">//整型数组
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span><span class="o">*</span> <span class="n">parr1</span><span class="p">[</span><span class="mi">10</span><span class="p">];</span> <span class="c1">//整型指针的数组
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="p">(</span><span class="o">*</span><span class="n">parr2</span><span class="p">)[</span><span class="mi">10</span><span class="p">];</span> <span class="c1">//数组指针，指向一个数组，数组10个元素每个元素类型是int
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span><span class="p">(</span><span class="o">*</span><span class="n">parr3</span><span class="p">[</span><span class="mi">10</span><span class="p">])[</span><span class="mi">5</span><span class="p">];</span> <span class="c1">//存放数组指针的数组，存放10个数组指针，每个数组指针指向一个数组，数组5个元素。类型是int
+</span></span></span><span class="line"><span class="cl"><span class="kt">int</span><span class="o">*</span> <span class="n">parr1</span><span class="p">[</span><span class="mi">10</span><span class="p">];</span> <span class="c1">//整型指针的数组
+</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="p">(</span><span class="o">*</span><span class="n">parr2</span><span class="p">)[</span><span class="mi">10</span><span class="p">];</span> <span class="c1">//数组指针，指向一个数组，数组10个元素每个元素类型是int
+</span></span></span><span class="line"><span class="cl"><span class="kt">int</span><span class="p">(</span><span class="o">*</span><span class="n">parr3</span><span class="p">[</span><span class="mi">10</span><span class="p">])[</span><span class="mi">5</span><span class="p">];</span> <span class="c1">//存放数组指针的数组，存放10个数组指针，每个数组指针指向一个数组，数组5个元素。类型是int
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><h3 id="函数指针">函数指针
@@ -2902,8 +2932,8 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="p">(</span><span class="o">*</span><span class="n">p</span><span class="p">)(</span><span class="kt">int</span><span class="p">,</span> <span class="kt">int</span><span class="p">);</span> <span class="c1">//函数指针
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="p">(</span><span class="o">*</span><span class="n">p2</span><span class="p">[</span><span class="mi">4</span><span class="p">])(</span><span class="kt">int</span><span class="p">,</span> <span class="kt">int</span><span class="p">);</span> <span class="c1">//函数指针的数组
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="p">(</span><span class="o">*</span><span class="p">(</span><span class="o">*</span><span class="n">p3</span><span class="p">)[</span><span class="mi">4</span><span class="p">])(</span><span class="kt">int</span><span class="p">,</span> <span class="kt">int</span><span class="p">)</span> <span class="o">=</span> <span class="o">&amp;</span><span class="n">p2</span><span class="p">;</span> <span class="c1">//取出的是函数指针数组的地址
+</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="p">(</span><span class="o">*</span><span class="n">p2</span><span class="p">[</span><span class="mi">4</span><span class="p">])(</span><span class="kt">int</span><span class="p">,</span> <span class="kt">int</span><span class="p">);</span> <span class="c1">//函数指针的数组
+</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="p">(</span><span class="o">*</span><span class="p">(</span><span class="o">*</span><span class="n">p3</span><span class="p">)[</span><span class="mi">4</span><span class="p">])(</span><span class="kt">int</span><span class="p">,</span> <span class="kt">int</span><span class="p">)</span> <span class="o">=</span> <span class="o">&amp;</span><span class="n">p2</span><span class="p">;</span> <span class="c1">//取出的是函数指针数组的地址
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><p>在这里，p3 就是一个指向函数指针数组的指针</p>
@@ -2960,7 +2990,7 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">struct</span> <span class="n">Person</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">char</span> <span class="n">name</span><span class="p">[];</span> <span class="c1">//我也忘记是不是这样写的了 C++都用 string 类了
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">int</span> <span class="n">age</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">age</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span><span class="n">p1</span><span class="p">;</span>
 </span></span></code></pre></td></tr></table>
 </div>
@@ -3110,7 +3140,8 @@
 <h3 id="结构体成员的访问">结构体成员的访问
 </h3><blockquote>
 <p><strong>.</strong> 用于变量<br>
-<strong>-&gt;</strong> 用于地址</p></blockquote>
+<strong>-&gt;</strong> 用于地址</p>
+</blockquote>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
@@ -3135,11 +3166,12 @@
 </span></code></pre></td>
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="nf">function_name</span><span class="p">(</span><span class="k">struct</span> <span class="n">tag</span> <span class="n">s</span><span class="p">);</span> <span class="c1">//传结构体
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="nf">function_name</span><span class="p">(</span><span class="k">struct</span> <span class="n">tag</span><span class="o">*</span> <span class="n">pa</span><span class="p">);</span> <span class="c1">//传地址
+</span></span></span><span class="line"><span class="cl"><span class="nf">function_name</span><span class="p">(</span><span class="k">struct</span> <span class="n">tag</span><span class="o">*</span> <span class="n">pa</span><span class="p">);</span> <span class="c1">//传地址
 </span></span></span></code></pre></td></tr></table>
 </div>
 </div><blockquote>
-<p>传址调用更好，效率高。能够改变变量的数值。同时，函数传参时，参数是需要压栈的，结构体如果过大会导致系统开销比较大，这将会导致性能的下降</p></blockquote>
+<p>传址调用更好，效率高。能够改变变量的数值。同时，函数传参时，参数是需要压栈的，结构体如果过大会导致系统开销比较大，这将会导致性能的下降</p>
+</blockquote>
 <h3 id="结构体内存对齐">结构体内存对齐
 </h3><p>首先，掌握结构体的对齐规则</p>
 <ol>
@@ -3165,9 +3197,11 @@
 <li><strong>平台原因</strong> 不是所有的硬件平台都能访问任意地址上的任意数据的 某些硬件平台只能在某些地址处取某些特定类型的数据，否则抛出硬件异常</li>
 <li><strong>性能原因</strong> 数据结构(尤其是栈)应该尽可能地在自然边界上对齐 为了访问未对齐的内存，处理器需要作两次内存访问；而对齐的内存访问仅需要一次访问</li>
 </ol>
-<p>总体来说，结构体内存对齐是拿空间换时间的做法</p></blockquote>
+<p>总体来说，结构体内存对齐是拿空间换时间的做法</p>
+</blockquote>
 <blockquote>
-<p>可以使用 <code>#pragma pack(8)</code> 来修改默认对齐数 比如这里设定为8</p></blockquote>
+<p>可以使用 <code>#pragma pack(8)</code> 来修改默认对齐数 比如这里设定为8</p>
+</blockquote>
 <h3 id="-柔性数组">* 柔性数组
 </h3><p>在 C99 中，结构体的最后一个元素允许是未知大小的数组，这就是柔性数组成员</p>
 <h4 id="柔性数组的声明">柔性数组的声明
@@ -3190,7 +3224,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">n</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">0</span><span class="p">];</span> <span class="c1">//大小是未知
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">};</span>
+</span></span></span><span class="line"><span class="cl"><span class="p">};</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="k">struct</span> <span class="n">S</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
@@ -3236,7 +3270,7 @@
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//期望arr的大小是10个int
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">struct</span> <span class="n">S</span> <span class="o">*</span><span class="n">ps</span> <span class="o">=</span> <span class="p">(</span><span class="k">struct</span> <span class="n">S</span><span class="o">*</span><span class="p">)</span><span class="nf">malloc</span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="k">struct</span> <span class="n">S</span><span class="p">)</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">*</span> <span class="k">sizeof</span><span class="p">(</span><span class="kt">int</span><span class="p">));</span>
+</span></span></span><span class="line"><span class="cl">    <span class="k">struct</span> <span class="n">S</span> <span class="o">*</span><span class="n">ps</span> <span class="o">=</span> <span class="p">(</span><span class="k">struct</span> <span class="n">S</span><span class="o">*</span><span class="p">)</span><span class="nf">malloc</span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="k">struct</span> <span class="n">S</span><span class="p">)</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">*</span> <span class="k">sizeof</span><span class="p">(</span><span class="kt">int</span><span class="p">));</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></td></tr></table>
 </div>
@@ -3272,10 +3306,10 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">struct</span> <span class="n">A</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="nl">_a</span> <span class="p">:</span><span class="mi">2</span><span class="p">;</span> <span class="c1">//_a成员占用2个bit位
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">int</span> <span class="nl">_b</span> <span class="p">:</span><span class="mi">5</span><span class="p">;</span> <span class="c1">//_b成员占用5个bit位
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">int</span> <span class="nl">_c</span> <span class="p">:</span><span class="mi">10</span><span class="p">;</span> <span class="c1">//_c成员占用10个bit位
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">int</span> <span class="nl">_d</span> <span class="p">:</span><span class="mi">30</span><span class="p">;</span> <span class="c1">//_d成员占用30个bit位
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">};</span>
+</span></span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="nl">_b</span> <span class="p">:</span><span class="mi">5</span><span class="p">;</span> <span class="c1">//_b成员占用5个bit位
+</span></span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="nl">_c</span> <span class="p">:</span><span class="mi">10</span><span class="p">;</span> <span class="c1">//_c成员占用10个bit位
+</span></span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="nl">_d</span> <span class="p">:</span><span class="mi">30</span><span class="p">;</span> <span class="c1">//_d成员占用30个bit位
+</span></span></span><span class="line"><span class="cl"><span class="p">};</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><ul>
@@ -3402,7 +3436,8 @@
 <hr>
 <h2 id="-数据存储">* 数据存储
 </h2><blockquote>
-<p>该内容为计算机组成原理，了解即可</p></blockquote>
+<p>该内容为计算机组成原理，了解即可</p>
+</blockquote>
 <h3 id="栈区使用习惯">栈区使用习惯
 </h3><p>先使用高地址，再使用低地址</p>
 <p>char 并没有规定有无符号，因此其判断取决于编译器</p>
@@ -3411,7 +3446,8 @@
 <ul>
 <li>正整数 原码，反码，补码相同</li>
 <li>负整数 原码，反码，补码需要进行计算</li>
-</ul></blockquote>
+</ul>
+</blockquote>
 <ol>
 <li>
 <p>原码 根据数字的值直接写出的值就是原码 (比如 1 的原码 00000000 00000000 00000000 00000001)</p>
@@ -3452,7 +3488,7 @@
 <pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">//通过代码来判断当前机器的字节序
-</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">int</span> <span class="n">a</span> <span class="o">=</span> <span class="mi">1</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">a</span> <span class="o">=</span> <span class="mi">1</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">char</span><span class="o">*</span> <span class="n">p</span> <span class="o">=</span> <span class="p">(</span><span class="kt">char</span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">a</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="k">if</span><span class="p">(</span><span class="o">*</span><span class="n">p</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">    <span class="p">{</span>
@@ -3470,7 +3506,8 @@
 </div><h3 id="浮点型数据的存储">浮点型数据的存储
 </h3><p>浮点数的存储由 IEEE 754 规定</p>
 <blockquote>
-<p><code>(-1) ^S * M *2^E</code></p></blockquote>
+<p><code>(-1) ^S * M *2^E</code></p>
+</blockquote>
 <ul>
 <li>
 <p>(-1)^S 表示符号位 当 S=0，V 为正数，当 S=1，V 为负数</p>
@@ -3499,7 +3536,8 @@
 <p>也因此，传入 <code>strlen()</code> 的函数参数必须以<code>\0</code>结束</p>
 <p>同时，<code>strlen()</code> 的返回值为 size_t，是无符号的</p>
 <blockquote>
-<p>由于 <code>strlen</code> 返回的是无符号整数，因此该函数的返回值相间会进行整型提升</p></blockquote>
+<p>由于 <code>strlen</code> 返回的是无符号整数，因此该函数的返回值相间会进行整型提升</p>
+</blockquote>
 <h3 id="strcpy--字符串复制函数">strcpy () 字符串复制函数
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -3527,7 +3565,8 @@
 <li>目标空间必须可变</li>
 </ol>
 </li>
-</ul></blockquote>
+</ul>
+</blockquote>
 <h3 id="strcat--字符串追加函数">strcat () 字符串追加函数
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -3557,7 +3596,8 @@
 <li>返回的是目标空间首字符的地址</li>
 </ol>
 </li>
-</ul></blockquote>
+</ul>
+</blockquote>
 <h3 id="strcmp--字符串比较函数">strcmp () 字符串比较函数
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -3600,7 +3640,8 @@
 </li>
 </ul>
 <blockquote>
-<p>若拷贝的字符数量大于要拷贝的字符串的长度，会全部替换为<code>\0</code>，且原字符串后面的字符不变</p></blockquote>
+<p>若拷贝的字符数量大于要拷贝的字符串的长度，会全部替换为<code>\0</code>，且原字符串后面的字符不变</p>
+</blockquote>
 <h3 id="strncat--字符串追加函数-长度受限">strncat () 字符串追加函数 (长度受限)
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -3639,7 +3680,8 @@
 </li>
 </ul>
 <blockquote>
-<p>会比较到出现另一个不一样的字符或者字符串结束或者num个字符全部比较完</p></blockquote>
+<p>会比较到出现另一个不一样的字符或者字符串结束或者num个字符全部比较完</p>
+</blockquote>
 <h3 id="strstr--字符串查找函数">strstr () 字符串查找函数
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -3674,7 +3716,8 @@
 <li>变被操作的字符串，所以在使用 strtok 函数切分的字符串一般都是临时拷贝的内容并且可修改)</li>
 <li>strtok 函数的第一个参数不为 NULL，函数将找到 str 中第一个标记，strtok 函数将保存它在字符串中的位置</li>
 <li>strtok 函数的第一个参数为 NULL，函数将在同一个字符串中被保存的位置开始，查找下一个标记；如果字符串中不存在更多的标记，则返回 NULL 指针。</li>
-</ul></blockquote>
+</ul>
+</blockquote>
 <h3 id="strerror-错误码解析函数">strerror 错误码解析函数
 </h3><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -4443,7 +4486,8 @@
 </table></div>
 <blockquote>
 <p><code>#define</code> 所定义的宏会在预编译的时候被替换掉</p>
-<p>在运算比较少的情况下可以使用宏，若需要大量逻辑运算首选函数</p></blockquote>
+<p>在运算比较少的情况下可以使用宏，若需要大量逻辑运算首选函数</p>
+</blockquote>
 <h4 id="命名约定">命名约定
 </h4><p>把宏的名称全部大写，函数名的首字母大写</p>
 <h4 id="undef-取消定义">#undef 取消定义
@@ -4793,7 +4837,7 @@
         
         
         发表了13篇文章 ·
-        总计65.62k字
+        总计65.63k字
     </section>
 
 

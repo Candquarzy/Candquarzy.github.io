@@ -40,7 +40,8 @@ $$
 &lt;p&gt;从 $1,2,3$ 中任取3个数, 观察后放回, 重复三次. 共有 $3^3$ 种可能&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;选出的一组元素若需要讲顺序即为排列. 不讲顺序即为组合&lt;/li&gt;
-&lt;/ul&gt;&lt;/blockquote&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
 &lt;h3 id=&#34;组合&#34;&gt;组合
 &lt;/h3&gt;&lt;p&gt;从 $n$ 个不同元素中取出 $m$ 个不同元素, 不管顺序构成一组, 记作 $C_n^m = \frac{P_n^m}{m!} = \frac{n(n-1)(n-2)&amp;hellip;(n-m+1)}{m!}$&lt;/p&gt;
 &lt;blockquote&gt;
@@ -52,7 +53,8 @@ $$
  C_5^3= \frac{5 \times 4 \times 3}{3!}
  $$&lt;ul&gt;
 &lt;li&gt;规定 $0!=1$&lt;/li&gt;
-&lt;/ul&gt;&lt;/blockquote&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
 &lt;h2 id=&#34;随机试验与随机事件&#34;&gt;随机试验与随机事件
 &lt;/h2&gt;&lt;h3 id=&#34;随机实验&#34;&gt;随机实验
 &lt;/h3&gt;&lt;p&gt;诸如扔硬币, 投骰子这类事件满足:&lt;/p&gt;
@@ -114,7 +116,8 @@ $$
 &lt;li&gt;&lt;strong&gt;对偶律(德摩根律):&lt;/strong&gt; $\overline{{A \cup B}} = \bar A \cap \bar B$&lt;/li&gt;
 &lt;/ol&gt;
 &lt;blockquote&gt;
-&lt;p&gt;对偶律可以使用 &lt;strong&gt;长线变短线, 符号要变换&lt;/strong&gt; 来记忆&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;对偶律可以使用 &lt;strong&gt;长线变短线, 符号要变换&lt;/strong&gt; 来记忆&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h3 id=&#34;频率与概率&#34;&gt;频率与概率
 &lt;/h3&gt;&lt;p&gt;&lt;strong&gt;频率:&lt;/strong&gt; 事件发生的次数 除以 试验次数 即为事件的频率&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;频率的稳定性:&lt;/strong&gt; 试验次数越多越接近某一常数&lt;/p&gt;
@@ -125,7 +128,8 @@ $$
 &lt;li&gt;非负性 $P(A) \ge 0$&lt;/li&gt;
 &lt;li&gt;规范性 $\Omega, P(A) = 1$&lt;/li&gt;
 &lt;li&gt;可列可加性 设 $A_1 A_2 &amp;hellip; A_n$ 两两互不相容. 则 $P(\sum_{i=1}^\infty A_i) = \sum_{i=1}^\infty P(A_i)$&lt;/li&gt;
-&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;/ol&gt;
+&lt;/blockquote&gt;
 &lt;h4 id=&#34;概率的性质&#34;&gt;概率的性质
 &lt;/h4&gt;&lt;ol&gt;
 &lt;li&gt;$P(\varnothing) = 0$, 不可能事件的概率为0, 反之不成立 $P(A)=0$ 无法推出 $A=\varnothing$. 概率为0的事件也有可能发生&lt;/li&gt;
@@ -151,11 +155,13 @@ $$
 $$
  P(A) = \frac mn
  $$&lt;p&gt;
-其中 $m$ 为 $A$ 中样本点的个数 $n$ 为 $\Omega$ 样本点的个数&lt;/p&gt;&lt;/blockquote&gt;
+其中 $m$ 为 $A$ 中样本点的个数 $n$ 为 $\Omega$ 样本点的个数&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h3 id=&#34;条件概率&#34;&gt;条件概率
 &lt;/h3&gt;&lt;p&gt;设实验 $E$ 的d样本空间为 $\Omega$, $AB$ 是两个事件, 且 $P(A) &amp;gt; 0$, 在 $A$ 已经发生的条件下 $B$ 发生的概率. 称为 $B$ 对 $A$ 的条件概率. 记作 $P(B|A)$&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;推导: $P(B|A) = \frac{P(AB)}{P(B)}$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;推导: $P(B|A) = \frac{P(AB)}{P(B)}$&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h4 id=&#34;公理&#34;&gt;公理
 &lt;/h4&gt;&lt;ol&gt;
 &lt;li&gt;&lt;strong&gt;非负性&lt;/strong&gt; $P(B|A) \ge 0$&lt;/li&gt;
@@ -182,7 +188,8 @@ $$&lt;p&gt;有 $P(ABC) = P(A)P(B|A)P(C|AB), \ P(AB)&amp;gt;0, P(A)&amp;gt;0$ 该
 &lt;/h3&gt;&lt;p&gt;如果 $P(A)&amp;gt;0$, 且 $P(B|A)=P(B)$, 就称 $B$ 对 $A$ 独立, 反之不一定&lt;/p&gt;
 &lt;p&gt;相互独立: 若 $P(B|A)=P(B)$ 且 $P(A|B)= P(A)$, 则称 $AB$ 相互独立, 也可以说: 设 $P(A) &amp;gt; 0, P(B)&amp;gt;0$, 则 $AB$ 相互独立是 $P(AB)=P(A)P(B)$ 的充要条件&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;特别的, 当 $P(A)=0$ 或 $P(B) = 0$, 则 $P(AB) = P(A)P(B)$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;特别的, 当 $P(A)=0$ 或 $P(B) = 0$, 则 $P(AB) = P(A)P(B)$&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;p&gt;设 $AB$ 为随机事件, 若 $P(AB) = P(A)P(B)$, 则称 $AB$ 相互独立. 另有 $\varnothing$ 与任意事件 $A$ 独立, $P(\varnothing) = 0$; 另有 $\Omega$ 与 $A$ 相互独立, $P(\Omega A)=P(A) = P(\Omega)P(A) = 1 - P(A) = P(A)$&lt;/p&gt;
 &lt;h4 id=&#34;性质a&#34;&gt;性质a
 &lt;/h4&gt;&lt;p&gt;设 $AB$ 相互独立, 则 $A$ 与 $\bar{B}$, $\bar{A}$ 与 $B$, $\bar{A}$ 与 $\bar{B}$ 也相互独立&lt;/p&gt;
@@ -238,7 +245,8 @@ $$
    $$&lt;/li&gt;
 &lt;/ol&gt;
 &lt;blockquote&gt;
-&lt;p&gt;其中满足 1, 2, 3 为 $ABC$ 两两独立, 而满足 1, 2, 3, 4 为 $ABC$ 相互独立&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;其中满足 1, 2, 3 为 $ABC$ 两两独立, 而满足 1, 2, 3, 4 为 $ABC$ 相互独立&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h2 id=&#34;一维随机变量及其分布&#34;&gt;一维随机变量及其分布
 &lt;/h2&gt;&lt;h3 id=&#34;随机变量&#34;&gt;随机变量
 &lt;/h3&gt;&lt;p&gt;如果随机试验 $E$ 它的样本空间 $\Omega$ 是一个集合, 并且对于任意的 $\omega$ 都对应一个 $X(\omega), \ X(\omega) \in R$, 就称 $X$ 为一个随机变量
@@ -258,7 +266,8 @@ $$&lt;h3 id=&#34;离散型随机变量及其分布律&#34;&gt;离散型随机变
 &lt;li&gt;$\sum_{k=1}^\infty P_k = 1$&lt;/li&gt;
 &lt;/ol&gt;
 &lt;blockquote&gt;
-&lt;p&gt;设已知 $X$ 的分布律, 则 $P{X \in I } = \sum_{x_k \in I} P{X=x_k}$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;设已知 $X$ 的分布律, 则 $P{X \in I } = \sum_{x_k \in I} P{X=x_k}$&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h4 id=&#34;分布函数&#34;&gt;分布函数
 &lt;/h4&gt;&lt;p&gt;设 $X$ 是一个随机变量, $F(x) = P{X = x}, \ x \in (- \infty, \ + \infty)$ 其中 $x$ 为变量&lt;/p&gt;
 &lt;h5 id=&#34;性质-1&#34;&gt;性质
@@ -279,7 +288,8 @@ $$
 $$
  P\{X=x_0\} = P\{X\le x_k \} - P\{X&lt; x_k\} = F(x_k) - F(x_k - 0)
  $$&lt;p&gt;
-($x_k$ 为左极限)&lt;/p&gt;&lt;/blockquote&gt;
+($x_k$ 为左极限)&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h3 id=&#34;连续性随机变量及其密度函数&#34;&gt;连续性随机变量及其密度函数
 &lt;/h3&gt;&lt;p&gt;假设 $X$ 为随机变量, 并且存在非负可积函数 $f(t), \ f(t) \ge 0$. 则对于任意的 $a \le b$, 有 $P{a &amp;lt; X \le b} = \int_a^b f(t) \ dt$. 而 $f(t)$ 就叫 $X$ 的概率密度函数&lt;/p&gt;
 &lt;h5 id=&#34;性质-2&#34;&gt;性质
@@ -320,7 +330,8 @@ $$
       &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;则 $E(X) = x_1p_1 + x_2p_2 + &amp;hellip; + x_np_n$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;则 $E(X) = x_1p_1 + x_2p_2 + &amp;hellip; + x_np_n$&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h3 id=&#34;连续型&#34;&gt;连续型
 &lt;/h3&gt;&lt;p&gt;设 $X$ 的密度函数 $f(x)$, 则它的数学期望 $E(X) = \int_{-\infty}^{+\infty} xf(x) \ dx$&lt;/p&gt;
 &lt;h3 id=&#34;性质-3&#34;&gt;性质
@@ -352,7 +363,8 @@ $$&lt;p&gt;
 &lt;/ol&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;推论1:&lt;/strong&gt; 设 $X_1X_2&amp;hellip;X_n$ 相互独立, 有 $D(a_1X_1+a_2X_2+&amp;hellip;+a_nX_n)=a1^2D(X_1)+a_2^2D(X_2)+&amp;hellip;+a_n^2D(X_n)$&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;推论2:&lt;/strong&gt; 设 $X_1X_2&amp;hellip;X_n$ 独立且同分布: $D(\frac{X_1+X_2+&amp;hellip;+X_n}{n}) = \frac1{n^2}[D(X_1)+D(X_2)+&amp;hellip;+D(X_n)]=\frac1{n^2}n\sigma ^2 = \frac{\sigma ^2} n$&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;推论2:&lt;/strong&gt; 设 $X_1X_2&amp;hellip;X_n$ 独立且同分布: $D(\frac{X_1+X_2+&amp;hellip;+X_n}{n}) = \frac1{n^2}[D(X_1)+D(X_2)+&amp;hellip;+D(X_n)]=\frac1{n^2}n\sigma ^2 = \frac{\sigma ^2} n$&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h2 id=&#34;常用的随机变量的期望与方差&#34;&gt;常用的随机变量的期望与方差
 &lt;/h2&gt;&lt;table&gt;
   &lt;thead&gt;

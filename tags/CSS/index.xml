@@ -320,7 +320,8 @@
 &lt;li&gt;必须设置 &lt;code&gt;content:&amp;quot;&amp;quot;&lt;/code&gt; 属性，用来设置伪元素的内容。如果没有内容，可以留空 (&lt;code&gt;content&lt;/code&gt; 为显示文字)
 2. 伪元素默认是行内显示模式
 3. 伪元素选择器的权重与标签选择器相同&lt;/li&gt;
-&lt;/ol&gt;&lt;/blockquote&gt;
+&lt;/ol&gt;
+&lt;/blockquote&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;css-特性&#34;&gt;CSS 特性
 &lt;/h2&gt;&lt;h3 id=&#34;css-继承性&#34;&gt;CSS 继承性
@@ -338,12 +339,14 @@
 &lt;h3 id=&#34;css-优先级&#34;&gt;CSS 优先级
 &lt;/h3&gt;&lt;p&gt;当一个标签使用了多种选择器时，基于不同种类的选择器的匹配规则。通常按照谁优先级高谁生效 (并非按照书写顺序来)&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;通配符选择器 &amp;lt; 标签选择器 &amp;lt; 类选择器 &amp;lt; id 选择器 &amp;lt; 行内样式 &amp;lt; !important&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;通配符选择器 &amp;lt; 标签选择器 &amp;lt; 类选择器 &amp;lt; id 选择器 &amp;lt; 行内样式 &amp;lt; !important&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;p&gt;即：选择器选中的范围越大，优先级就越低&lt;/p&gt;
 &lt;h3 id=&#34;important&#34;&gt;!important
 &lt;/h3&gt;&lt;p&gt;如果是复合选择器，则需要权重累加计算&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;行内样式 &amp;gt; id 选择器个数 &amp;gt; 类选择器个数 &amp;gt; 标签选择器个数&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;行内样式 &amp;gt; id 选择器个数 &amp;gt; 类选择器个数 &amp;gt; 标签选择器个数&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;p&gt;而 &lt;code&gt;!important&lt;/code&gt; 的权重最高，继承权重是最低的&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;css-属性&#34;&gt;CSS 属性
@@ -853,7 +856,8 @@
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;blockquote&gt;
-&lt;p&gt;特点: 顶对齐，具备行内块显示模式的特点&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;特点: 顶对齐，具备行内块显示模式的特点&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;h3 id=&#34;清除浮动&#34;&gt;清除浮动
 &lt;/h3&gt;&lt;p&gt;浮动元素会脱标，如果父级没有高度，子级无法撑开父级高度，就可能导致页面布局错乱。因此需要清除浮动来解决&lt;/p&gt;
 &lt;ol&gt;
@@ -989,7 +993,7 @@
 &lt;p&gt;&lt;img src=&#34;https://blog.candquarzy.top/p/css%E6%A0%B7%E5%BC%8F%E6%A0%87%E7%AD%BE%E6%80%BB%E7%BB%93/flex.png&#34;
 	width=&#34;638&#34;
 	height=&#34;289&#34;
-	srcset=&#34;https://blog.candquarzy.top/p/css%E6%A0%B7%E5%BC%8F%E6%A0%87%E7%AD%BE%E6%80%BB%E7%BB%93/flex_hu_161d87b941c45992.png 480w, https://blog.candquarzy.top/p/css%E6%A0%B7%E5%BC%8F%E6%A0%87%E7%AD%BE%E6%80%BB%E7%BB%93/flex_hu_2a2b492b36893c00.png 1024w&#34;
+	srcset=&#34;https://blog.candquarzy.top/p/css%E6%A0%B7%E5%BC%8F%E6%A0%87%E7%AD%BE%E6%80%BB%E7%BB%93/flex_hu_5584491c33155187.png 480w, https://blog.candquarzy.top/p/css%E6%A0%B7%E5%BC%8F%E6%A0%87%E7%AD%BE%E6%80%BB%E7%BB%93/flex_hu_a932b9aac221e3ef.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;flex示意图&#34;

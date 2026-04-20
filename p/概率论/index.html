@@ -8,7 +8,7 @@
 
 <script src="https://fastly.jsdelivr.net/npm/live2d-widgets@1.0.0-rc.7/dist/autoload.js"></script>
 
-<link rel="stylesheet" href="/scss/style.min.d189c50acff7a397a4117a4e786c695bfda5d371c93229e0cc8e059ec7769ebd.css"><meta property='og:title' content="概率论">
+<link rel="stylesheet" href="/scss/style.min.c083e1c43606011a6d6e47e502e72f92a43fbbbb806e99c7d60c843bf8c9868c.css"><meta property='og:title' content="概率论">
 <meta property='og:description' content="概率论自学总结">
 <meta property='og:url' content='https://blog.candquarzy.top/p/%E6%A6%82%E7%8E%87%E8%AE%BA/'>
 <meta property='og:site_name' content='糖果罐🍥 - Candy的博客'>
@@ -23,7 +23,7 @@
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-YB3JRV78P9"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -77,7 +77,7 @@
                     
                     
                         
-                        <img src="/img/avatar_hu_c6aef3d413c27a14.jpg" width="300"
+                        <img src="/img/avatar_hu_f53d841b329ee249.jpg" width="300"
                             height="300" class="site-logo" loading="lazy" alt="Avatar">
                     
                 
@@ -495,7 +495,8 @@ $$
 <p>从 $1,2,3$ 中任取3个数, 观察后放回, 重复三次. 共有 $3^3$ 种可能</p>
 <ul>
 <li>选出的一组元素若需要讲顺序即为排列. 不讲顺序即为组合</li>
-</ul></blockquote>
+</ul>
+</blockquote>
 <h3 id="组合">组合
 </h3><p>从 $n$ 个不同元素中取出 $m$ 个不同元素, 不管顺序构成一组, 记作 $C_n^m = \frac{P_n^m}{m!} = \frac{n(n-1)(n-2)&hellip;(n-m+1)}{m!}$</p>
 <blockquote>
@@ -507,7 +508,8 @@ $$
  C_5^3= \frac{5 \times 4 \times 3}{3!}
  $$<ul>
 <li>规定 $0!=1$</li>
-</ul></blockquote>
+</ul>
+</blockquote>
 <h2 id="随机试验与随机事件">随机试验与随机事件
 </h2><h3 id="随机实验">随机实验
 </h3><p>诸如扔硬币, 投骰子这类事件满足:</p>
@@ -569,7 +571,8 @@ $$
 <li><strong>对偶律(德摩根律):</strong> $\overline{{A \cup B}} = \bar A \cap \bar B$</li>
 </ol>
 <blockquote>
-<p>对偶律可以使用 <strong>长线变短线, 符号要变换</strong> 来记忆</p></blockquote>
+<p>对偶律可以使用 <strong>长线变短线, 符号要变换</strong> 来记忆</p>
+</blockquote>
 <h3 id="频率与概率">频率与概率
 </h3><p><strong>频率:</strong> 事件发生的次数 除以 试验次数 即为事件的频率</p>
 <p><strong>频率的稳定性:</strong> 试验次数越多越接近某一常数</p>
@@ -580,7 +583,8 @@ $$
 <li>非负性 $P(A) \ge 0$</li>
 <li>规范性 $\Omega, P(A) = 1$</li>
 <li>可列可加性 设 $A_1 A_2 &hellip; A_n$ 两两互不相容. 则 $P(\sum_{i=1}^\infty A_i) = \sum_{i=1}^\infty P(A_i)$</li>
-</ol></blockquote>
+</ol>
+</blockquote>
 <h4 id="概率的性质">概率的性质
 </h4><ol>
 <li>$P(\varnothing) = 0$, 不可能事件的概率为0, 反之不成立 $P(A)=0$ 无法推出 $A=\varnothing$. 概率为0的事件也有可能发生</li>
@@ -606,11 +610,13 @@ $$
 $$
  P(A) = \frac mn
  $$<p>
-其中 $m$ 为 $A$ 中样本点的个数 $n$ 为 $\Omega$ 样本点的个数</p></blockquote>
+其中 $m$ 为 $A$ 中样本点的个数 $n$ 为 $\Omega$ 样本点的个数</p>
+</blockquote>
 <h3 id="条件概率">条件概率
 </h3><p>设实验 $E$ 的d样本空间为 $\Omega$, $AB$ 是两个事件, 且 $P(A) &gt; 0$, 在 $A$ 已经发生的条件下 $B$ 发生的概率. 称为 $B$ 对 $A$ 的条件概率. 记作 $P(B|A)$</p>
 <blockquote>
-<p>推导: $P(B|A) = \frac{P(AB)}{P(B)}$</p></blockquote>
+<p>推导: $P(B|A) = \frac{P(AB)}{P(B)}$</p>
+</blockquote>
 <h4 id="公理">公理
 </h4><ol>
 <li><strong>非负性</strong> $P(B|A) \ge 0$</li>
@@ -637,7 +643,8 @@ $$<p>有 $P(ABC) = P(A)P(B|A)P(C|AB), \ P(AB)&gt;0, P(A)&gt;0$ 该式求逆也�
 </h3><p>如果 $P(A)&gt;0$, 且 $P(B|A)=P(B)$, 就称 $B$ 对 $A$ 独立, 反之不一定</p>
 <p>相互独立: 若 $P(B|A)=P(B)$ 且 $P(A|B)= P(A)$, 则称 $AB$ 相互独立, 也可以说: 设 $P(A) &gt; 0, P(B)&gt;0$, 则 $AB$ 相互独立是 $P(AB)=P(A)P(B)$ 的充要条件</p>
 <blockquote>
-<p>特别的, 当 $P(A)=0$ 或 $P(B) = 0$, 则 $P(AB) = P(A)P(B)$</p></blockquote>
+<p>特别的, 当 $P(A)=0$ 或 $P(B) = 0$, 则 $P(AB) = P(A)P(B)$</p>
+</blockquote>
 <p>设 $AB$ 为随机事件, 若 $P(AB) = P(A)P(B)$, 则称 $AB$ 相互独立. 另有 $\varnothing$ 与任意事件 $A$ 独立, $P(\varnothing) = 0$; 另有 $\Omega$ 与 $A$ 相互独立, $P(\Omega A)=P(A) = P(\Omega)P(A) = 1 - P(A) = P(A)$</p>
 <h4 id="性质a">性质a
 </h4><p>设 $AB$ 相互独立, 则 $A$ 与 $\bar{B}$, $\bar{A}$ 与 $B$, $\bar{A}$ 与 $\bar{B}$ 也相互独立</p>
@@ -693,7 +700,8 @@ $$
    $$</li>
 </ol>
 <blockquote>
-<p>其中满足 1, 2, 3 为 $ABC$ 两两独立, 而满足 1, 2, 3, 4 为 $ABC$ 相互独立</p></blockquote>
+<p>其中满足 1, 2, 3 为 $ABC$ 两两独立, 而满足 1, 2, 3, 4 为 $ABC$ 相互独立</p>
+</blockquote>
 <h2 id="一维随机变量及其分布">一维随机变量及其分布
 </h2><h3 id="随机变量">随机变量
 </h3><p>如果随机试验 $E$ 它的样本空间 $\Omega$ 是一个集合, 并且对于任意的 $\omega$ 都对应一个 $X(\omega), \ X(\omega) \in R$, 就称 $X$ 为一个随机变量
@@ -713,7 +721,8 @@ $$<h3 id="离散型随机变量及其分布律">离散型随机变量及其分�
 <li>$\sum_{k=1}^\infty P_k = 1$</li>
 </ol>
 <blockquote>
-<p>设已知 $X$ 的分布律, 则 $P{X \in I } = \sum_{x_k \in I} P{X=x_k}$</p></blockquote>
+<p>设已知 $X$ 的分布律, 则 $P{X \in I } = \sum_{x_k \in I} P{X=x_k}$</p>
+</blockquote>
 <h4 id="分布函数">分布函数
 </h4><p>设 $X$ 是一个随机变量, $F(x) = P{X = x}, \ x \in (- \infty, \ + \infty)$ 其中 $x$ 为变量</p>
 <h5 id="性质-1">性质
@@ -734,7 +743,8 @@ $$
 $$
  P\{X=x_0\} = P\{X\le x_k \} - P\{X< x_k\} = F(x_k) - F(x_k - 0)
  $$<p>
-($x_k$ 为左极限)</p></blockquote>
+($x_k$ 为左极限)</p>
+</blockquote>
 <h3 id="连续性随机变量及其密度函数">连续性随机变量及其密度函数
 </h3><p>假设 $X$ 为随机变量, 并且存在非负可积函数 $f(t), \ f(t) \ge 0$. 则对于任意的 $a \le b$, 有 $P{a &lt; X \le b} = \int_a^b f(t) \ dt$. 而 $f(t)$ 就叫 $X$ 的概率密度函数</p>
 <h5 id="性质-2">性质
@@ -775,7 +785,8 @@ $$
       </tr>
   </tbody>
 </table></div>
-<p>则 $E(X) = x_1p_1 + x_2p_2 + &hellip; + x_np_n$</p></blockquote>
+<p>则 $E(X) = x_1p_1 + x_2p_2 + &hellip; + x_np_n$</p>
+</blockquote>
 <h3 id="连续型">连续型
 </h3><p>设 $X$ 的密度函数 $f(x)$, 则它的数学期望 $E(X) = \int_{-\infty}^{+\infty} xf(x) \ dx$</p>
 <h3 id="性质-3">性质
@@ -807,7 +818,8 @@ $$<p>
 </ol>
 <blockquote>
 <p><strong>推论1:</strong> 设 $X_1X_2&hellip;X_n$ 相互独立, 有 $D(a_1X_1+a_2X_2+&hellip;+a_nX_n)=a1^2D(X_1)+a_2^2D(X_2)+&hellip;+a_n^2D(X_n)$</p>
-<p><strong>推论2:</strong> 设 $X_1X_2&hellip;X_n$ 独立且同分布: $D(\frac{X_1+X_2+&hellip;+X_n}{n}) = \frac1{n^2}[D(X_1)+D(X_2)+&hellip;+D(X_n)]=\frac1{n^2}n\sigma ^2 = \frac{\sigma ^2} n$</p></blockquote>
+<p><strong>推论2:</strong> 设 $X_1X_2&hellip;X_n$ 独立且同分布: $D(\frac{X_1+X_2+&hellip;+X_n}{n}) = \frac1{n^2}[D(X_1)+D(X_2)+&hellip;+D(X_n)]=\frac1{n^2}n\sigma ^2 = \frac{\sigma ^2} n$</p>
+</blockquote>
 <h2 id="常用的随机变量的期望与方差">常用的随机变量的期望与方差
 </h2><div class="table-wrapper"><table>
   <thead>
@@ -1124,7 +1136,7 @@ $$<p>
         
         
         发表了13篇文章 ·
-        总计65.62k字
+        总计65.63k字
     </section>
 
 
