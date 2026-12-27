@@ -1,43 +1,34 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-    <channel>
-        <title>行列式 on 糖果罐🍥 - Candy的博客</title>
-        <link>https://blog.candquarzy.top/tags/%E8%A1%8C%E5%88%97%E5%BC%8F/</link>
-        <description>Recent content in 行列式 on 糖果罐🍥 - Candy的博客</description>
-        <generator>Hugo -- gohugo.io</generator>
-        <language>zh-cn</language>
-        <copyright>By Candy</copyright>
-        <lastBuildDate>Fri, 07 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://blog.candquarzy.top/tags/%E8%A1%8C%E5%88%97%E5%BC%8F/index.xml" rel="self" type="application/rss+xml" /><item>
-        <title>线性代数 (更新中)</title>
-        <link>https://blog.candquarzy.top/p/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0-%E6%9B%B4%E6%96%B0%E4%B8%AD/</link>
-        <pubDate>Fri, 07 Nov 2025 00:00:00 +0000</pubDate>
-        
-        <guid>https://blog.candquarzy.top/p/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0-%E6%9B%B4%E6%96%B0%E4%B8%AD/</guid>
-        <description>&lt;img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/129931657_p0.webp" alt="Featured image of post 线性代数 (更新中)" /&gt;&lt;h1 id=&#34;线性代数&#34;&gt;线性代数
-&lt;/h1&gt;&lt;h2 id=&#34;行列式&#34;&gt;行列式
-&lt;/h2&gt;&lt;h3 id=&#34;二阶三阶行列式&#34;&gt;二阶三阶行列式
-&lt;/h3&gt;&lt;h4 id=&#34;二阶行列式&#34;&gt;二阶行列式
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>行列式 on 糖果罐🍥 - Candy的博客</title><link>https://blog.candquarzy.top/tags/%E8%A1%8C%E5%88%97%E5%BC%8F/</link><description>Recent content in 行列式 on 糖果罐🍥 - Candy的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>By Candy</copyright><lastBuildDate>Fri, 07 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://blog.candquarzy.top/tags/%E8%A1%8C%E5%88%97%E5%BC%8F/index.xml" rel="self" type="application/rss+xml"/><item><title>线性代数 (更新中)</title><link>https://blog.candquarzy.top/p/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0-%E6%9B%B4%E6%96%B0%E4%B8%AD/</link><pubDate>Fri, 07 Nov 2025 00:00:00 +0000</pubDate><guid>https://blog.candquarzy.top/p/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0-%E6%9B%B4%E6%96%B0%E4%B8%AD/</guid><description>&lt;img src="https://raw.githubusercontent.com/Candquarzy/PicGO_For_Candy/refs/heads/master/blog/129931657_p0.webp" alt="Featured image of post 线性代数 (更新中)" /&gt;&lt;h1 id="线性代数"&gt;线性代数
+&lt;/h1&gt;&lt;h2 id="行列式"&gt;行列式
+&lt;/h2&gt;&lt;h3 id="二阶三阶行列式"&gt;二阶三阶行列式
+&lt;/h3&gt;&lt;h4 id="二阶行列式"&gt;二阶行列式
 &lt;/h4&gt;$$
 D = \left| \begin{array}{cc} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \end{array} \right| = a_{11}a_{22} - a_{12}a_{21} 
-$$&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘 - 副对角线相乘 &lt;strong&gt;(对角线法则)&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h4 id=&#34;三阶行列式&#34;&gt;三阶行列式
+$$
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘 - 副对角线相乘 &lt;strong&gt;(对角线法则)&lt;/strong&gt;&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;h4 id="三阶行列式"&gt;三阶行列式
 &lt;/h4&gt;$$
 D=\left|\begin{array}{cccc}a_{11} &amp; a_{12} &amp; a_{13} \\a_{21} &amp; a_{22} &amp; a_{23} \\a_{31} &amp; a_{32} &amp; a_{33}\end{array}\right|=\begin{array}{c}a_{11} a_{22} a_{33}+a_{12} a_{23} a_{31}+a_{3} a_{21} a_{32}-a_{13} a_{22} a_{31}-a_{12} a_{21} a_{33}-a_{11} a_{23} a_{32}\end{array} 
-$$&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘 - 副对角线相乘&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3 id=&#34;n-阶行列式&#34;&gt;n 阶行列式
+$$
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘 - 副对角线相乘&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;h3 id="n-阶行列式"&gt;n 阶行列式
 &lt;/h3&gt;$$
 D = \left| \begin{array}{ccccc} a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\ \vdots &amp; \vdots &amp; &amp; \vdots \\ a_{n1} &amp; a_{n2} &amp; \cdots &amp; a_{nn} \end{array} \right|
-$$&lt;h5 id=&#34;上三角行列式&#34;&gt;上三角行列式
+$$&lt;h5 id="上三角行列式"&gt;上三角行列式
 &lt;/h5&gt;$$
 A = \left | \begin{array}{cccc}a_{11} &amp; a_{12} &amp; a_{13} &amp; a_{14} \\ 0 &amp; a_{22} &amp; a_{23} &amp; a_{24} \\ 0 &amp; 0 &amp; \cdots &amp; \cdots \\ 0 &amp; 0 &amp; 0 &amp; a_{nn}\end{array} \right |
-$$&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h5 id=&#34;下三角行列式&#34;&gt;下三角行列式
+$$
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;h5 id="下三角行列式"&gt;下三角行列式
 &lt;/h5&gt;$$
 A = \left | \begin{array}{cccc} 
 a_{11} &amp; 0 &amp; 0 &amp; 0 \\ 
@@ -45,16 +36,20 @@ a_{21} &amp; a_{22} &amp; 0 &amp; 0 \\
 \cdots &amp; \cdots &amp; \cdots &amp; 0 \\ 
 a_{n1} &amp; a_{n2} &amp; a_{n3} &amp; a_{nn} 
 \end{array} \right |
-$$&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h4 id=&#34;对角行列式&#34;&gt;对角行列式
+$$
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;h4 id="对角行列式"&gt;对角行列式
 &lt;/h4&gt;$$
 A = \left | \begin{array}{cccc}a_{11} &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; a_{22} &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; \cdots &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; a_{nn} \end{array} \right |
-$$&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3 id=&#34;行列式的性质&#34;&gt;行列式的性质
+$$
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;计算方式:&lt;/strong&gt; 主对角线相乘&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;h3 id="行列式的性质"&gt;行列式的性质
 &lt;/h3&gt;&lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;行列式与它的转置行列式相等&lt;/p&gt;
@@ -72,32 +67,36 @@ $$&lt;blockquote&gt;
 &lt;p&gt;行列式的某一列(行)的元素都是两个数相加之和等于拆开之和&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;推论1&lt;/strong&gt; 如果行列式有两行(列)完全相同, 则此行列式的值为 0&lt;/p&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;推论1&lt;/strong&gt; 如果行列式有两行(列)完全相同, 则此行列式的值为 0&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;推论2&lt;/strong&gt; 行列式如果有两行(列)元素成比例, 则此行列式的值为 0&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;推论3&lt;/strong&gt; 行列式中如果有一行(列)元素全为 0 , 则此行列式的值为0&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3 id=&#34;拉普拉斯展开定理&#34;&gt;拉普拉斯展开定理
+
+ &lt;/blockquote&gt;
+&lt;h3 id="拉普拉斯展开定理"&gt;拉普拉斯展开定理
 &lt;/h3&gt;&lt;p&gt;设 $B = (b_{ij})$ 是一个$n × n$矩阵。$B$ 关于第 $i$ 行第 $j$ 列的余子式 $M_{ij}$ 是指 $B$ 中去掉第 $i$ 行第 $j$ 列后得到的 $n-1$ 阶子矩阵的行列式。有时可以简称为 $B$ 的 $(i, \ j)$ 余子式。$B$ 的$(i, \ j)$ 代数余子式：$C_{ij}$ 是指 $B$ 的$(i, \ j)$ 余子式 $M_{ij}$ 与 $(−1)i + j$ 的乘积：$C_{ij} = (−1)i + j \ M_{ij}$&lt;/p&gt;
-&lt;h4 id=&#34;余子式&#34;&gt;余子式
+&lt;h4 id="余子式"&gt;余子式
 &lt;/h4&gt;&lt;p&gt;有行列式 $ \left| \begin{array}{ccc} a_{11}&amp;amp;a_{12}&amp;amp;a_{13}\ a_{21}&amp;amp;a_{22}&amp;amp;a_{23}\ a_{31}&amp;amp;a_{32}&amp;amp;a_{33}\end{array} \right| $ 划去元素 $a_{mn}$ 所在的行和列, 剩下的元素按照原来的次序构成的一个二阶行列式 $ \left| \begin{array}{ll} a_{11}&amp;amp;a_{12}\ a_{21}&amp;amp;a_{22}\end{array} \right| $ ,称为元素 $a_{mn}$ 的余子式, 记作 $M_{mn}$&lt;/p&gt;
-&lt;h4 id=&#34;代数余子式&#34;&gt;代数余子式
+&lt;h4 id="代数余子式"&gt;代数余子式
 &lt;/h4&gt;&lt;p&gt;$ \left| \begin{array}{ll} a_{11}&amp;amp;a_{12}\ a_{21}&amp;amp;a_{22}\end{array} \right| $ ,称为元素 $a_{mn}$ 的余子式, 记作 $M_{mn}$ ; 则 $A _ { m n } = ( - 1 ) ^ { m + n } M _ { m n }$为元素 $a_{mn}$ 的代数余子式&lt;/p&gt;
-&lt;h3 id=&#34;克莱姆法则&#34;&gt;克莱姆法则
+&lt;h3 id="克莱姆法则"&gt;克莱姆法则
 &lt;/h3&gt;$$
 \left\{\begin{array}{l}a_{11} x_{1}+a_{12}x_{2}+\cdots a_{1n}x_{n}=b_{1},\\a_{21} x_{1}+a_{22}x_{2}+\cdots a_{2n}x_{n}=b_{2},\\\vdots\\a_{n_{1}} x_{1}+a_{n_{2}}x_{2}+\cdots a_{n_{n}}x_{n}=b_{n}\end{array}\right.
-$$&lt;blockquote&gt;
-&lt;p&gt;当上式中 $b_1, b_2, &amp;hellip; , b_n$ 不全为 $0$ 时, 称方程为非齐次线性方程组. 若全为 $0$ 则称方程为齐次线性方程组&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;如果线性方程组的系数行列式 $D \ne 0$ , 则方程组有且只有唯一解: $X _ { 1 } = \frac { D _ { 1 } } { D } , X _ { 2 } = \frac { D _ { 2 } } { D } \cdots , X _ { n } = \frac { D _ { n } } { D }$ . 其中 $D_j \  (j \in N^*) $ 是把系数行列式 $D$ 中的第 $j$ 列的元素以此用方程组右端的常数 $b_1, b_2, &amp;hellip; , b_n$ 组成的列代替后得到的 $n$ 阶行列式. 例如:
+$$
+ &lt;blockquote&gt;
+ &lt;p&gt;当上式中 $b_1, b_2, &amp;hellip; , b_n$ 不全为 $0$ 时, 称方程为非齐次线性方程组. 若全为 $0$ 则称方程为齐次线性方程组&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;p&gt;如果线性方程组的系数行列式 $D \ne 0$ , 则方程组有且只有唯一解: $X _ { 1 } = \frac { D _ { 1 } } { D } , X _ { 2 } = \frac { D _ { 2 } } { D } \cdots , X _ { n } = \frac { D _ { n } } { D }$ . 其中 $D_j \ (j \in N^*) $ 是把系数行列式 $D$ 中的第 $j$ 列的元素以此用方程组右端的常数 $b_1, b_2, &amp;hellip; , b_n$ 组成的列代替后得到的 $n$ 阶行列式. 例如:
 &lt;/p&gt;
 $$
 x_{1}= \frac{D_{1}}{D}= \frac{ \left| \begin{matrix} b_{1}&amp;a_{12}&amp;a_{13} \\ b_{2}&amp;a_{22}&amp;a_{23} \\ b_{3}&amp;a_{32}&amp;a_{33} \end{matrix} \right|}{ \left| \begin{matrix} a_{11}&amp;a_{12}&amp;a_{13} \\ a_{21}&amp;a_{22}&amp;a_{23} \\ a_{31}&amp;a_{32}&amp;a_{33} \end{matrix} \right|}
-$$&lt;h2 id=&#34;矩阵&#34;&gt;矩阵
+$$&lt;h2 id="矩阵"&gt;矩阵
 &lt;/h2&gt;$$
 A = \left( \begin{array}{ccccc} a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\ \vdots &amp; \vdots &amp; &amp; \vdots \\ a_{m1} &amp; a_{m2} &amp; \cdots &amp; a_{nn} \end{array} \right)
 $$&lt;p&gt;由 $m × n$ 个数 $a_{ij}, \ (i,\ j \in N^+)$ 排成的 $m$ 行 $n$ 列矩形数表叫做 $m × n$ 矩阵. 记作 $A = (a_{ij})&lt;em&gt;{m×n}$ . 其中 $a&lt;/em&gt;{ij}$ 为矩阵第 $i$ 行第 $j$ 列的元素. 其可以是数也可以是代数式&lt;/p&gt;
-&lt;h3 id=&#34;特殊矩阵&#34;&gt;特殊矩阵
+&lt;h3 id="特殊矩阵"&gt;特殊矩阵
 &lt;/h3&gt;&lt;ol&gt;
 &lt;li&gt;&lt;strong&gt;行矩阵&lt;/strong&gt; 行数为 1 的矩阵, 也成为行向量. 例如 $A = [a_1, a_2 \cdots a_n]$&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;列矩阵&lt;/strong&gt; 列数为 1 的矩阵, 也成为列向量. 例如 $A = [a_1, a_2, \dots, a_n]$&lt;/li&gt;
@@ -109,7 +108,7 @@ $$&lt;p&gt;由 $m × n$ 个数 $a_{ij}, \ (i,\ j \in N^+)$ 排成的 $m$ 行 $n$
 0 &amp;amp; 0 &amp;amp; 0 &amp;amp; 1
 \end{bmatrix}$&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;对称矩阵&lt;/strong&gt; 有 $n$ 阶方阵 $A$ , 若 $A^T = A$ , 则称 $A$ 为对称矩阵. 即 $A_{ij}=A_{ji}, \ i \ne j$&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;反对称矩阵&lt;/strong&gt;   有 $n$ 阶方阵 $A$ , 若 $A^T = -A$ , 则称 $A$ 为反对称矩阵&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;反对称矩阵&lt;/strong&gt; 有 $n$ 阶方阵 $A$ , 若 $A^T = -A$ , 则称 $A$ 为反对称矩阵&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;零矩阵&lt;/strong&gt; 元素全为 0 的矩阵, 记作 $O$ . 例如 $O = \begin{bmatrix}
 0 &amp;amp; 0 &amp;amp; 0 &amp;amp; 0 \
 0 &amp;amp; 0 &amp;amp; 0 &amp;amp; 0 \
@@ -119,24 +118,26 @@ $$&lt;p&gt;由 $m × n$ 个数 $a_{ij}, \ (i,\ j \in N^+)$ 排成的 $m$ 行 $n$
 &lt;li&gt;&lt;strong&gt;同型矩阵&lt;/strong&gt; 两个矩阵行 列都相等. 则称这两个矩阵为同型矩阵&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;上/下三角矩阵&lt;/strong&gt; 主对角线上/下方全为 0 的矩阵&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h3 id=&#34;矩阵的计算&#34;&gt;矩阵的计算
-&lt;/h3&gt;&lt;h4 id=&#34;加减&#34;&gt;加减
+&lt;h3 id="矩阵的计算"&gt;矩阵的计算
+&lt;/h3&gt;&lt;h4 id="加减"&gt;加减
 &lt;/h4&gt;&lt;ol&gt;
 &lt;li&gt;判断矩阵是否为同型矩阵&lt;/li&gt;
 &lt;li&gt;对应元素相加减&lt;/li&gt;
 &lt;/ol&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;矩阵加减满足以下运算律:&lt;/strong&gt;&lt;/p&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;矩阵加减满足以下运算律:&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;交换律 $A \pm B = B \pm A$&lt;/li&gt;
 &lt;li&gt;结合律 $A \pm B \pm C = (A \pm B) \pm C$&lt;/li&gt;
 &lt;li&gt;$A \pm O = A;$&lt;/li&gt;
 &lt;li&gt;$A + (-A) = O$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;/blockquote&gt;
-&lt;h4 id=&#34;数乘&#34;&gt;数乘
+
+ &lt;/blockquote&gt;
+&lt;h4 id="数乘"&gt;数乘
 &lt;/h4&gt;&lt;p&gt;用数 $k$ 乘以矩阵的每一个元素, 记作 $kA$&lt;/p&gt;
-&lt;h4 id=&#34;乘法&#34;&gt;乘法
+&lt;h4 id="乘法"&gt;乘法
 &lt;/h4&gt;&lt;p&gt;设 $A = (a_{ik})&lt;em&gt;{m \times s}$ 是一个 $m \times s$ 矩阵, $B= (b&lt;/em&gt;{kj})&lt;em&gt;{s \times n}$ 矩阵, 则规定矩阵 $A$ 与矩阵 $B$ 的乘积是一个 $m \times n$ 矩阵 $C = (C&lt;/em&gt;{ij})_{m \times n}$ , 其中
 &lt;/p&gt;
 $$
@@ -144,8 +145,9 @@ C_{ij} = a_{i1}b_{1j} + a_{i2}b_{2j} + \cdots + a_{is}b_{sj} = \sum_{k=1}^{s} a_
 (i=1, 2, \dots, m; \ j=1, 2, \dots, n)
 $$&lt;p&gt;
 矩阵 $C$ 的第 $i$ 行第 $j$ 列的元素等于矩阵 $A$ 的第 $i$ 行各元素与矩阵 $B$ 的第 $j$ 列对应元素乘积的和, 并且矩阵 $C$ 的行数等于矩阵 $A$ 的列数, 矩阵 $C$ 的列数等于矩阵 $B$ 的列数. 记作 $C=AB$&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;矩阵乘法满足一下运算律:&lt;/strong&gt;&lt;/p&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;矩阵乘法满足一下运算律:&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;结合律 $(AB)C = A(BC)$&lt;/li&gt;
 &lt;li&gt;分配律 $(A+B)C = AC + BC，\ A(B+C) = AB + AC$&lt;/li&gt;
@@ -153,81 +155,94 @@ $$&lt;p&gt;
 &lt;li&gt;$AE=A ; \ EA=A$&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;&lt;strong&gt;矩阵乘法不满足交换律!!!&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h4 id=&#34;方阵的幂&#34;&gt;方阵的幂
+
+ &lt;/blockquote&gt;
+&lt;h4 id="方阵的幂"&gt;方阵的幂
 &lt;/h4&gt;&lt;p&gt;设 $A$ 为 $n$ 阶方阵, $k \in N^+$ , 则称 $A^k = \underbrace{AA \cdots A}_{k}$&lt;/p&gt;
 &lt;p&gt;若约定 $A^0 = E$ , 则 $\forall \ k$ 和 $l \in N^+$ 都有 $A^kA^l = A^{k+l}$&lt;/p&gt;
 &lt;p&gt;对于任意的对角矩阵, 只需要将对角线上的元素乘以 $k$ 即可 $A = \begin{bmatrix} a_{11} &amp;amp; 0 \ 0 &amp;amp; a_{22} \end{bmatrix}, \
 A^3 = \begin{bmatrix} a_{11}^3 &amp;amp; 0 \ 0 &amp;amp; a_{22}^3 \end{bmatrix}$&lt;/p&gt;
-&lt;h3 id=&#34;矩阵的转置&#34;&gt;矩阵的转置
+&lt;h3 id="矩阵的转置"&gt;矩阵的转置
 &lt;/h3&gt;&lt;p&gt;由 $n$ 阶方阵 $A=(a_ij)_{m\times n}$ 的所有行和列互换后得到的矩阵, 称为矩阵 $A$ 的转置矩阵. 记作 $A^T$&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ol&gt;
+
+ &lt;blockquote&gt;
+ &lt;ol&gt;
 &lt;li&gt;$(A^T)^T = A$&lt;/li&gt;
 &lt;li&gt;$(A+B)^T=A^T+B^T$&lt;/li&gt;
 &lt;li&gt;$(kA)^T=kA^T\ (k \in R)$&lt;/li&gt;
 &lt;li&gt;$(AB)^T = B^TA^T$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;/blockquote&gt;
-&lt;h3 id=&#34;矩阵的行列式&#34;&gt;矩阵的行列式
+
+ &lt;/blockquote&gt;
+&lt;h3 id="矩阵的行列式"&gt;矩阵的行列式
 &lt;/h3&gt;&lt;p&gt;由 $n$ 阶方阵 $A=(a_ij)_{m\times m}$ 的元素按原来的位置所构成的行列式称为 $A$ 的行列式, 记作 $\begin{vmatrix}
 A
 \end{vmatrix} \ (\det A)$&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ol&gt;
+
+ &lt;blockquote&gt;
+ &lt;ol&gt;
 &lt;li&gt;$|A^T| = |A|$&lt;/li&gt;
 &lt;li&gt;$|kA| = k^n|A|$ ( $k$ 为公因式, $n$ 为行列式的值)&lt;/li&gt;
 &lt;li&gt;$|AB| = |A||B|$&lt;/li&gt;
 &lt;li&gt;$|A|^k = |A^k|$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;/blockquote&gt;
-&lt;h3 id=&#34;逆矩阵&#34;&gt;逆矩阵
+
+ &lt;/blockquote&gt;
+&lt;h3 id="逆矩阵"&gt;逆矩阵
 &lt;/h3&gt;&lt;p&gt;对于 $n$ 阶方阵 $A$ , 若存在一个 $n$ 阶方阵 $B$ , 且满足 $AB=BA=E$ . 则称矩阵可逆. 且 $A^{-1} = B$&lt;/p&gt;
-&lt;h4 id=&#34;逆矩阵的性质&#34;&gt;逆矩阵的性质
+&lt;h4 id="逆矩阵的性质"&gt;逆矩阵的性质
 &lt;/h4&gt;&lt;ol&gt;
 &lt;li&gt;若 $A$ 可逆, 则 $A^{-1}$ 也可逆. 且 $(A^{-1})^{-1}=A$&lt;/li&gt;
 &lt;li&gt;若 $A$ 可逆, 数 $k \ne 0$ , 则 $kA$ 也可逆. 且 $kA^{-1}=\frac1{k}{A^{-1}}$&lt;/li&gt;
 &lt;li&gt;若 $A, \ B$ 为同阶矩阵且均可逆, 则 $AB$ 可逆. 且 $(AB)^{-1}=B^{-1}A^{-1}$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;推论1&lt;/strong&gt; 矩阵乘法一般不满足交换律, 但若 $A$ 可逆, 则有 $AB=BA=E$ . 此时可使用交换律&lt;/p&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;推论1&lt;/strong&gt; 矩阵乘法一般不满足交换律, 但若 $A$ 可逆, 则有 $AB=BA=E$ . 此时可使用交换律&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;推论2&lt;/strong&gt; 通过 $AB=O$ 一般不能推出 $A=O$ 或 $B=O$ . 但若 $A$ 可逆, 则 $AB=O \ \Rightarrow \ B=O$&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;推论3&lt;/strong&gt; 通过 $AB=AC$ 一般不能推出 $B=C$ . 但若 $A$ 可逆, 则 $AB=AC \ \Rightarrow \ B=C$&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h4 id=&#34;矩阵求逆&#34;&gt;矩阵求逆
-&lt;/h4&gt;&lt;blockquote&gt;
-&lt;p&gt;矩阵可逆的充要条件是 $|A| \ne 0$&lt;/p&gt;
-&lt;/blockquote&gt;
+
+ &lt;/blockquote&gt;
+&lt;h4 id="矩阵求逆"&gt;矩阵求逆
+&lt;/h4&gt;
+ &lt;blockquote&gt;
+ &lt;p&gt;矩阵可逆的充要条件是 $|A| \ne 0$&lt;/p&gt;
+
+ &lt;/blockquote&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;公式法&lt;/strong&gt;
 &lt;/p&gt;
 $$
-   A^{-1} = \frac{A^*}{|A|}
-   $$&lt;/li&gt;
+ A^{-1} = \frac{A^*}{|A|}
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;初等变换&lt;/strong&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;blockquote&gt;
-&lt;p&gt;$A^*$ 为 $A$ 的伴随矩阵.&lt;/p&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;$A^*$ 为 $A$ 的伴随矩阵.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;求二阶伴随矩阵:&lt;/strong&gt; 主对调, 副变号&lt;/p&gt;
 $$
  A = \begin{bmatrix} a &amp; c \\ d &amp; b \end{bmatrix}, \quad 
  A^* = \begin{bmatrix} b &amp; -c \\ -d &amp; a \end{bmatrix}
-$$&lt;/blockquote&gt;
-&lt;h3 id=&#34;初等变换&#34;&gt;初等变换
+$$
+ &lt;/blockquote&gt;
+&lt;h3 id="初等变换"&gt;初等变换
 &lt;/h3&gt;&lt;p&gt;矩阵的初等行变换和初等列变换统称为矩阵的初等变换.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;矩阵的初等列变换不常用. 故本文章不会写相关内容&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3 id=&#34;初等行变换&#34;&gt;初等行变换
+
+ &lt;blockquote&gt;
+ &lt;p&gt;矩阵的初等列变换不常用. 故本文章不会写相关内容&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;h3 id="初等行变换"&gt;初等行变换
 &lt;/h3&gt;&lt;ol&gt;
 &lt;li&gt;&lt;strong&gt;对换变换:&lt;/strong&gt; 矩阵的两行互换&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;倍乘变换:&lt;/strong&gt; 用非0数 $k$ 乘以矩阵的某一行&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;倍加变换:&lt;/strong&gt; 把矩阵的某行元素的 $k$ 倍加到另一行的对应元素上&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h4 id=&#34;行阶梯型矩阵&#34;&gt;行阶梯型矩阵
+&lt;h4 id="行阶梯型矩阵"&gt;行阶梯型矩阵
 &lt;/h4&gt;&lt;p&gt;若矩阵满足如下两条需求:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;矩阵如果有零行(元素全为0的行), 则零行排在所有非零行(元素不全为0的行)的下面;&lt;/li&gt;
@@ -241,7 +256,7 @@ A = \begin{bmatrix}
 0 &amp; 2 &amp; 4 &amp; 1 \\ 
 0 &amp; 0 &amp; 1 &amp; 3 
 \end{bmatrix}
-$$&lt;h4 id=&#34;行最简形矩阵&#34;&gt;行最简形矩阵
+$$&lt;h4 id="行最简形矩阵"&gt;行最简形矩阵
 &lt;/h4&gt;&lt;p&gt;若行阶梯型矩阵 $A$ 又满足如下条件:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;非零行的首非零元都是1;&lt;/li&gt;
@@ -255,45 +270,51 @@ B = \begin{bmatrix}
 0 &amp; 1 &amp; 0 &amp; 4 \\ 
 0 &amp; 0 &amp; 1 &amp; 2 
 \end{bmatrix}
-$$&lt;h4 id=&#34;初等矩阵&#34;&gt;初等矩阵
+$$&lt;h4 id="初等矩阵"&gt;初等矩阵
 &lt;/h4&gt;&lt;p&gt;对单位矩阵 $E$ 求一次初等变换所得到的矩阵称为初等矩阵&lt;/p&gt;
-&lt;h5 id=&#34;通过初等变换求逆矩阵&#34;&gt;通过初等变换求逆矩阵
+&lt;h5 id="通过初等变换求逆矩阵"&gt;通过初等变换求逆矩阵
 &lt;/h5&gt;&lt;p&gt;对 $A$ 和 $E$ 做相同的初等行变换, 只要将 $A$ 变换成 $E$ , 也就将 $E$ 变换成了 $A^{-1}$&lt;/p&gt;
-&lt;blockquote&gt;
-$$
+
+ &lt;blockquote&gt;
+ $$
  (A|E) \Rightarrow (E|A^{-1})
-$$&lt;/blockquote&gt;
-&lt;h3 id=&#34;矩阵的秩&#34;&gt;矩阵的秩
-&lt;/h3&gt;&lt;p&gt;设 $A$ 是 $m \times n$ 矩阵, 在 $A$ 中任取 $k$ 行 $k$ 列 $k \le  \min {m, \ n}$ ,将位于这些行和列相交处的元素, 按照原来的次序组成一个 $k$ 阶行列式, 称为矩阵 $A$ 的一个 $k$ 阶子式. 若矩阵 $A_{m \times n}$ 中存在一个 $r$ 阶子式不为0, 而所有高于 $r$ 阶子式全为0, 则称 $r$ 为矩阵 $A$ 的秩. 记作 $r(A)=r$ . 规定零矩阵的秩 $r(O)=0$ .&lt;/p&gt;
+$$
+ &lt;/blockquote&gt;
+&lt;h3 id="矩阵的秩"&gt;矩阵的秩
+&lt;/h3&gt;&lt;p&gt;设 $A$ 是 $m \times n$ 矩阵, 在 $A$ 中任取 $k$ 行 $k$ 列 $k \le \min {m, \ n}$ ,将位于这些行和列相交处的元素, 按照原来的次序组成一个 $k$ 阶行列式, 称为矩阵 $A$ 的一个 $k$ 阶子式. 若矩阵 $A_{m \times n}$ 中存在一个 $r$ 阶子式不为0, 而所有高于 $r$ 阶子式全为0, 则称 $r$ 为矩阵 $A$ 的秩. 记作 $r(A)=r$ . 规定零矩阵的秩 $r(O)=0$ .&lt;/p&gt;
 &lt;p&gt;对于 $n$ 阶方阵 $A$ , 若 $r(A)=n$ , 则称 $A$ 为满秩&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;$n$ 阶方阵 $A$ 满秩的充分必要条件是 $|A| \ne 0$&lt;/p&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;$n$ 阶方阵 $A$ 满秩的充分必要条件是 $|A| \ne 0$&lt;/p&gt;
 &lt;p&gt;$n$ 阶方阵 $A$ 可逆的充分必要条件是 $A$ 为满秩矩阵&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3 id=&#34;矩阵方程&#34;&gt;矩阵方程
+
+ &lt;/blockquote&gt;
+&lt;h3 id="矩阵方程"&gt;矩阵方程
 &lt;/h3&gt;$$
 AX=C, \ X = A^{-1}C
 $$$$
 XA=C, \ X=CA^{-1}
 $$$$
 AXB=C, \ X = A^{-1}CB^{-1}
-$$&lt;h2 id=&#34;向量代数&#34;&gt;向量代数
-&lt;/h2&gt;&lt;h3 id=&#34;向量的概念&#34;&gt;向量的概念
+$$&lt;h2 id="向量代数"&gt;向量代数
+&lt;/h2&gt;&lt;h3 id="向量的概念"&gt;向量的概念
 &lt;/h3&gt;&lt;p&gt;既有大小又有方向的量被成为向量, 也称矢量. 例如 $\overrightarrow{A}$ 或 $\overrightarrow{a}$&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;向量的模:&lt;/strong&gt; 指向量的大小, 记作 $|\overrightarrow{AB}|$ 或 $\overrightarrow{a}$&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;单位向量:&lt;/strong&gt; 模等于 1 的向量叫做单位向量, **零向量: ** 模等于0的向量叫做零向量.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;零向量平行于任意向量&lt;/p&gt;
-&lt;/blockquote&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;零向量平行于任意向量&lt;/p&gt;
+
+ &lt;/blockquote&gt;
 &lt;p&gt;&lt;strong&gt;向量相等:&lt;/strong&gt; 两向量相等的条件是大小相等且方向相同&lt;/p&gt;
-&lt;h3 id=&#34;向量的模-方向角-投影&#34;&gt;向量的模 方向角 投影
-&lt;/h3&gt;&lt;h4 id=&#34;模&#34;&gt;模
+&lt;h3 id="向量的模-方向角-投影"&gt;向量的模 方向角 投影
+&lt;/h3&gt;&lt;h4 id="模"&gt;模
 &lt;/h4&gt;$$
 |\overrightarrow{r}| = |\overrightarrow{OM}|=\sqrt{x^2+y^2+z^2}
-$$&lt;h4 id=&#34;两点间距离公式&#34;&gt;两点间距离公式
+$$&lt;h4 id="两点间距离公式"&gt;两点间距离公式
 &lt;/h4&gt;$$
 |\overrightarrow{AB}|=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_1-z_2)^2}
-$$&lt;h4 id=&#34;方向角与方向余弦&#34;&gt;方向角与方向余弦
+$$&lt;h4 id="方向角与方向余弦"&gt;方向角与方向余弦
 &lt;/h4&gt;&lt;p&gt;&lt;strong&gt;方向角:&lt;/strong&gt; 非0向量 $\overrightarrow{r}$ 与三条坐标轴的夹角 $\alpha, \ \beta, \ \gamma $ 称为向量 $\overrightarrow{r}$ 的夹角
 &lt;/p&gt;
 $$
@@ -306,18 +327,18 @@ $$&lt;p&gt;同时有:
 &lt;/p&gt;
 $$
 \cos^2 \alpha\ + \cos^2 \beta \ + \cos^2 \gamma \ = \ 1
-$$&lt;h3 id=&#34;向量的数量积点乘&#34;&gt;向量的数量积(点乘)
+$$&lt;h3 id="向量的数量积点乘"&gt;向量的数量积(点乘)
 &lt;/h3&gt;$$
 \vec{a}\cdot \vec{b} = |\vec{a}| \ |\vec{b}| \ \cos \theta = a_xb_x +a_yb_y + a_zb_z
-$$&lt;h3 id=&#34;向量的夹角&#34;&gt;向量的夹角
+$$&lt;h3 id="向量的夹角"&gt;向量的夹角
 &lt;/h3&gt;$$
 \cos \theta = \frac{\vec{a}\cdot \vec{b}}{|\vec{a}| \ |\vec{b}|}, \ 0 \le \theta \le \pi
-$$&lt;h3 id=&#34;向量的向量积叉乘&#34;&gt;向量的向量积(叉乘)
+$$&lt;h3 id="向量的向量积叉乘"&gt;向量的向量积(叉乘)
 &lt;/h3&gt;$$
 \vec{a} \times \vec{b} = \begin{vmatrix}
-  i &amp;j &amp;k \\
-  a_x &amp; a_y &amp; a_z \\
-  b_x &amp; b_y &amp; b_z
+ i &amp;j &amp;k \\
+ a_x &amp; a_y &amp; a_z \\
+ b_x &amp; b_y &amp; b_z
 \end{vmatrix} = \begin{vmatrix}
  a_y &amp; a_z\\
  b_y &amp; b_z
@@ -329,183 +350,189 @@ $$&lt;h3 id=&#34;向量的向量积叉乘&#34;&gt;向量的向量积(叉乘)
  b_x &amp; b_y
 \end{vmatrix} \ k \\
 =(a_yb_x-a_xb_y)i \ - \ (a_xb_z-a_zb_x)\ j \ + \ (a_xb_y-a_yb_x) \ k
-$$&lt;blockquote&gt;
-&lt;p&gt;记作 $AB$ , $AC$ 为邻边的平行四边形为 $ABDC$ , 这 $\triangle ABC$ 的面积为平行四边形 $ABDC$ 面积的一半, 又向量积的几何意义可得
+$$
+ &lt;blockquote&gt;
+ &lt;p&gt;记作 $AB$ , $AC$ 为邻边的平行四边形为 $ABDC$ , 这 $\triangle ABC$ 的面积为平行四边形 $ABDC$ 面积的一半, 又向量积的几何意义可得
 &lt;/p&gt;
 $$
-    \left | \overrightarrow{AB} \times \overrightarrow{AC}  \right | = S_{\Box ABDC}
-   $$&lt;p&gt;
+ \left | \overrightarrow{AB} \times \overrightarrow{AC} \right | = S_{\Box ABDC}
+ $$&lt;p&gt;
 所以三角形的面积
 &lt;/p&gt;
 $$
-   S_{\triangle  ABC}=\frac12 \left | \overrightarrow{AB} \times \overrightarrow{AC}  \right |
-   $$&lt;/blockquote&gt;
-&lt;h2 id=&#34;空间解析几何&#34;&gt;空间解析几何
-&lt;/h2&gt;&lt;h3 id=&#34;空间平面方程&#34;&gt;空间平面方程
+ S_{\triangle ABC}=\frac12 \left | \overrightarrow{AB} \times \overrightarrow{AC} \right |
+ $$
+ &lt;/blockquote&gt;
+&lt;h2 id="空间解析几何"&gt;空间解析几何
+&lt;/h2&gt;&lt;h3 id="空间平面方程"&gt;空间平面方程
 &lt;/h3&gt;&lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;点法式:&lt;/strong&gt; (其中 $A,B,C$ 为法向量, $x_0,y_0,z_0$ 为空间平面上任意点的位置)
 &lt;/p&gt;
 $$
-     A(x-x_0)+B(y-y_0)+C(z-z_0)=0
-     $$&lt;/li&gt;
+ A(x-x_0)+B(y-y_0)+C(z-z_0)=0
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;一般式:&lt;/strong&gt; (其中 $A,B,C$ 为法向量, $x_0,y_0,z_0$​ 为空间平面上任意点的位置)
 &lt;/p&gt;
 $$
-     Ax+By+Cz+D=0
-     $$&lt;/li&gt;
+ Ax+By+Cz+D=0
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;截距式:&lt;/strong&gt; (其中 $a,b,c$ 为截距, $\frac 1a, \frac 1b, \frac 1c$ 为法向量)
 &lt;/p&gt;
 $$
-     \frac xa + \frac yb + \frac zc = 1
-     $$&lt;/li&gt;
+ \frac xa + \frac yb + \frac zc = 1
+ $$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h3 id=&#34;平面的位置关系&#34;&gt;平面的位置关系
+&lt;h3 id="平面的位置关系"&gt;平面的位置关系
 &lt;/h3&gt;&lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;平行不重合:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     \frac{A_1}{A_2}=\frac{B_1}{B_2}=\frac{C_1}{C_2} \ne \frac{D_1}{D_2}
-     $$&lt;/li&gt;
+ \frac{A_1}{A_2}=\frac{B_1}{B_2}=\frac{C_1}{C_2} \ne \frac{D_1}{D_2}
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;平行且重合:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     \frac{A_1}{A_2}=\frac{B_1}{B_2}=\frac{C_1}{C_2} = \frac{D_1}{D_2}
-     $$&lt;/li&gt;
+ \frac{A_1}{A_2}=\frac{B_1}{B_2}=\frac{C_1}{C_2} = \frac{D_1}{D_2}
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;相交:&lt;/strong&gt; (只要有一个等号不成立即不相交)
 &lt;/p&gt;
 $$
-     \frac{A_1}{A_2}=\frac{B_1}{B_2}=\frac{C_1}{C_2}
-     $$&lt;p&gt;
+ \frac{A_1}{A_2}=\frac{B_1}{B_2}=\frac{C_1}{C_2}
+ $$&lt;p&gt;
 &lt;strong&gt;夹角:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     \cos \theta = \frac{\left | \overrightarrow{n_1} \cdot \overrightarrow{n_2}  \right |}{\left | \overrightarrow{n_1} \right |\left | \overrightarrow{n_2} \right |} = \frac{|A_1A_2+B_1B_2+C_1C_2|}{\sqrt{A_1^2+B_1^2+C_1^2} \sqrt{A_2^2+B_2^2+C_2^2}}
-     $$&lt;/li&gt;
+ \cos \theta = \frac{\left | \overrightarrow{n_1} \cdot \overrightarrow{n_2} \right |}{\left | \overrightarrow{n_1} \right |\left | \overrightarrow{n_2} \right |} = \frac{|A_1A_2+B_1B_2+C_1C_2|}{\sqrt{A_1^2+B_1^2+C_1^2} \sqrt{A_2^2+B_2^2+C_2^2}}
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;垂直:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     A_1A_2+B_1B_2+C_1C_2=0
-     $$&lt;/li&gt;
+ A_1A_2+B_1B_2+C_1C_2=0
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;点到平面的距离:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     d=\frac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}
-     $$&lt;/li&gt;
+ d=\frac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}
+ $$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h3 id=&#34;空间直线方程&#34;&gt;空间直线方程
+&lt;h3 id="空间直线方程"&gt;空间直线方程
 &lt;/h3&gt;&lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;点向式(标准式, 对称式):&lt;/strong&gt; (其中 $x_0, y_0, z_0$ 为直线上的点, $m, n, p$ 直线方向向量)
 &lt;/p&gt;
 $$
-     \frac{x-x_0}{m} = \frac{y-y_0}{n} = \frac{z-z_0}{p}
-     $$&lt;/li&gt;
+ \frac{x-x_0}{m} = \frac{y-y_0}{n} = \frac{z-z_0}{p}
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;参数式:&lt;/strong&gt; 令上式 $=t$, 则有
 &lt;/p&gt;
 $$
-     \left\{\begin{matrix} 
-       x=x_0+mt \\  
-       y=y_0+nt \\
-       z=z_0+pt \\
-     \end{matrix}\right. 
-     $$&lt;p&gt;
+ \left\{\begin{matrix} 
+ x=x_0+mt \\ 
+ y=y_0+nt \\
+ z=z_0+pt \\
+ \end{matrix}\right. 
+ $$&lt;p&gt;
 其中, 当 $x, y, z$ 的系数为 $0$ 时, $m, n, p$ 为直线的方向向量&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;一般式:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     \left\{\begin{matrix} 
-       A_1x+B_1y+C_1z+D_1=0 \\  
-       A_2x+B_2y+C_2z+D_2=0 \\
-     \end{matrix}\right. 
-     $$&lt;/li&gt;
+ \left\{\begin{matrix} 
+ A_1x+B_1y+C_1z+D_1=0 \\ 
+ A_2x+B_2y+C_2z+D_2=0 \\
+ \end{matrix}\right. 
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;两点式:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     \frac{x-x_1}{x_2-x_1}=\frac{y-y_1}{y_2-y_1}=\frac{z-z_1}{z_2-z_1}
-     $$&lt;p&gt;
-其中直线 $l$ 的方向向量 $\left | \overrightarrow{s}  \right |  = (x_2-x_1, \ y_2-y_1, \  z_2-z_1)$&lt;/p&gt;
+ \frac{x-x_1}{x_2-x_1}=\frac{y-y_1}{y_2-y_1}=\frac{z-z_1}{z_2-z_1}
+ $$&lt;p&gt;
+其中直线 $l$ 的方向向量 $\left | \overrightarrow{s} \right | = (x_2-x_1, \ y_2-y_1, \ z_2-z_1)$&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;h3 id=&#34;直线的位置关系&#34;&gt;直线的位置关系
+&lt;h3 id="直线的位置关系"&gt;直线的位置关系
 &lt;/h3&gt;&lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;平行或重合:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     \frac{m_1}{m_2}=\frac{n_1}{n_2}=\frac{p_1}{p_2}
-     $$&lt;/li&gt;
+ \frac{m_1}{m_2}=\frac{n_1}{n_2}=\frac{p_1}{p_2}
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;垂直:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     m_1m_2+n_1n_2+p_1p_2=0
-     $$&lt;/li&gt;
+ m_1m_2+n_1n_2+p_1p_2=0
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;夹角:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     \cos \theta = \frac{\left | \overrightarrow{s_1} \cdot \overrightarrow{s_2}  \right | }{\left | \overrightarrow{s_1}  \right | \left | \overrightarrow{s_2}  \right | } = \frac{|m_1m_2+n_1n_2+p_1p_2|}{\sqrt{m_1^2+n_1^2+p_1^2} \sqrt{m_2^2+n_2^2+p_2^2}}
-     $$&lt;/li&gt;
+ \cos \theta = \frac{\left | \overrightarrow{s_1} \cdot \overrightarrow{s_2} \right | }{\left | \overrightarrow{s_1} \right | \left | \overrightarrow{s_2} \right | } = \frac{|m_1m_2+n_1n_2+p_1p_2|}{\sqrt{m_1^2+n_1^2+p_1^2} \sqrt{m_2^2+n_2^2+p_2^2}}
+ $$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h3 id=&#34;直线与平面的位置关系&#34;&gt;直线与平面的位置关系
+&lt;h3 id="直线与平面的位置关系"&gt;直线与平面的位置关系
 &lt;/h3&gt;&lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;直线在平面上:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     Am+Bn++Cp+D=0
-     $$&lt;blockquote&gt;
-&lt;p&gt;点在平面上:
+ Am+Bn++Cp+D=0
+ $$
+ &lt;blockquote&gt;
+ &lt;p&gt;点在平面上:
 &lt;/p&gt;
 $$
-         Ax_0+By_0+Cz_0+D=0
-        $$&lt;/blockquote&gt;
+ Ax_0+By_0+Cz_0+D=0
+ $$
+ &lt;/blockquote&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;直线和平面平行:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     Am+Bn++Cp=0
-     $$&lt;blockquote&gt;
-&lt;p&gt;点不走平面上:
+ Am+Bn++Cp=0
+ $$
+ &lt;blockquote&gt;
+ &lt;p&gt;点不走平面上:
 &lt;/p&gt;
 $$
-        Ax_0+By_0+Cz_0+D\ne 0
-        $$&lt;/blockquote&gt;
+ Ax_0+By_0+Cz_0+D\ne 0
+ $$
+ &lt;/blockquote&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;直线和平面垂直:&lt;/strong&gt; ($A, B, C$ 为直线的方向向量, $m, n, p$ 平面的方向向量)
 &lt;/p&gt;
 $$
-     \frac Am = \frac Bn = \frac Cp
-     $$&lt;/li&gt;
+ \frac Am = \frac Bn = \frac Cp
+ $$&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;夹角:&lt;/strong&gt;
 &lt;/p&gt;
 $$
-     \sin \theta = \frac{|Am+Bn+Cp|}{\sqrt{m^2+n^2+p^2} \sqrt{A^2+B^2+C^2}}
-     $$&lt;/li&gt;
+ \sin \theta = \frac{|Am+Bn+Cp|}{\sqrt{m^2+n^2+p^2} \sqrt{A^2+B^2+C^2}}
+ $$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h2 id=&#34;向量组&#34;&gt;向量组
-&lt;/h2&gt;&lt;h3 id=&#34;向量组的概念&#34;&gt;向量组的概念
-&lt;/h3&gt;&lt;h3 id=&#34;向量的线性运算&#34;&gt;向量的线性运算
-&lt;/h3&gt;&lt;h3 id=&#34;向量组的线性相关性&#34;&gt;向量组的线性相关性
-&lt;/h3&gt;&lt;h3 id=&#34;极大线性无关组&#34;&gt;极大线性无关组
-&lt;/h3&gt;&lt;h3 id=&#34;向量组的秩&#34;&gt;向量组的秩
-&lt;/h3&gt;&lt;h2 id=&#34;线性方程组&#34;&gt;线性方程组
-&lt;/h2&gt;&lt;h3 id=&#34;线性方程组的概念&#34;&gt;线性方程组的概念
+&lt;h2 id="向量组"&gt;向量组
+&lt;/h2&gt;&lt;h3 id="向量组的概念"&gt;向量组的概念
+&lt;/h3&gt;&lt;h3 id="向量的线性运算"&gt;向量的线性运算
+&lt;/h3&gt;&lt;h3 id="向量组的线性相关性"&gt;向量组的线性相关性
+&lt;/h3&gt;&lt;h3 id="极大线性无关组"&gt;极大线性无关组
+&lt;/h3&gt;&lt;h3 id="向量组的秩"&gt;向量组的秩
+&lt;/h3&gt;&lt;h2 id="线性方程组"&gt;线性方程组
+&lt;/h2&gt;&lt;h3 id="线性方程组的概念"&gt;线性方程组的概念
 &lt;/h3&gt;&lt;p&gt;方程组
 &lt;/p&gt;
 $$
@@ -517,31 +544,39 @@ a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = b_m
 \end{cases}
 $$&lt;p&gt;
 称为 $n$ 元线性方程组&lt;/p&gt;
-&lt;h4 id=&#34;有解的充要条件&#34;&gt;有解的充要条件
-&lt;/h4&gt;&lt;h5 id=&#34;齐次线性方程组-ax0&#34;&gt;齐次线性方程组 $Ax=0$
-&lt;/h5&gt;&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;有唯一零解&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;$r(A)=n$  其中 $n$ 为列数, 即满秩&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;有非零解&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;$r(A) &amp;lt; n$ 含有 $n$ 个未知变量 $n$ 个方程的系数矩阵  或 $|A| = 0$&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h5 id=&#34;非齐次线性方程组-axb&#34;&gt;非齐次线性方程组 $Ax=b$
-&lt;/h5&gt;&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;有解&lt;/strong&gt;&lt;/p&gt;
+&lt;h4 id="有解的充要条件"&gt;有解的充要条件
+&lt;/h4&gt;&lt;h5 id="齐次线性方程组-ax0"&gt;齐次线性方程组 $Ax=0$
+&lt;/h5&gt;
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;有唯一零解&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;$r(A)=n$ 其中 $n$ 为列数, 即满秩&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;有非零解&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;$r(A) &amp;lt; n$ 含有 $n$ 个未知变量 $n$ 个方程的系数矩阵 或 $|A| = 0$&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;h5 id="非齐次线性方程组-axb"&gt;非齐次线性方程组 $Ax=b$
+&lt;/h5&gt;
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;有解&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;$r(A)=r(A|b)$ :&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;strong&gt;有唯一解&lt;/strong&gt; $r(A)=r(A|b)=n$&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;无穷多解&lt;/strong&gt; $r(A)=r(A|b) &amp;lt; n$&lt;/li&gt;
 &lt;/ol&gt;
-&lt;/blockquote&gt;
+
+ &lt;/blockquote&gt;
 &lt;p&gt;$n$ 为未知变量的个数, 即 $A$ 的列数&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;无解&lt;/strong&gt;&lt;/p&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;无解&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;$r(A) \ne r(A|b)$&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3 id=&#34;齐次线性方程组&#34;&gt;齐次线性方程组
+
+ &lt;/blockquote&gt;
+&lt;h3 id="齐次线性方程组"&gt;齐次线性方程组
 &lt;/h3&gt;&lt;p&gt;线性方程组
 &lt;/p&gt;
 $$
@@ -563,32 +598,34 @@ a_{m1} &amp; a_{m2} &amp; \cdots &amp; a_{mn}
 \end{bmatrix}, \quad 
 x = \begin{pmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{pmatrix}
 $$&lt;p&gt;
-上式中 $A$ 为方程组的系数矩阵,  $x$ 为方程组的未知数向量. 则方程组可表示为
+上式中 $A$ 为方程组的系数矩阵, $x$ 为方程组的未知数向量. 则方程组可表示为
 &lt;/p&gt;
 $$
 Ax=0
 $$&lt;p&gt;
 方程组只有零解的充要条件为 $a_1, a_2, &amp;hellip; , a_n$ 线性无关, 而 $a_1, a_2, &amp;hellip; , a_n$ 线性无关的充要条件为 $r(A)=n$ , 所以方程组只有零解的充要条件为 $r(A)=n$&lt;/p&gt;
-&lt;h4 id=&#34;其次线性方程组的解&#34;&gt;其次线性方程组的解
-&lt;/h4&gt;&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;性质&lt;/strong&gt;&lt;/p&gt;
+&lt;h4 id="其次线性方程组的解"&gt;其次线性方程组的解
+&lt;/h4&gt;
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;性质&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;若 $\xi_1 , \xi_2$ 为齐次线性方程组 $Ax=0$ 的解, 则 $\xi_1 + \xi_2$ 也是 $Ax=0$ 的解&lt;/li&gt;
 &lt;li&gt;若 $\xi$ 为齐次线性方程组 $Ax=0$ 的解, 有一常数 $k$ , 则 $k \xi$ 也是 $Ax=0$ 的解&lt;/li&gt;
 &lt;/ol&gt;
-&lt;/blockquote&gt;
+
+ &lt;/blockquote&gt;
 &lt;p&gt;若齐次线性方程组 $Ax=0$ 的解向量 $\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 满足:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;$\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 线性无关&lt;/li&gt;
-&lt;li&gt;$Ax=0$ 的每一个解都能由  $\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 线性表示&lt;/li&gt;
+&lt;li&gt;$Ax=0$ 的每一个解都能由 $\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 线性表示&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;则把  $\xi_1 , \xi_2 , &amp;hellip; , \xi_s$ 称为方程组 $Ax=0$ 的一个基础解系, 基础解析的线性组合
+&lt;p&gt;则把 $\xi_1 , \xi_2 , &amp;hellip; , \xi_s$ 称为方程组 $Ax=0$ 的一个基础解系, 基础解析的线性组合
 &lt;/p&gt;
 $$
 x = k_1 \xi_1 = k_2 \xi_2 + ... + k_n \xi_n
 $$&lt;p&gt;
 称为方程组 $Ax=0$ 的通解, 其中 $k_1, k_2, &amp;hellip; , k_n \in R$&lt;/p&gt;
-&lt;h3 id=&#34;非齐次线性方程组&#34;&gt;非齐次线性方程组
+&lt;h3 id="非齐次线性方程组"&gt;非齐次线性方程组
 &lt;/h3&gt;&lt;p&gt;线性方程组
 &lt;/p&gt;
 $$
@@ -600,9 +637,11 @@ a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = b_m
 \end{cases}
 $$&lt;p&gt;
 称为 $n$ 元非齐次线性方程组, 其中 $b_1, b_2, &amp;hellip;, b_n$ 不全为0&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;如果把线性方程组的常数项都换成0, 就能得到对应的齐次线性方程组, 得到的齐次线性方程组称为原方程组的导出组&lt;/p&gt;
-&lt;/blockquote&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;如果把线性方程组的常数项都换成0, 就能得到对应的齐次线性方程组, 得到的齐次线性方程组称为原方程组的导出组&lt;/p&gt;
+
+ &lt;/blockquote&gt;
 $$
 A = \begin{bmatrix} 
 a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ 
@@ -618,22 +657,20 @@ $$
 Ax=b
 $$&lt;p&gt;
 称 $(A,b)$ 或 $(A|b)$ 为方程组的增广矩阵&lt;/p&gt;
-&lt;h4 id=&#34;非齐次线性方程组的解&#34;&gt;非齐次线性方程组的解
-&lt;/h4&gt;&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;性质&lt;/strong&gt;&lt;/p&gt;
+&lt;h4 id="非齐次线性方程组的解"&gt;非齐次线性方程组的解
+&lt;/h4&gt;
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;性质&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;若 $\eta_1, \eta_2$ 为 $Ax=b$ 的两个解, 则 $\eta_1 - \eta_2$ 是齐次线性方程组 $Ax=0$ 的解&lt;/li&gt;
 &lt;li&gt;若 $\xi$ 为 $Ax=0$ 的解, $\eta$ 为 $Ax=b$ 的解, 则 $\xi + \eta$ 为 $Ax=b$ 的解&lt;/li&gt;
 &lt;/ol&gt;
-&lt;/blockquote&gt;
+
+ &lt;/blockquote&gt;
 &lt;p&gt;当 $r(A)&amp;lt;r(B)$ 时, 非齐次线性方程组无解&lt;/p&gt;
 &lt;p&gt;当 $r(A)=r(B)=n$ 时, 非齐次线性方程组有唯一解&lt;/p&gt;
 &lt;p&gt;当 $r(A)=r(B)=r&amp;lt;n$ 时, 方程组有无穷多解, 若 $\xi_1 , \xi_2 , &amp;hellip; , \xi_n$ 为 $Ax=0$ 的基础解系, $\eta$ 为方程组 $Ax=b$ 的一个解, 则方程组 $Ax=b$ 的通解为
 &lt;/p&gt;
 $$
 x=k_1\xi_1 + k_2\xi_2 + ... + k_{n-r}\xi_{n-r} + \eta
-$$</description>
-        </item>
-        
-    </channel>
-</rss>
+$$</description></item></channel></rss>
