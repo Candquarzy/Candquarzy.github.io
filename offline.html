@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>离线阅读 · 糖果罐🍥</title>
+<style>
+:root { color-scheme:light dark; font: 17px/1.75 MiSans, system-ui, sans-serif }
+body { max-width: 36rem; margin: 10vh auto; padding: 1.5rem }
+h1 { font-size: 1.6rem }
+a { color: inherit; text-underline-offset: .25em }
+li { margin-block: .75em }
+</style>
+</head>
+<body>
+<main>
+<h1>🍥 离线阅读</h1>
+<p id="message">在文章末尾选择“保存离线版”，就能在这台设备上离线阅读。</p>
+<ul id="saved"></ul>
+<a href="/">返回首页</a>
+</main>
+<script>
+(async () => {
+    if (!('caches' in window)) return;
+    for (const name of await caches.keys()) {
+        if (!name.startsWith('candy-post:')) continue;
+        const path = name.slice('candy-post:'.length);
+        if (!path.startsWith('/p/')) continue;
+        const html = await (await caches.open(name)).match(path);
+        if (!html) continue;
+        const li = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = path;
+        link.textContent = new DOMParser().parseFromString(await html.text(), 'text/html').title;
+        li.append(link);
+        document.getElementById('saved').append(li);
+        document.getElementById('message').textContent = '这台设备上已保存的文章';
+    }
+})();
+</script>
+</body>
+</html>
