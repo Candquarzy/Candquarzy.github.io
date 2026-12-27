@@ -1,0 +1,9 @@
+本站使用小米 MiSans 字体。
+MiSans © 小米科技有限责任公司
+https://hyperos.mi.com/font/zh
+https://hyperos.mi.com/font/zh/faq
+
+Web assets from misans 5.0.0 (Normal, MiSans VF 4.009)
+https://github.com/dsrkafuu/misans
+The font is subject to the MiSans license from Xiaomi.
+Packaging scripts © 2021-present DSRKafuU, Apache License 2.0.
