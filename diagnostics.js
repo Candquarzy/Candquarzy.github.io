@@ -57,7 +57,7 @@
     else window.addEventListener('load', loaded, {once: true});
     observe('mark', entry => {
         if (entry.name !== 'article-math-ready') return;
-        metrics['公式就绪'] = ms(entry.startTime);
+        metrics['首屏公式就绪'] = ms(entry.startTime);
         requestAnimationFrame(() => document.fonts.ready.then(loaded));
     });
     display();
