@@ -52,6 +52,7 @@
         metrics['已加载字体'] = Math.round(fonts.reduce((n, entry) => n + entry.encodedBodySize, 0) / 1024) + ' KiB';
         display();
     };
+    window.blogFontsReady?.then(loaded);
     if (document.readyState === 'complete') loaded();
     else window.addEventListener('load', loaded, {once: true});
     observe('mark', entry => {
